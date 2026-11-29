@@ -1,23 +1,23 @@
 {
   "schemaVersion": "ardur-content-pipeline/v1",
   "cycle": {
-    "id": "2026-11-29T06:00:00.000Z",
-    "windowStart": "2026-11-29T06:00:00.000Z",
-    "windowEnd": "2026-11-29T12:00:00.000Z"
+    "id": "2026-11-29T12:00:00.000Z",
+    "windowStart": "2026-11-29T12:00:00.000Z",
+    "windowEnd": "2026-11-29T18:00:00.000Z"
   },
   "status": "degraded",
-  "publishedAt": "2026-11-29T06:34:54.305Z",
-  "nextRefreshAt": "2026-11-29T12:00:00.000Z",
+  "publishedAt": "2026-11-29T16:50:46.614Z",
+  "nextRefreshAt": "2026-11-29T18:00:00.000Z",
   "runIds": {
-    "aggregation": "ed28137a-1282-4eeb-8879-7b43f9996283",
-    "ranking": "rank-f0ebc7ff",
-    "top10": "top10:2026-11-29T06:00:00.000Z",
-    "articles": "synth-top10:2026-11-29T06:00:00.000Z-2026-11-29T06:35:08.715Z"
+    "aggregation": "f57fca5b-df81-4903-9167-b7fe93ced63d",
+    "ranking": "rank-cb9b0635",
+    "top10": "top10:2026-11-29T12:00:00.000Z",
+    "articles": "synth-top10:2026-11-29T12:00:00.000Z-2026-11-29T16:50:59.710Z"
   },
   "artifacts": {
-    "aggregation": "cycles/2026-11-29T06-00-00.000Z/aggregation.json",
-    "ranking": "cycles/2026-11-29T06-00-00.000Z/ranking.json",
-    "top10": "cycles/2026-11-29T06-00-00.000Z/top10.json",
+    "aggregation": "cycles/2026-11-29T12-00-00.000Z/aggregation.json",
+    "ranking": "cycles/2026-11-29T12-00-00.000Z/ranking.json",
+    "top10": "cycles/2026-11-29T12-00-00.000Z/top10.json",
     "articles": "latest/articles.json"
   },
   "warnings": [
@@ -25,27 +25,18 @@
       "category": "http-error",
       "count": 51,
       "sample": [
-        "[ai] source pytorch.org: fetch failed",
         "[ai] source arxiv.org: fetch failed",
-        "[ai] source arxiv.org: fetch failed"
+        "[ai] source arxiv.org: fetch failed",
+        "[ai] source pytorch.org: fetch failed"
       ]
     },
     {
       "category": "other",
-      "count": 1094,
+      "count": 1035,
       "sample": [
         "[ai] source venturebeat.com: HTTP 429 Too Many Requests",
         "[ai] source magazine.sebastianraschka.com: magazine.sebastianraschka.com feed exceeded 1500000 byte body limit",
-        "[ai/cluster-ai-0] no extractable bodies — 0 facts for this cluster"
-      ]
-    },
-    {
-      "category": "blocked-fetch",
-      "count": 6,
-      "sample": [
-        "[ai] source importai.substack.com: HTTP 403 Forbidden",
-        "[models] source importai.substack.com: HTTP 403 Forbidden",
-        "[ai] source importai.substack.com: HTTP 403 Forbidden"
+        "[ai/cluster-ai-1] no extractable bodies — 0 facts for this cluster"
       ]
     },
     {
@@ -54,42 +45,42 @@
       "sample": [
         "[ai] degraded: 3 distinct domains < floor 20",
         "[models] degraded: 3 distinct domains < floor 20",
-        "[platform] degraded: 3 distinct domains < floor 20"
+        "[platform] degraded: 5 distinct domains < floor 20"
       ]
     },
     {
       "category": "ai-fallback",
-      "count": 927,
+      "count": 990,
       "sample": [
-        "[ai/cluster-ai-1] Ollama unavailable — falling back to deterministic extraction",
+        "[ai/cluster-ai-0] Ollama unavailable — falling back to deterministic extraction",
         "[ai/cluster-ai-2] Ollama unavailable — falling back to deterministic extraction",
         "[ai/cluster-ai-3] Ollama unavailable — falling back to deterministic extraction"
       ]
     },
     {
-      "category": "editorial-hold",
-      "count": 17,
+      "category": "copyright-gate",
+      "count": 36,
       "sample": [
-        "AI unavailable for entry 1 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 6 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 7 (ollama-cloud HTTP 402) and no facts — article held"
+        "Copyright gate failed for rank 1 (verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 2 (verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 3 (verbatim-overlap); article dropped — failing closed"
       ]
     },
     {
-      "category": "copyright-gate",
-      "count": 40,
+      "category": "editorial-hold",
+      "count": 9,
       "sample": [
-        "Copyright gate failed for rank 1 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 2 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 3 (verbatim-overlap, verbatim-overlap); article dropped — failing closed"
+        "AI unavailable for entry 3 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 5 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 7 (ollama-cloud HTTP 402) and no facts — article held"
       ]
     }
   ],
   "health": {
-    "failedSources": 62,
+    "failedSources": 60,
     "degradedTopics": 5,
     "articlesDropped": 0,
-    "heldArticles": 11,
+    "heldArticles": 15,
     "usedFallback": true
   },
   "summary": {
@@ -104,52 +95,52 @@
       {
         "rank": 1,
         "topic": "ai",
-        "headline": "OpenAI countersues Apple over trade secret theft and alleged coercion of shared suppliers"
+        "headline": "Anthropic rejects claims that Claude sabotages coding work tied to AI development"
       },
       {
         "rank": 2,
-        "topic": "ai",
-        "headline": "OpenAI Countersues Apple, Accusing It of Stealing AI Hardware Secrets and Squeezing Suppliers"
+        "topic": "security",
+        "headline": "&x26;xa;YARA-X 1.24.0 &x26; YARA-X 1.25.0 Release, Sun, Nov 29th"
       },
       {
         "rank": 3,
         "topic": "ai",
-        "headline": "Anthropic denies that Claude is ‘trained to sabotage work’"
+        "headline": "Retail investors pour $4.4B into Nvidia and Anthropic in November"
       },
       {
         "rank": 4,
-        "topic": "ai",
-        "headline": "Prediction: This Will Be Anthropic Stock's Price in 1 Year"
+        "topic": "security",
+        "headline": "Wireshark 4.6.10 Released, Sun, Nov 29th"
       },
       {
         "rank": 5,
-        "topic": "kubernetes",
-        "headline": "Experimental browser SDK 287ff7a8a8ba603975390e2eb0044bcf1889a0b3"
+        "topic": "ai",
+        "headline": "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\""
       },
       {
         "rank": 6,
         "topic": "kubernetes",
-        "headline": "KEDA Kubernetes Autoscaling: 12 Steps, 75 Min"
+        "headline": "Experimental browser SDK 777de3a540d48dd2b8747197b6a7f45c6be12fff"
       },
       {
         "rank": 7,
-        "topic": "platform",
-        "headline": "Pakistan Digital Skills Lag Behind Job Market Demand: WB"
+        "topic": "ai",
+        "headline": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data"
       },
       {
         "rank": 8,
-        "topic": "kubernetes",
-        "headline": "CloudBolt wants to show which Kubernetes pods run up the GPU bill"
+        "topic": "platform",
+        "headline": "Pinecone Introduces Open Source Vector Search Extension for PostgreSQL"
       },
       {
         "rank": 9,
-        "topic": "models",
-        "headline": "Intel's four-year-old Gaudi2 beats NVIDIA's H100 in one AI inference test after software optimizations"
+        "topic": "platform",
+        "headline": "My Favourite Black Friday Deals"
       },
       {
         "rank": 10,
-        "topic": "platform",
-        "headline": "Google Enhances its Open-Source MaxText Training Framework for Long-Context Training"
+        "topic": "kubernetes",
+        "headline": "Three AI agents share one IAM role. Which one ran up the bill?"
       }
     ],
     "articleCount": 0
