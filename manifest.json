@@ -1,23 +1,23 @@
 {
   "schemaVersion": "ardur-content-pipeline/v1",
   "cycle": {
-    "id": "2026-11-29T12:00:00.000Z",
-    "windowStart": "2026-11-29T12:00:00.000Z",
-    "windowEnd": "2026-11-29T18:00:00.000Z"
+    "id": "2026-11-29T18:00:00.000Z",
+    "windowStart": "2026-11-29T18:00:00.000Z",
+    "windowEnd": "2026-11-30T00:00:00.000Z"
   },
   "status": "degraded",
-  "publishedAt": "2026-11-29T16:50:46.614Z",
-  "nextRefreshAt": "2026-11-29T18:00:00.000Z",
+  "publishedAt": "2026-11-29T20:21:43.478Z",
+  "nextRefreshAt": "2026-11-30T00:00:00.000Z",
   "runIds": {
-    "aggregation": "f57fca5b-df81-4903-9167-b7fe93ced63d",
-    "ranking": "rank-cb9b0635",
-    "top10": "top10:2026-11-29T12:00:00.000Z",
-    "articles": "synth-top10:2026-11-29T12:00:00.000Z-2026-11-29T16:50:59.710Z"
+    "aggregation": "b32cf744-fba4-4b83-b14b-00cf0f1f1eed",
+    "ranking": "rank-c70ba830",
+    "top10": "top10:2026-11-29T18:00:00.000Z",
+    "articles": "synth-top10:2026-11-29T18:00:00.000Z-2026-11-29T20:21:57.450Z"
   },
   "artifacts": {
-    "aggregation": "cycles/2026-11-29T12-00-00.000Z/aggregation.json",
-    "ranking": "cycles/2026-11-29T12-00-00.000Z/ranking.json",
-    "top10": "cycles/2026-11-29T12-00-00.000Z/top10.json",
+    "aggregation": "cycles/2026-11-29T18-00-00.000Z/aggregation.json",
+    "ranking": "cycles/2026-11-29T18-00-00.000Z/ranking.json",
+    "top10": "cycles/2026-11-29T18-00-00.000Z/top10.json",
     "articles": "latest/articles.json"
   },
   "warnings": [
@@ -25,18 +25,27 @@
       "category": "http-error",
       "count": 51,
       "sample": [
+        "[ai] source pytorch.org: fetch failed",
         "[ai] source arxiv.org: fetch failed",
-        "[ai] source arxiv.org: fetch failed",
-        "[ai] source pytorch.org: fetch failed"
+        "[ai] source arxiv.org: fetch failed"
       ]
     },
     {
       "category": "other",
-      "count": 1035,
+      "count": 1044,
       "sample": [
         "[ai] source venturebeat.com: HTTP 429 Too Many Requests",
         "[ai] source magazine.sebastianraschka.com: magazine.sebastianraschka.com feed exceeded 1500000 byte body limit",
-        "[ai/cluster-ai-1] no extractable bodies — 0 facts for this cluster"
+        "[ai/cluster-ai-4] no extractable bodies — 0 facts for this cluster"
+      ]
+    },
+    {
+      "category": "blocked-fetch",
+      "count": 6,
+      "sample": [
+        "[ai] source importai.substack.com: HTTP 403 Forbidden",
+        "[models] source importai.substack.com: HTTP 403 Forbidden",
+        "[ai] source importai.substack.com: HTTP 403 Forbidden"
       ]
     },
     {
@@ -50,16 +59,16 @@
     },
     {
       "category": "ai-fallback",
-      "count": 990,
+      "count": 1007,
       "sample": [
         "[ai/cluster-ai-0] Ollama unavailable — falling back to deterministic extraction",
-        "[ai/cluster-ai-2] Ollama unavailable — falling back to deterministic extraction",
-        "[ai/cluster-ai-3] Ollama unavailable — falling back to deterministic extraction"
+        "[ai/cluster-ai-1] Ollama unavailable — falling back to deterministic extraction",
+        "[ai/cluster-ai-2] Ollama unavailable — falling back to deterministic extraction"
       ]
     },
     {
       "category": "copyright-gate",
-      "count": 36,
+      "count": 38,
       "sample": [
         "Copyright gate failed for rank 1 (verbatim-overlap); article dropped — failing closed",
         "Copyright gate failed for rank 2 (verbatim-overlap); article dropped — failing closed",
@@ -68,19 +77,19 @@
     },
     {
       "category": "editorial-hold",
-      "count": 9,
+      "count": 10,
       "sample": [
-        "AI unavailable for entry 3 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 5 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 7 (ollama-cloud HTTP 402) and no facts — article held"
+        "AI unavailable for entry 2 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 7 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 5 (ollama-cloud HTTP 402) and no facts — article held"
       ]
     }
   ],
   "health": {
-    "failedSources": 60,
+    "failedSources": 62,
     "degradedTopics": 5,
     "articlesDropped": 0,
-    "heldArticles": 15,
+    "heldArticles": 13,
     "usedFallback": true
   },
   "summary": {
@@ -94,18 +103,18 @@
     "globalTop10": [
       {
         "rank": 1,
-        "topic": "ai",
-        "headline": "Anthropic rejects claims that Claude sabotages coding work tied to AI development"
-      },
-      {
-        "rank": 2,
         "topic": "security",
         "headline": "&x26;xa;YARA-X 1.24.0 &x26; YARA-X 1.25.0 Release, Sun, Nov 29th"
       },
       {
+        "rank": 2,
+        "topic": "ai",
+        "headline": "Anthropic’s $2 Trillion Debut Comes With a Billion-Dollar Warning"
+      },
+      {
         "rank": 3,
         "topic": "ai",
-        "headline": "Retail investors pour $4.4B into Nvidia and Anthropic in November"
+        "headline": "Anthropic rejects claims that Claude sabotages coding work tied to AI development"
       },
       {
         "rank": 4,
@@ -124,23 +133,23 @@
       },
       {
         "rank": 7,
+        "topic": "kubernetes",
+        "headline": "KSrelief Supplies Potable Water and Distributes 800 Water Containers in Yemen's Aden"
+      },
+      {
+        "rank": 8,
         "topic": "ai",
         "headline": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data"
       },
       {
-        "rank": 8,
+        "rank": 9,
         "topic": "platform",
         "headline": "Pinecone Introduces Open Source Vector Search Extension for PostgreSQL"
       },
       {
-        "rank": 9,
-        "topic": "platform",
-        "headline": "My Favourite Black Friday Deals"
-      },
-      {
         "rank": 10,
         "topic": "kubernetes",
-        "headline": "Three AI agents share one IAM role. Which one ran up the bill?"
+        "headline": "Freezer Burn Can Ruin the Taste and Texture of Leftovers—These Smart Storage Swaps Help Prevent It"
       }
     ],
     "articleCount": 0
