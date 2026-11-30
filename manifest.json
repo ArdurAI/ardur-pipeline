@@ -1,29 +1,29 @@
 {
   "schemaVersion": "ardur-content-pipeline/v1",
   "cycle": {
-    "id": "2026-11-30T06:00:00.000Z",
-    "windowStart": "2026-11-30T06:00:00.000Z",
-    "windowEnd": "2026-11-30T12:00:00.000Z"
+    "id": "2026-11-30T18:00:00.000Z",
+    "windowStart": "2026-11-30T18:00:00.000Z",
+    "windowEnd": "2026-12-01T00:00:00.000Z"
   },
   "status": "degraded",
-  "publishedAt": "2026-11-30T07:15:34.250Z",
-  "nextRefreshAt": "2026-11-30T12:00:00.000Z",
+  "publishedAt": "2026-11-30T21:00:38.972Z",
+  "nextRefreshAt": "2026-12-01T00:00:00.000Z",
   "runIds": {
-    "aggregation": "2c338f36-01c9-4758-ac1e-6e6e9e83aca6",
-    "ranking": "rank-2ed6f169",
-    "top10": "top10:2026-11-30T06:00:00.000Z",
-    "articles": "synth-top10:2026-11-30T06:00:00.000Z-2026-11-30T07:15:46.799Z"
+    "aggregation": "a3e2148e-e935-4ac4-8347-2d5d4c1e4d20",
+    "ranking": "rank-1c08994a",
+    "top10": "top10:2026-11-30T18:00:00.000Z",
+    "articles": "synth-top10:2026-11-30T18:00:00.000Z-2026-11-30T21:00:54.033Z"
   },
   "artifacts": {
-    "aggregation": "cycles/2026-11-30T06-00-00.000Z/aggregation.json",
-    "ranking": "cycles/2026-11-30T06-00-00.000Z/ranking.json",
-    "top10": "cycles/2026-11-30T06-00-00.000Z/top10.json",
+    "aggregation": "cycles/2026-11-30T18-00-00.000Z/aggregation.json",
+    "ranking": "cycles/2026-11-30T18-00-00.000Z/ranking.json",
+    "top10": "cycles/2026-11-30T18-00-00.000Z/top10.json",
     "articles": "latest/articles.json"
   },
   "warnings": [
     {
       "category": "http-error",
-      "count": 51,
+      "count": 69,
       "sample": [
         "[ai] source pytorch.org: fetch failed",
         "[ai] source arxiv.org: fetch failed",
@@ -32,11 +32,11 @@
     },
     {
       "category": "other",
-      "count": 1008,
+      "count": 1176,
       "sample": [
         "[ai] source venturebeat.com: HTTP 429 Too Many Requests",
         "[ai] source magazine.sebastianraschka.com: magazine.sebastianraschka.com feed exceeded 1500000 byte body limit",
-        "[ai/cluster-ai-6] no extractable bodies — 0 facts for this cluster"
+        "[ai/cluster-ai-0] no extractable bodies — 0 facts for this cluster"
       ]
     },
     {
@@ -52,36 +52,36 @@
       "category": "diversity-floor",
       "count": 15,
       "sample": [
-        "[ai] degraded: 3 distinct domains < floor 20",
-        "[models] degraded: 3 distinct domains < floor 20",
-        "[platform] degraded: 7 distinct domains < floor 20"
+        "[ai] degraded: 11 distinct domains < floor 20",
+        "[models] degraded: 11 distinct domains < floor 20",
+        "[platform] degraded: 16 distinct domains < floor 20"
       ]
     },
     {
       "category": "ai-fallback",
-      "count": 927,
+      "count": 1461,
       "sample": [
-        "[ai/cluster-ai-0] Ollama unavailable — falling back to deterministic extraction",
         "[ai/cluster-ai-1] Ollama unavailable — falling back to deterministic extraction",
-        "[ai/cluster-ai-2] Ollama unavailable — falling back to deterministic extraction"
-      ]
-    },
-    {
-      "category": "copyright-gate",
-      "count": 36,
-      "sample": [
-        "Copyright gate failed for rank 1 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 2 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 3 (verbatim-overlap, verbatim-overlap); article dropped — failing closed"
+        "[ai/cluster-ai-2] Ollama unavailable — falling back to deterministic extraction",
+        "[ai/cluster-ai-3] Ollama unavailable — falling back to deterministic extraction"
       ]
     },
     {
       "category": "editorial-hold",
-      "count": 9,
+      "count": 15,
       "sample": [
+        "AI unavailable for entry 2 (ollama-cloud HTTP 402) and no facts — article held",
         "AI unavailable for entry 3 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 4 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 6 (ollama-cloud HTTP 402) and no facts — article held"
+        "AI unavailable for entry 4 (ollama-cloud HTTP 402) and no facts — article held"
+      ]
+    },
+    {
+      "category": "copyright-gate",
+      "count": 31,
+      "sample": [
+        "Copyright gate failed for rank 3 (verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 4 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 7 (verbatim-overlap, verbatim-overlap); article dropped — failing closed"
       ]
     }
   ],
@@ -89,7 +89,7 @@
     "failedSources": 62,
     "degradedTopics": 5,
     "articlesDropped": 0,
-    "heldArticles": 15,
+    "heldArticles": 20,
     "usedFallback": true
   },
   "summary": {
@@ -103,53 +103,53 @@
     "globalTop10": [
       {
         "rank": 1,
-        "topic": "ai",
-        "headline": "OpenAI Countersues Apple for Stealing Trade Secrets"
+        "topic": "security",
+        "headline": "RHSA-2026:105062: Important: frr security update"
       },
       {
         "rank": 2,
-        "topic": "ai",
-        "headline": "Anthropic rejects claims that Claude sabotages coding work tied to AI development"
+        "topic": "security",
+        "headline": "RHSA-2026:104737: Critical: kernel-rt security, bug fix, and enhancement update"
       },
       {
         "rank": 3,
-        "topic": "ai",
-        "headline": "Cisco and OpenAI launch industry-first open-source project to safeguard agentic AI"
+        "topic": "security",
+        "headline": "Fortinet Advances AI and Cloud Security at AWS re:Invent 2026"
       },
       {
         "rank": 4,
-        "topic": "ai",
-        "headline": "South Korea's KT Unveils 120-Billion-Parameter 'M:um K 3.0 Pro' AI Model That Runs on a Single GPU"
+        "topic": "security",
+        "headline": "CrowdStrike upgrades Falcon Cloud Security platform as ARR surpasses $1B"
       },
       {
         "rank": 5,
-        "topic": "platform",
-        "headline": "This Week in Spring"
+        "topic": "ai",
+        "headline": "People must remain in control of the future"
       },
       {
         "rank": 6,
-        "topic": "models",
-        "headline": "sqlite-utils 4.2.2"
+        "topic": "ai",
+        "headline": "Netomi unlocks the agentic web for the enterprise"
       },
       {
         "rank": 7,
-        "topic": "kubernetes",
-        "headline": "Experimental browser SDK 984519cb4e67041bdf1517bd5183cc063aa203e8"
+        "topic": "ai",
+        "headline": "Anthropic CEO delays model training, urges AI guardrails"
       },
       {
         "rank": 8,
-        "topic": "security",
-        "headline": "Weekly Update 532: The HIBP CLI, MZK9-GH0, AI Breach Disclosure Analysis"
+        "topic": "ai",
+        "headline": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI"
       },
       {
         "rank": 9,
-        "topic": "security",
-        "headline": "&x26;xa;YARA-X 1.24.0 &x26; YARA-X 1.25.0 Release, Sun, Nov 29th"
+        "topic": "kubernetes",
+        "headline": "Private vulnerability reporting is reshaping open source security on GitHub"
       },
       {
         "rank": 10,
         "topic": "platform",
-        "headline": "Next.js 16.4 Makes Cache Components the Recommended Default, with ensureStatic and Navigation APIs"
+        "headline": "Anthropic found 18,000 security holes in its own systems"
       }
     ],
     "articleCount": 0
