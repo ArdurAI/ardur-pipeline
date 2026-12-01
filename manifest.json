@@ -1,23 +1,23 @@
 {
   "schemaVersion": "ardur-content-pipeline/v1",
   "cycle": {
-    "id": "2026-12-01T00:00:00.000Z",
-    "windowStart": "2026-12-01T00:00:00.000Z",
-    "windowEnd": "2026-12-01T06:00:00.000Z"
+    "id": "2026-12-01T06:00:00.000Z",
+    "windowStart": "2026-12-01T06:00:00.000Z",
+    "windowEnd": "2026-12-01T12:00:00.000Z"
   },
   "status": "degraded",
-  "publishedAt": "2026-12-01T01:45:51.697Z",
-  "nextRefreshAt": "2026-12-01T06:00:00.000Z",
+  "publishedAt": "2026-12-01T10:31:17.866Z",
+  "nextRefreshAt": "2026-12-01T12:00:00.000Z",
   "runIds": {
-    "aggregation": "094910bd-5452-40c8-b70f-1dca16394293",
-    "ranking": "rank-f33a10e0",
-    "top10": "top10:2026-12-01T00:00:00.000Z",
-    "articles": "synth-top10:2026-12-01T00:00:00.000Z-2026-12-01T01:46:03.185Z"
+    "aggregation": "410c065d-6883-460f-83a1-9252b6262c3a",
+    "ranking": "rank-009dc40b",
+    "top10": "top10:2026-12-01T06:00:00.000Z",
+    "articles": "synth-top10:2026-12-01T06:00:00.000Z-2026-12-01T10:31:30.677Z"
   },
   "artifacts": {
-    "aggregation": "cycles/2026-12-01T00-00-00.000Z/aggregation.json",
-    "ranking": "cycles/2026-12-01T00-00-00.000Z/ranking.json",
-    "top10": "cycles/2026-12-01T00-00-00.000Z/top10.json",
+    "aggregation": "cycles/2026-12-01T06-00-00.000Z/aggregation.json",
+    "ranking": "cycles/2026-12-01T06-00-00.000Z/ranking.json",
+    "top10": "cycles/2026-12-01T06-00-00.000Z/top10.json",
     "articles": "latest/articles.json"
   },
   "warnings": [
@@ -32,10 +32,10 @@
     },
     {
       "category": "other",
-      "count": 1201,
+      "count": 1194,
       "sample": [
-        "[ai] source magazine.sebastianraschka.com: magazine.sebastianraschka.com feed exceeded 1500000 byte body limit",
         "[ai] source venturebeat.com: HTTP 429 Too Many Requests",
+        "[ai] source magazine.sebastianraschka.com: magazine.sebastianraschka.com feed exceeded 1500000 byte body limit",
         "[ai/cluster-ai-9] no extractable bodies — 0 facts for this cluster"
       ]
     },
@@ -52,14 +52,14 @@
       "category": "diversity-floor",
       "count": 15,
       "sample": [
-        "[ai] degraded: 11 distinct domains < floor 20",
-        "[models] degraded: 11 distinct domains < floor 20",
+        "[ai] degraded: 10 distinct domains < floor 20",
+        "[models] degraded: 10 distinct domains < floor 20",
         "[platform] degraded: 16 distinct domains < floor 20"
       ]
     },
     {
       "category": "ai-fallback",
-      "count": 1493,
+      "count": 1481,
       "sample": [
         "[ai/cluster-ai-0] Ollama unavailable — falling back to deterministic extraction",
         "[ai/cluster-ai-1] Ollama unavailable — falling back to deterministic extraction",
@@ -68,7 +68,7 @@
     },
     {
       "category": "editorial-hold",
-      "count": 14,
+      "count": 16,
       "sample": [
         "AI unavailable for entry 2 (ollama-cloud HTTP 402) and no facts — article held",
         "AI unavailable for entry 3 (ollama-cloud HTTP 402) and no facts — article held",
@@ -77,11 +77,11 @@
     },
     {
       "category": "copyright-gate",
-      "count": 31,
+      "count": 34,
       "sample": [
-        "Copyright gate failed for rank 5 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 4 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
         "Copyright gate failed for rank 6 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 7 (verbatim-overlap, verbatim-overlap); article dropped — failing closed"
+        "Copyright gate failed for rank 8 (verbatim-overlap); article dropped — failing closed"
       ]
     }
   ],
@@ -89,7 +89,7 @@
     "failedSources": 62,
     "degradedTopics": 5,
     "articlesDropped": 0,
-    "heldArticles": 20,
+    "heldArticles": 17,
     "usedFallback": true
   },
   "summary": {
@@ -104,52 +104,52 @@
       {
         "rank": 1,
         "topic": "security",
-        "headline": "RHSA-2026:104741: Important: nodejs:24 security, bug fix, and enhancement update"
+        "headline": "RHSA-2026:105880: Important: gimp security update"
       },
       {
         "rank": 2,
         "topic": "security",
-        "headline": "RHSA-2026:104736: Moderate: python3.9 security update"
+        "headline": "RHSA-2026:105069: Critical: edk2 security update"
       },
       {
         "rank": 3,
         "topic": "security",
-        "headline": "RHSA-2026:104710: Critical: edk2 security update"
+        "headline": "RHSA-2026:104779: Moderate: grafana security update"
       },
       {
         "rank": 4,
         "topic": "security",
-        "headline": "RHSA-2026:104730: Important: python-pyasn1 security update"
+        "headline": "CrowdStrike upgrades Falcon Cloud Security platform as ARR surpasses $1B"
       },
       {
         "rank": 5,
-        "topic": "ai",
-        "headline": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI"
+        "topic": "platform",
+        "headline": "Private vulnerability reporting is reshaping open source security on GitHub"
       },
       {
         "rank": 6,
         "topic": "ai",
-        "headline": "Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation"
-      },
-      {
-        "rank": 7,
-        "topic": "ai",
-        "headline": "Anthropic begins trading in the biggest IPO on record despite fears surrounding AI"
-      },
-      {
-        "rank": 8,
-        "topic": "ai",
         "headline": "Anthropic CEO delays model training, urges AI guardrails"
       },
       {
-        "rank": 9,
+        "rank": 7,
+        "topic": "kubernetes",
+        "headline": "v2.16.0"
+      },
+      {
+        "rank": 8,
         "topic": "models",
-        "headline": "State of Open Source on Hugging Face: Fall 2026"
+        "headline": "Cerebras and NVIDIA Split the Work of AI Inference"
+      },
+      {
+        "rank": 9,
+        "topic": "ai",
+        "headline": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat"
       },
       {
         "rank": 10,
-        "topic": "kubernetes",
-        "headline": "Migrating virtual machines to Red Hat OpenShift Service on AWS"
+        "topic": "ai",
+        "headline": "Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers"
       }
     ],
     "articleCount": 0
