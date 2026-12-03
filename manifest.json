@@ -1,29 +1,29 @@
 {
   "schemaVersion": "ardur-content-pipeline/v1",
   "cycle": {
-    "id": "2026-12-02T06:00:00.000Z",
-    "windowStart": "2026-12-02T06:00:00.000Z",
-    "windowEnd": "2026-12-02T12:00:00.000Z"
+    "id": "2026-12-03T06:00:00.000Z",
+    "windowStart": "2026-12-03T06:00:00.000Z",
+    "windowEnd": "2026-12-03T12:00:00.000Z"
   },
   "status": "degraded",
-  "publishedAt": "2026-12-02T10:28:52.141Z",
-  "nextRefreshAt": "2026-12-02T12:00:00.000Z",
+  "publishedAt": "2026-12-03T06:56:19.820Z",
+  "nextRefreshAt": "2026-12-03T12:00:00.000Z",
   "runIds": {
-    "aggregation": "8c06fdf2-a929-40c8-b820-d44fa3fd222e",
-    "ranking": "rank-afcc9c57",
-    "top10": "top10:2026-12-02T06:00:00.000Z",
-    "articles": "synth-top10:2026-12-02T06:00:00.000Z-2026-12-02T10:29:07.644Z"
+    "aggregation": "839b5bff-5909-49f5-9a8c-1a8f3b520131",
+    "ranking": "rank-ed8b5cb5",
+    "top10": "top10:2026-12-03T06:00:00.000Z",
+    "articles": "synth-top10:2026-12-03T06:00:00.000Z-2026-12-03T06:56:36.205Z"
   },
   "artifacts": {
-    "aggregation": "cycles/2026-12-02T06-00-00.000Z/aggregation.json",
-    "ranking": "cycles/2026-12-02T06-00-00.000Z/ranking.json",
-    "top10": "cycles/2026-12-02T06-00-00.000Z/top10.json",
+    "aggregation": "cycles/2026-12-03T06-00-00.000Z/aggregation.json",
+    "ranking": "cycles/2026-12-03T06-00-00.000Z/ranking.json",
+    "top10": "cycles/2026-12-03T06-00-00.000Z/top10.json",
     "articles": "latest/articles.json"
   },
   "warnings": [
     {
       "category": "http-error",
-      "count": 60,
+      "count": 87,
       "sample": [
         "[ai] source pytorch.org: fetch failed",
         "[ai] source arxiv.org: fetch failed",
@@ -32,11 +32,11 @@
     },
     {
       "category": "other",
-      "count": 1392,
+      "count": 1348,
       "sample": [
         "[ai] source venturebeat.com: HTTP 429 Too Many Requests",
         "[ai] source magazine.sebastianraschka.com: magazine.sebastianraschka.com feed exceeded 1500000 byte body limit",
-        "[ai/cluster-ai-6] no extractable bodies — 0 facts for this cluster"
+        "[ai/cluster-ai-2] no extractable bodies — 0 facts for this cluster"
       ]
     },
     {
@@ -52,36 +52,36 @@
       "category": "diversity-floor",
       "count": 15,
       "sample": [
-        "[ai] degraded: 7 distinct domains < floor 20",
-        "[models] degraded: 7 distinct domains < floor 20",
+        "[ai] degraded: 6 distinct domains < floor 20",
+        "[models] degraded: 6 distinct domains < floor 20",
         "[platform] degraded: 17 distinct domains < floor 20"
       ]
     },
     {
       "category": "ai-fallback",
-      "count": 1614,
+      "count": 1589,
       "sample": [
         "[ai/cluster-ai-0] Ollama unavailable — falling back to deterministic extraction",
         "[ai/cluster-ai-1] Ollama unavailable — falling back to deterministic extraction",
-        "[ai/cluster-ai-2] Ollama unavailable — falling back to deterministic extraction"
-      ]
-    },
-    {
-      "category": "copyright-gate",
-      "count": 34,
-      "sample": [
-        "Copyright gate failed for rank 1 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 5 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 7 (verbatim-overlap, verbatim-overlap); article dropped — failing closed"
+        "[ai/cluster-ai-3] Ollama unavailable — falling back to deterministic extraction"
       ]
     },
     {
       "category": "editorial-hold",
-      "count": 15,
+      "count": 14,
       "sample": [
+        "AI unavailable for entry 2 (ollama-cloud HTTP 402) and no facts — article held",
         "AI unavailable for entry 3 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 5 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 6 (ollama-cloud HTTP 402) and no facts — article held"
+        "AI unavailable for entry 4 (ollama-cloud HTTP 402) and no facts — article held"
+      ]
+    },
+    {
+      "category": "copyright-gate",
+      "count": 25,
+      "sample": [
+        "Copyright gate failed for rank 6 (verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 8 (verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 9 (verbatim-overlap, verbatim-overlap); article dropped — failing closed"
       ]
     }
   ],
@@ -89,7 +89,7 @@
     "failedSources": 66,
     "degradedTopics": 5,
     "articlesDropped": 0,
-    "heldArticles": 17,
+    "heldArticles": 26,
     "usedFallback": true
   },
   "summary": {
@@ -103,53 +103,53 @@
     "globalTop10": [
       {
         "rank": 1,
-        "topic": "kubernetes",
-        "headline": "3.17.0-rc.0 / 2026-11-30"
+        "topic": "security",
+        "headline": "RHSA-2026:107459: Important: qt5-qt3d security update"
       },
       {
         "rank": 2,
         "topic": "security",
-        "headline": "RHSA-2026:106697: Important: libfontenc security update"
+        "headline": "RHSA-2026:107407: Important: kernel-rt security, bug fix, and enhancement update"
       },
       {
         "rank": 3,
-        "topic": "security",
-        "headline": "RHSA-2026:106699: Moderate: clevis security update"
-      },
-      {
-        "rank": 4,
-        "topic": "ai",
-        "headline": "OpenAI and AWS expand partnership at re:Invent"
-      },
-      {
-        "rank": 5,
         "topic": "models",
         "headline": "Amazon Unveils New Chip to Accelerate AI Inference"
       },
       {
-        "rank": 6,
+        "rank": 4,
         "topic": "security",
-        "headline": "RHSA-2026:105696: Critical: kernel security, bug fix, and enhancement update"
+        "headline": "RHSA-2026:107043: Moderate: Satellite 6.17 security update"
+      },
+      {
+        "rank": 5,
+        "topic": "kubernetes",
+        "headline": "containerd 2.4.3"
+      },
+      {
+        "rank": 6,
+        "topic": "ai",
+        "headline": "OpenAI and SpaceX Are … Friends Again?"
       },
       {
         "rank": 7,
-        "topic": "kubernetes",
-        "headline": "Announcing Docker VMM GA"
+        "topic": "security",
+        "headline": "RHSA-2026:107424: Important: postgresql-odbc security update"
       },
       {
         "rank": 8,
-        "topic": "models",
-        "headline": "Cerebras stock soars 17% on Nvidia AI inference partnership"
+        "topic": "ai",
+        "headline": "Momentic builds software tests that adapt as products change"
       },
       {
         "rank": 9,
-        "topic": "models",
-        "headline": "Amazon pitches open-weight model Ergo against China&039;s top AI, but restricts resellers above $20 million"
+        "topic": "ai",
+        "headline": "How Leave a Nest’s CIO caught an outdated slide with his dot"
       },
       {
         "rank": 10,
-        "topic": "models",
-        "headline": "Moreh Partners With AMD to Unveil AI Inference Optimization Technology in Japan"
+        "topic": "kubernetes",
+        "headline": "Dapr Runtime v1.19.3"
       }
     ],
     "articleCount": 0
