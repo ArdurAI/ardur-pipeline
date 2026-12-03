@@ -1,29 +1,29 @@
 {
   "schemaVersion": "ardur-content-pipeline/v1",
   "cycle": {
-    "id": "2026-12-03T06:00:00.000Z",
-    "windowStart": "2026-12-03T06:00:00.000Z",
-    "windowEnd": "2026-12-03T12:00:00.000Z"
+    "id": "2026-12-03T12:00:00.000Z",
+    "windowStart": "2026-12-03T12:00:00.000Z",
+    "windowEnd": "2026-12-03T18:00:00.000Z"
   },
   "status": "degraded",
-  "publishedAt": "2026-12-03T06:56:19.820Z",
-  "nextRefreshAt": "2026-12-03T12:00:00.000Z",
+  "publishedAt": "2026-12-03T14:48:23.658Z",
+  "nextRefreshAt": "2026-12-03T18:00:00.000Z",
   "runIds": {
-    "aggregation": "839b5bff-5909-49f5-9a8c-1a8f3b520131",
-    "ranking": "rank-ed8b5cb5",
-    "top10": "top10:2026-12-03T06:00:00.000Z",
-    "articles": "synth-top10:2026-12-03T06:00:00.000Z-2026-12-03T06:56:36.205Z"
+    "aggregation": "4b1735b0-e5e1-41ba-80c2-244d63bba4b3",
+    "ranking": "rank-a4a2b56c",
+    "top10": "top10:2026-12-03T12:00:00.000Z",
+    "articles": "synth-top10:2026-12-03T12:00:00.000Z-2026-12-03T14:48:37.729Z"
   },
   "artifacts": {
-    "aggregation": "cycles/2026-12-03T06-00-00.000Z/aggregation.json",
-    "ranking": "cycles/2026-12-03T06-00-00.000Z/ranking.json",
-    "top10": "cycles/2026-12-03T06-00-00.000Z/top10.json",
+    "aggregation": "cycles/2026-12-03T12-00-00.000Z/aggregation.json",
+    "ranking": "cycles/2026-12-03T12-00-00.000Z/ranking.json",
+    "top10": "cycles/2026-12-03T12-00-00.000Z/top10.json",
     "articles": "latest/articles.json"
   },
   "warnings": [
     {
       "category": "http-error",
-      "count": 87,
+      "count": 75,
       "sample": [
         "[ai] source pytorch.org: fetch failed",
         "[ai] source arxiv.org: fetch failed",
@@ -32,11 +32,11 @@
     },
     {
       "category": "other",
-      "count": 1348,
+      "count": 1335,
       "sample": [
         "[ai] source venturebeat.com: HTTP 429 Too Many Requests",
         "[ai] source magazine.sebastianraschka.com: magazine.sebastianraschka.com feed exceeded 1500000 byte body limit",
-        "[ai/cluster-ai-2] no extractable bodies — 0 facts for this cluster"
+        "[ai/cluster-ai-5] no extractable bodies — 0 facts for this cluster"
       ]
     },
     {
@@ -52,36 +52,36 @@
       "category": "diversity-floor",
       "count": 15,
       "sample": [
-        "[ai] degraded: 6 distinct domains < floor 20",
-        "[models] degraded: 6 distinct domains < floor 20",
-        "[platform] degraded: 17 distinct domains < floor 20"
+        "[ai] degraded: 7 distinct domains < floor 20",
+        "[models] degraded: 7 distinct domains < floor 20",
+        "[platform] degraded: 15 distinct domains < floor 20"
       ]
     },
     {
       "category": "ai-fallback",
-      "count": 1589,
+      "count": 1581,
       "sample": [
         "[ai/cluster-ai-0] Ollama unavailable — falling back to deterministic extraction",
         "[ai/cluster-ai-1] Ollama unavailable — falling back to deterministic extraction",
-        "[ai/cluster-ai-3] Ollama unavailable — falling back to deterministic extraction"
-      ]
-    },
-    {
-      "category": "editorial-hold",
-      "count": 14,
-      "sample": [
-        "AI unavailable for entry 2 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 3 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 4 (ollama-cloud HTTP 402) and no facts — article held"
+        "[ai/cluster-ai-2] Ollama unavailable — falling back to deterministic extraction"
       ]
     },
     {
       "category": "copyright-gate",
-      "count": 25,
+      "count": 23,
       "sample": [
-        "Copyright gate failed for rank 6 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 8 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 9 (verbatim-overlap, verbatim-overlap); article dropped — failing closed"
+        "Copyright gate failed for rank 1 (verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 7 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 10 (verbatim-overlap); article dropped — failing closed"
+      ]
+    },
+    {
+      "category": "editorial-hold",
+      "count": 15,
+      "sample": [
+        "AI unavailable for entry 3 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 5 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 6 (ollama-cloud HTTP 402) and no facts — article held"
       ]
     }
   ],
@@ -89,7 +89,7 @@
     "failedSources": 66,
     "degradedTopics": 5,
     "articlesDropped": 0,
-    "heldArticles": 26,
+    "heldArticles": 28,
     "usedFallback": true
   },
   "summary": {
@@ -103,53 +103,53 @@
     "globalTop10": [
       {
         "rank": 1,
-        "topic": "security",
-        "headline": "RHSA-2026:107459: Important: qt5-qt3d security update"
+        "topic": "kubernetes",
+        "headline": "3.13.6 / 2026-12-02"
       },
       {
         "rank": 2,
         "topic": "security",
-        "headline": "RHSA-2026:107407: Important: kernel-rt security, bug fix, and enhancement update"
+        "headline": "RHSA-2026:107673: Important: freeradius security update"
       },
       {
         "rank": 3,
-        "topic": "models",
-        "headline": "Amazon Unveils New Chip to Accelerate AI Inference"
+        "topic": "security",
+        "headline": "RHSA-2026:107671: Moderate: insights-core security, bug fix, and enhancement update"
       },
       {
         "rank": 4,
-        "topic": "security",
-        "headline": "RHSA-2026:107043: Moderate: Satellite 6.17 security update"
+        "topic": "platform",
+        "headline": "Wednesday, December 9, 2026 Security Releases"
       },
       {
         "rank": 5,
-        "topic": "kubernetes",
-        "headline": "containerd 2.4.3"
+        "topic": "models",
+        "headline": "Amazon Unveils SRAM Chip to Speed AI Inference"
       },
       {
         "rank": 6,
-        "topic": "ai",
-        "headline": "OpenAI and SpaceX Are … Friends Again?"
+        "topic": "security",
+        "headline": "RHSA-2026:107608: Critical: kernel security update"
       },
       {
         "rank": 7,
-        "topic": "security",
-        "headline": "RHSA-2026:107424: Important: postgresql-odbc security update"
+        "topic": "ai",
+        "headline": "Anthropic, Apple Join Call For Encryption Overhaul on AI Threat"
       },
       {
         "rank": 8,
-        "topic": "ai",
-        "headline": "Momentic builds software tests that adapt as products change"
+        "topic": "security",
+        "headline": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution"
       },
       {
         "rank": 9,
-        "topic": "ai",
-        "headline": "How Leave a Nest’s CIO caught an outdated slide with his dot"
+        "topic": "platform",
+        "headline": "What Spring AI Agent Means for Koog Users"
       },
       {
         "rank": 10,
-        "topic": "kubernetes",
-        "headline": "Dapr Runtime v1.19.3"
+        "topic": "ai",
+        "headline": "Payhawk Unveils Winter '26 Edition: AI Agents Drive Towards Zero-Touch Finance"
       }
     ],
     "articleCount": 0
