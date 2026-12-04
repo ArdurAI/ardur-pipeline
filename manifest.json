@@ -1,29 +1,29 @@
 {
   "schemaVersion": "ardur-content-pipeline/v1",
   "cycle": {
-    "id": "2026-12-04T06:00:00.000Z",
-    "windowStart": "2026-12-04T06:00:00.000Z",
-    "windowEnd": "2026-12-04T12:00:00.000Z"
+    "id": "2026-12-04T18:00:00.000Z",
+    "windowStart": "2026-12-04T18:00:00.000Z",
+    "windowEnd": "2026-12-05T00:00:00.000Z"
   },
   "status": "degraded",
-  "publishedAt": "2026-12-04T07:44:42.579Z",
-  "nextRefreshAt": "2026-12-04T12:00:00.000Z",
+  "publishedAt": "2026-12-04T18:51:59.813Z",
+  "nextRefreshAt": "2026-12-05T00:00:00.000Z",
   "runIds": {
-    "aggregation": "23b4b6ad-e7e1-478f-86ea-0411cf19cb61",
-    "ranking": "rank-cddb7a6c",
-    "top10": "top10:2026-12-04T06:00:00.000Z",
-    "articles": "synth-top10:2026-12-04T06:00:00.000Z-2026-12-04T07:44:57.512Z"
+    "aggregation": "373dec2a-2ead-4b1f-8d15-58019f09b3f2",
+    "ranking": "rank-ae6ed9b1",
+    "top10": "top10:2026-12-04T18:00:00.000Z",
+    "articles": "synth-top10:2026-12-04T18:00:00.000Z-2026-12-04T18:52:16.330Z"
   },
   "artifacts": {
-    "aggregation": "cycles/2026-12-04T06-00-00.000Z/aggregation.json",
-    "ranking": "cycles/2026-12-04T06-00-00.000Z/ranking.json",
-    "top10": "cycles/2026-12-04T06-00-00.000Z/top10.json",
+    "aggregation": "cycles/2026-12-04T18-00-00.000Z/aggregation.json",
+    "ranking": "cycles/2026-12-04T18-00-00.000Z/ranking.json",
+    "top10": "cycles/2026-12-04T18-00-00.000Z/top10.json",
     "articles": "latest/articles.json"
   },
   "warnings": [
     {
       "category": "http-error",
-      "count": 87,
+      "count": 90,
       "sample": [
         "[ai] source arxiv.org: fetch failed",
         "[ai] source arxiv.org: fetch failed",
@@ -32,11 +32,11 @@
     },
     {
       "category": "other",
-      "count": 1309,
+      "count": 1360,
       "sample": [
         "[ai] source venturebeat.com: HTTP 429 Too Many Requests",
         "[ai] source magazine.sebastianraschka.com: magazine.sebastianraschka.com feed exceeded 1500000 byte body limit",
-        "[ai/cluster-ai-7] no extractable bodies — 0 facts for this cluster"
+        "[ai/cluster-ai-3] no extractable bodies — 0 facts for this cluster"
       ]
     },
     {
@@ -52,14 +52,14 @@
       "category": "diversity-floor",
       "count": 15,
       "sample": [
-        "[ai] degraded: 8 distinct domains < floor 20",
-        "[models] degraded: 8 distinct domains < floor 20",
-        "[platform] degraded: 15 distinct domains < floor 20"
+        "[ai] degraded: 9 distinct domains < floor 20",
+        "[models] degraded: 9 distinct domains < floor 20",
+        "[platform] degraded: 19 distinct domains < floor 20"
       ]
     },
     {
       "category": "ai-fallback",
-      "count": 1557,
+      "count": 1667,
       "sample": [
         "[ai/cluster-ai-0] Ollama unavailable — falling back to deterministic extraction",
         "[ai/cluster-ai-1] Ollama unavailable — falling back to deterministic extraction",
@@ -67,29 +67,29 @@
       ]
     },
     {
-      "category": "copyright-gate",
-      "count": 32,
+      "category": "editorial-hold",
+      "count": 8,
       "sample": [
-        "Copyright gate failed for rank 1 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 3 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 4 (verbatim-overlap); article dropped — failing closed"
+        "AI unavailable for entry 1 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 5 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 9 (ollama-cloud HTTP 402) and no facts — article held"
       ]
     },
     {
-      "category": "editorial-hold",
-      "count": 13,
+      "category": "copyright-gate",
+      "count": 24,
       "sample": [
-        "AI unavailable for entry 3 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 4 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 8 (ollama-cloud HTTP 402) and no facts — article held"
+        "Copyright gate failed for rank 1 (verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 4 (verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 5 (verbatim-overlap); article dropped — failing closed"
       ]
     }
   ],
   "health": {
-    "failedSources": 70,
+    "failedSources": 68,
     "degradedTopics": 5,
     "articlesDropped": 0,
-    "heldArticles": 19,
+    "heldArticles": 27,
     "usedFallback": true
   },
   "summary": {
@@ -104,52 +104,52 @@
       {
         "rank": 1,
         "topic": "security",
-        "headline": "RHSA-2026:105018: Important: Red Hat build of Cryostat 4.3.0: new RHEL 9 container image security update"
+        "headline": "RHSA-2026:103508: Important: OpenShift Container Platform 4.18.61 bug fix and security update"
       },
       {
         "rank": 2,
-        "topic": "kubernetes",
-        "headline": "Friday Five — December 4, 2026 | Red Hat"
+        "topic": "security",
+        "headline": "RHSA-2026:108700: Critical: kernel security update"
       },
       {
         "rank": 3,
-        "topic": "security",
-        "headline": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets"
+        "topic": "platform",
+        "headline": "Kotlin Ecosystem Security Digest 1"
       },
       {
         "rank": 4,
-        "topic": "security",
-        "headline": "RHSA-2026:103508: Important: OpenShift Container Platform 4.18.61 bug fix and security update"
+        "topic": "ai",
+        "headline": "Where Will Anthropic Stock Be in 5 Years?"
       },
       {
         "rank": 5,
         "topic": "ai",
-        "headline": "OpenAI trails internal fourth-quarter revenue targets, WSJ reports"
+        "headline": "Anthropic, OpenAI Face Formal EU Probes Over AI Agent Escapes"
       },
       {
         "rank": 6,
-        "topic": "platform",
-        "headline": "Evaluating JEV decision model as a security control"
+        "topic": "kubernetes",
+        "headline": "v1.38.0-rc.0"
       },
       {
         "rank": 7,
         "topic": "security",
-        "headline": "Hackers exploit new Acronis Backup vulnerability in the wild"
+        "headline": "Exposing a Vulnerable Keycloak Server to the Internet, Fri, Dec 4th"
       },
       {
         "rank": 8,
-        "topic": "models",
-        "headline": "Amazon Enters the Open Model Race With Ergo"
+        "topic": "kubernetes",
+        "headline": "v1.39.0-alpha.0"
       },
       {
         "rank": 9,
         "topic": "ai",
-        "headline": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies"
+        "headline": "Confidential Anthropic and OpenAI research prompted the call to move to post-quantum cryptography"
       },
       {
         "rank": 10,
-        "topic": "ai",
-        "headline": "MiniMax shares soar 42% on debut of AI model built for Huawei"
+        "topic": "kubernetes",
+        "headline": "Datadog at NeurIPS 2026"
       }
     ],
     "articleCount": 0
