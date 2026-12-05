@@ -1,42 +1,42 @@
 {
   "schemaVersion": "ardur-content-pipeline/v1",
   "cycle": {
-    "id": "2026-12-05T00:00:00.000Z",
-    "windowStart": "2026-12-05T00:00:00.000Z",
-    "windowEnd": "2026-12-05T06:00:00.000Z"
+    "id": "2026-12-05T06:00:00.000Z",
+    "windowStart": "2026-12-05T06:00:00.000Z",
+    "windowEnd": "2026-12-05T12:00:00.000Z"
   },
   "status": "degraded",
-  "publishedAt": "2026-12-05T02:22:08.026Z",
-  "nextRefreshAt": "2026-12-05T06:00:00.000Z",
+  "publishedAt": "2026-12-05T07:22:45.859Z",
+  "nextRefreshAt": "2026-12-05T12:00:00.000Z",
   "runIds": {
-    "aggregation": "f6595553-6ddd-4ed3-a06f-22343d357ba6",
-    "ranking": "rank-a2f91aa1",
-    "top10": "top10:2026-12-05T00:00:00.000Z",
-    "articles": "synth-top10:2026-12-05T00:00:00.000Z-2026-12-05T02:22:24.790Z"
+    "aggregation": "ed290693-f4a8-49e2-94a8-62af06b31936",
+    "ranking": "rank-ca5d0f08",
+    "top10": "top10:2026-12-05T06:00:00.000Z",
+    "articles": "synth-top10:2026-12-05T06:00:00.000Z-2026-12-05T07:23:01.753Z"
   },
   "artifacts": {
-    "aggregation": "cycles/2026-12-05T00-00-00.000Z/aggregation.json",
-    "ranking": "cycles/2026-12-05T00-00-00.000Z/ranking.json",
-    "top10": "cycles/2026-12-05T00-00-00.000Z/top10.json",
+    "aggregation": "cycles/2026-12-05T06-00-00.000Z/aggregation.json",
+    "ranking": "cycles/2026-12-05T06-00-00.000Z/ranking.json",
+    "top10": "cycles/2026-12-05T06-00-00.000Z/top10.json",
     "articles": "latest/articles.json"
   },
   "warnings": [
     {
       "category": "http-error",
-      "count": 81,
+      "count": 84,
       "sample": [
-        "[ai] source pytorch.org: fetch failed",
+        "[ai] source arxiv.org: fetch failed",
         "[ai] source arxiv.org: fetch failed",
         "[ai] source arxiv.org: fetch failed"
       ]
     },
     {
       "category": "other",
-      "count": 1295,
+      "count": 1209,
       "sample": [
         "[ai] source venturebeat.com: HTTP 429 Too Many Requests",
         "[ai] source magazine.sebastianraschka.com: magazine.sebastianraschka.com feed exceeded 1500000 byte body limit",
-        "[ai/cluster-ai-1] google-news redirect — no extractable body: https://news.google.com/rss/articles/CBMic0FVX3lxTE9WZUVPQlRLN192bk5Pdm5ZM0VmSF9pR24wTmVoNkFLQmdqU1JQT0I5ZWpjNDFwVUhSQTBVRkczckpvSTMzOTdfS1hneXFXa0cxenZOTVI0OGs2MDZOX1ZIZ183RFNPVGgtSkpKYkJhRmV3OVk?oc=5"
+        "[ai/cluster-ai-1] no extractable bodies — 0 facts for this cluster"
       ]
     },
     {
@@ -50,16 +50,16 @@
     },
     {
       "category": "diversity-floor",
-      "count": 12,
+      "count": 15,
       "sample": [
         "[ai] degraded: 8 distinct domains < floor 20",
         "[models] degraded: 8 distinct domains < floor 20",
-        "[kubernetes] degraded: 14 distinct domains < floor 20"
+        "[platform] degraded: 19 distinct domains < floor 20"
       ]
     },
     {
       "category": "ai-fallback",
-      "count": 1623,
+      "count": 1493,
       "sample": [
         "[ai/cluster-ai-0] Ollama unavailable — falling back to deterministic extraction",
         "[ai/cluster-ai-2] Ollama unavailable — falling back to deterministic extraction",
@@ -68,28 +68,28 @@
     },
     {
       "category": "editorial-hold",
-      "count": 11,
+      "count": 16,
       "sample": [
         "AI unavailable for entry 1 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 3 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 6 (ollama-cloud HTTP 402) and no facts — article held"
+        "AI unavailable for entry 2 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 10 (ollama-cloud HTTP 402) and no facts — article held"
       ]
     },
     {
       "category": "copyright-gate",
-      "count": 29,
+      "count": 28,
       "sample": [
-        "Copyright gate failed for rank 1 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 3 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 6 (verbatim-overlap, verbatim-overlap); article dropped — failing closed"
+        "Copyright gate failed for rank 1 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 2 (verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 8 (verbatim-overlap, verbatim-overlap); article dropped — failing closed"
       ]
     }
   ],
   "health": {
     "failedSources": 68,
-    "degradedTopics": 4,
+    "degradedTopics": 5,
     "articlesDropped": 0,
-    "heldArticles": 22,
+    "heldArticles": 23,
     "usedFallback": true
   },
   "summary": {
@@ -104,17 +104,17 @@
       {
         "rank": 1,
         "topic": "ai",
-        "headline": "Sierra completes 3 months of work in 2 days with Codex"
+        "headline": "Confidential Anthropic and OpenAI research prompted the call to move to post-quantum cryptography"
       },
       {
         "rank": 2,
-        "topic": "security",
-        "headline": "RHSA-2026:108721: Critical: kernel security update"
+        "topic": "ai",
+        "headline": "Sierra completes 3 months of work in 2 days with Codex"
       },
       {
         "rank": 3,
-        "topic": "ai",
-        "headline": "Anthropic and OpenAI’s AI models are highly vulnerable to Chinese hackers: report"
+        "topic": "security",
+        "headline": "RHSA-2026:108721: Critical: kernel security update"
       },
       {
         "rank": 4,
@@ -123,33 +123,33 @@
       },
       {
         "rank": 5,
+        "topic": "ai",
+        "headline": "Quoting Lawrence Lessig"
+      },
+      {
+        "rank": 6,
         "topic": "security",
         "headline": "Exposing a Vulnerable Keycloak Server to the Internet, Fri, Dec 4th"
       },
       {
-        "rank": 6,
-        "topic": "ai",
-        "headline": "Confidential Anthropic and OpenAI research prompted the call to move to post-quantum cryptography"
-      },
-      {
         "rank": 7,
-        "topic": "ai",
-        "headline": "Expanding AI access for California’s public servants"
-      },
-      {
-        "rank": 8,
-        "topic": "platform",
-        "headline": "Kotlin Ecosystem Security Digest 1"
-      },
-      {
-        "rank": 9,
         "topic": "kubernetes",
         "headline": "v1.39.0-alpha.0"
       },
       {
+        "rank": 8,
+        "topic": "ai",
+        "headline": "OpenAI’s revenue growth rate is reportedly stagnating after GPT-6.2’s disappointing debut"
+      },
+      {
+        "rank": 9,
+        "topic": "platform",
+        "headline": "Kotlin Ecosystem Security Digest 1"
+      },
+      {
         "rank": 10,
         "topic": "security",
-        "headline": "Critical JetBrains TeamCity flaw exploited to hijack build agents"
+        "headline": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks"
       }
     ],
     "articleCount": 0
