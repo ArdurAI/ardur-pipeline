@@ -1,23 +1,23 @@
 {
   "schemaVersion": "ardur-content-pipeline/v1",
   "cycle": {
-    "id": "2026-12-05T12:00:00.000Z",
-    "windowStart": "2026-12-05T12:00:00.000Z",
-    "windowEnd": "2026-12-05T18:00:00.000Z"
+    "id": "2026-12-05T18:00:00.000Z",
+    "windowStart": "2026-12-05T18:00:00.000Z",
+    "windowEnd": "2026-12-06T00:00:00.000Z"
   },
   "status": "degraded",
-  "publishedAt": "2026-12-05T13:06:27.491Z",
-  "nextRefreshAt": "2026-12-05T18:00:00.000Z",
+  "publishedAt": "2026-12-05T20:18:44.522Z",
+  "nextRefreshAt": "2026-12-06T00:00:00.000Z",
   "runIds": {
-    "aggregation": "d1afde8b-deb4-4c12-9f1e-bffa4e26b113",
-    "ranking": "rank-6662d8cc",
-    "top10": "top10:2026-12-05T12:00:00.000Z",
-    "articles": "synth-top10:2026-12-05T12:00:00.000Z-2026-12-05T13:06:42.386Z"
+    "aggregation": "e2b11cc3-dbe0-4d97-977b-e29138fcb415",
+    "ranking": "rank-3568e6f8",
+    "top10": "top10:2026-12-05T18:00:00.000Z",
+    "articles": "synth-top10:2026-12-05T18:00:00.000Z-2026-12-05T20:18:58.338Z"
   },
   "artifacts": {
-    "aggregation": "cycles/2026-12-05T12-00-00.000Z/aggregation.json",
-    "ranking": "cycles/2026-12-05T12-00-00.000Z/ranking.json",
-    "top10": "cycles/2026-12-05T12-00-00.000Z/top10.json",
+    "aggregation": "cycles/2026-12-05T18-00-00.000Z/aggregation.json",
+    "ranking": "cycles/2026-12-05T18-00-00.000Z/ranking.json",
+    "top10": "cycles/2026-12-05T18-00-00.000Z/top10.json",
     "articles": "latest/articles.json"
   },
   "warnings": [
@@ -32,11 +32,11 @@
     },
     {
       "category": "other",
-      "count": 1169,
+      "count": 1193,
       "sample": [
         "[ai] source venturebeat.com: HTTP 429 Too Many Requests",
         "[ai] source magazine.sebastianraschka.com: magazine.sebastianraschka.com feed exceeded 1500000 byte body limit",
-        "[ai/cluster-ai-0] no extractable bodies — 0 facts for this cluster"
+        "[ai/cluster-ai-7] no extractable bodies — 0 facts for this cluster"
       ]
     },
     {
@@ -54,34 +54,34 @@
       "sample": [
         "[ai] degraded: 9 distinct domains < floor 20",
         "[models] degraded: 9 distinct domains < floor 20",
-        "[platform] degraded: 11 distinct domains < floor 20"
+        "[platform] degraded: 12 distinct domains < floor 20"
       ]
     },
     {
       "category": "ai-fallback",
-      "count": 1395,
+      "count": 1397,
       "sample": [
+        "[ai/cluster-ai-0] Ollama unavailable — falling back to deterministic extraction",
         "[ai/cluster-ai-1] Ollama unavailable — falling back to deterministic extraction",
-        "[ai/cluster-ai-2] Ollama unavailable — falling back to deterministic extraction",
-        "[ai/cluster-ai-3] Ollama unavailable — falling back to deterministic extraction"
+        "[ai/cluster-ai-2] Ollama unavailable — falling back to deterministic extraction"
       ]
     },
     {
       "category": "copyright-gate",
-      "count": 31,
+      "count": 34,
       "sample": [
-        "Copyright gate failed for rank 1 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 4 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 5 (verbatim-overlap); article dropped — failing closed"
+        "Copyright gate failed for rank 1 (verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 2 (verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 4 (verbatim-overlap, verbatim-overlap); article dropped — failing closed"
       ]
     },
     {
       "category": "editorial-hold",
-      "count": 11,
+      "count": 12,
       "sample": [
-        "AI unavailable for entry 3 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 6 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 6 (ollama-cloud HTTP 402) and no facts — article held"
+        "AI unavailable for entry 4 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 5 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 9 (ollama-cloud HTTP 402) and no facts — article held"
       ]
     }
   ],
@@ -89,7 +89,7 @@
     "failedSources": 68,
     "degradedTopics": 5,
     "articlesDropped": 0,
-    "heldArticles": 20,
+    "heldArticles": 17,
     "usedFallback": true
   },
   "summary": {
@@ -104,52 +104,52 @@
       {
         "rank": 1,
         "topic": "ai",
-        "headline": "OpenAI denies Martin Shkreli&039;s unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption"
+        "headline": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade"
       },
       {
         "rank": 2,
-        "topic": "platform",
-        "headline": "Google Open-Sources ABFS to Accelerate Development in Large Git Repositories"
+        "topic": "ai",
+        "headline": "Joint statement from OpenAI and Anthropic on recent advances in cryptography"
       },
       {
         "rank": 3,
-        "topic": "models",
-        "headline": "Amazon Ergo Open Weight Model Comparison"
+        "topic": "security",
+        "headline": "RHSA-2026:109165: Critical: kernel security, bug fix, and enhancement update"
       },
       {
         "rank": 4,
         "topic": "ai",
-        "headline": "OpenAI&039;s latest AI models can now break into a complex simulated network without any human help"
+        "headline": "Anthropic, OpenAI to Finish Post-Quantum Migration by June 2027"
       },
       {
         "rank": 5,
         "topic": "ai",
-        "headline": "Anthropic refuses to give the UK Parliament an unredacted METR safety report"
+        "headline": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents"
       },
       {
         "rank": 6,
-        "topic": "ai",
-        "headline": "OpenAI is leaping blind into its IPO, even with Anthropic paving the way"
+        "topic": "security",
+        "headline": "Anthropic, OpenAI confirm flaws in cryptography securing the internet"
       },
       {
         "rank": 7,
-        "topic": "security",
-        "headline": "RHSA-2026:108700: Critical: kernel security update"
+        "topic": "platform",
+        "headline": "Google Open-Sources ABFS to Accelerate Development in Large Git Repositories"
       },
       {
         "rank": 8,
-        "topic": "models",
-        "headline": "Fantastic ML Discoveries and Where to Find Them"
+        "topic": "platform",
+        "headline": "Fragments: December 5"
       },
       {
         "rank": 9,
-        "topic": "kubernetes",
-        "headline": "v1.38.0-rc.0"
+        "topic": "models",
+        "headline": "Amazon Ergo Open Weight Model Comparison"
       },
       {
         "rank": 10,
-        "topic": "security",
-        "headline": "Exposing a Vulnerable Keycloak Server to the Internet, Fri, Dec 4th"
+        "topic": "kubernetes",
+        "headline": "Amazon Ergo vs. GPT-6.2 Astra: Nearly identical performance at 2x the cost and 280% slower"
       }
     ],
     "articleCount": 0
