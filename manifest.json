@@ -1,23 +1,23 @@
 {
   "schemaVersion": "ardur-content-pipeline/v1",
   "cycle": {
-    "id": "2026-12-06T12:00:00.000Z",
-    "windowStart": "2026-12-06T12:00:00.000Z",
-    "windowEnd": "2026-12-06T18:00:00.000Z"
+    "id": "2026-12-06T18:00:00.000Z",
+    "windowStart": "2026-12-06T18:00:00.000Z",
+    "windowEnd": "2026-12-07T00:00:00.000Z"
   },
   "status": "degraded",
-  "publishedAt": "2026-12-06T13:03:04.760Z",
-  "nextRefreshAt": "2026-12-06T18:00:00.000Z",
+  "publishedAt": "2026-12-06T20:18:54.412Z",
+  "nextRefreshAt": "2026-12-07T00:00:00.000Z",
   "runIds": {
-    "aggregation": "ea62d142-1964-4351-9866-f0e6d6299dd7",
-    "ranking": "rank-bbcb34dd",
-    "top10": "top10:2026-12-06T12:00:00.000Z",
-    "articles": "synth-top10:2026-12-06T12:00:00.000Z-2026-12-06T13:03:18.528Z"
+    "aggregation": "b01d8359-1394-4980-bb1d-2b02cb844ef9",
+    "ranking": "rank-09e86ae9",
+    "top10": "top10:2026-12-06T18:00:00.000Z",
+    "articles": "synth-top10:2026-12-06T18:00:00.000Z-2026-12-06T20:19:11.452Z"
   },
   "artifacts": {
-    "aggregation": "cycles/2026-12-06T12-00-00.000Z/aggregation.json",
-    "ranking": "cycles/2026-12-06T12-00-00.000Z/ranking.json",
-    "top10": "cycles/2026-12-06T12-00-00.000Z/top10.json",
+    "aggregation": "cycles/2026-12-06T18-00-00.000Z/aggregation.json",
+    "ranking": "cycles/2026-12-06T18-00-00.000Z/ranking.json",
+    "top10": "cycles/2026-12-06T18-00-00.000Z/top10.json",
     "articles": "latest/articles.json"
   },
   "warnings": [
@@ -32,11 +32,11 @@
     },
     {
       "category": "other",
-      "count": 1156,
+      "count": 1168,
       "sample": [
         "[ai] source venturebeat.com: HTTP 429 Too Many Requests",
         "[ai] source magazine.sebastianraschka.com: magazine.sebastianraschka.com feed exceeded 1500000 byte body limit",
-        "[ai/cluster-ai-6] no extractable bodies — 0 facts for this cluster"
+        "[ai/cluster-ai-1] google-news redirect — no extractable body: https://news.google.com/rss/articles/CBMic0FVX3lxTE9WZUVPQlRLN192bk5Pdm5ZM0VmSF9pR24wTmVoNkFLQmdqU1JQT0I5ZWpjNDFwVUhSQTBVRkczckpvSTMzOTdfS1hneXFXa0cxenZOTVI0OGs2MDZOX1ZIZ183RFNPVGgtSkpKYkJhRmV3OVk?oc=5"
       ]
     },
     {
@@ -54,12 +54,12 @@
       "sample": [
         "[ai] degraded: 5 distinct domains < floor 20",
         "[models] degraded: 5 distinct domains < floor 20",
-        "[platform] degraded: 4 distinct domains < floor 20"
+        "[platform] degraded: 5 distinct domains < floor 20"
       ]
     },
     {
       "category": "ai-fallback",
-      "count": 1049,
+      "count": 1125,
       "sample": [
         "[ai/cluster-ai-0] Ollama unavailable — falling back to deterministic extraction",
         "[ai/cluster-ai-1] Ollama unavailable — falling back to deterministic extraction",
@@ -68,28 +68,28 @@
     },
     {
       "category": "copyright-gate",
-      "count": 42,
+      "count": 38,
       "sample": [
         "Copyright gate failed for rank 1 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 3 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 5 (verbatim-overlap); article dropped — failing closed"
+        "Copyright gate failed for rank 2 (verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 4 (verbatim-overlap, verbatim-overlap); article dropped — failing closed"
       ]
     },
     {
       "category": "editorial-hold",
-      "count": 14,
+      "count": 13,
       "sample": [
-        "AI unavailable for entry 3 (ollama-cloud HTTP 402) and no facts — article held",
         "AI unavailable for entry 5 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 9 (ollama-cloud HTTP 402) and no facts — article held"
+        "AI unavailable for entry 7 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 5 (ollama-cloud HTTP 402) and no facts — article held"
       ]
     }
   ],
   "health": {
     "failedSources": 68,
     "degradedTopics": 5,
-    "articlesDropped": 1,
-    "heldArticles": 9,
+    "articlesDropped": 0,
+    "heldArticles": 13,
     "usedFallback": true
   },
   "summary": {
@@ -113,43 +113,43 @@
       },
       {
         "rank": 3,
-        "topic": "ai",
-        "headline": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade"
-      },
-      {
-        "rank": 4,
         "topic": "security",
         "headline": "RHSA-2026:109177: Critical: kernel security update"
       },
       {
+        "rank": 4,
+        "topic": "ai",
+        "headline": "OpenAI, Anthropic say their nonpublic cryptography research presents no ‘immediate threat to the public’"
+      },
+      {
         "rank": 5,
         "topic": "ai",
-        "headline": "OpenAI and Anthropic say their discovery prompted US encryption warning"
+        "headline": "Chinese AI developers target Google&039;s Gemini 4 for distillation after Anthropic and OpenAI lock down their models"
       },
       {
         "rank": 6,
         "topic": "platform",
-        "headline": "Microsoft Makes Foundry Local and GitHub Enterprise Local Generally Available on Azure Local"
+        "headline": "Datadog Open-Sources PG Proxy to Unify PostgreSQL Pooling and Routing"
       },
       {
         "rank": 7,
         "topic": "models",
-        "headline": "Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won&039;t pay until humans understand it"
+        "headline": "Amazon Embraces Open Model Boom"
       },
       {
         "rank": 8,
-        "topic": "models",
-        "headline": "Pangram&039;s own CEO says people trust the AI detector more than they should"
+        "topic": "platform",
+        "headline": "Microsoft Makes Foundry Local and GitHub Enterprise Local Generally Available on Azure Local"
       },
       {
         "rank": 9,
         "topic": "kubernetes",
-        "headline": "Kubernetes Services, how ClusterIP, NodePort and LoadBalancer work"
+        "headline": "The migration pattern that turns rollback into a config change, not a fire drill"
       },
       {
         "rank": 10,
-        "topic": "models",
-        "headline": "AI models may be building Plato&039;s vision of one shared factual world"
+        "topic": "kubernetes",
+        "headline": "Try again, please: Why coding agents should go back and check their work."
       }
     ],
     "articleCount": 0
