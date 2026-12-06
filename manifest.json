@@ -1,38 +1,38 @@
 {
   "schemaVersion": "ardur-content-pipeline/v1",
   "cycle": {
-    "id": "2026-12-06T00:00:00.000Z",
-    "windowStart": "2026-12-06T00:00:00.000Z",
-    "windowEnd": "2026-12-06T06:00:00.000Z"
+    "id": "2026-12-06T06:00:00.000Z",
+    "windowStart": "2026-12-06T06:00:00.000Z",
+    "windowEnd": "2026-12-06T12:00:00.000Z"
   },
   "status": "degraded",
-  "publishedAt": "2026-12-06T03:05:50.498Z",
-  "nextRefreshAt": "2026-12-06T06:00:00.000Z",
+  "publishedAt": "2026-12-06T07:09:51.668Z",
+  "nextRefreshAt": "2026-12-06T12:00:00.000Z",
   "runIds": {
-    "aggregation": "d80d1892-0ce2-4d69-aeed-5b82c319d874",
-    "ranking": "rank-2926cc0d",
-    "top10": "top10:2026-12-06T00:00:00.000Z",
-    "articles": "synth-top10:2026-12-06T00:00:00.000Z-2026-12-06T03:06:03.088Z"
+    "aggregation": "f257f618-eefa-4262-a094-6bab9d8e4419",
+    "ranking": "rank-813de5e6",
+    "top10": "top10:2026-12-06T06:00:00.000Z",
+    "articles": "synth-top10:2026-12-06T06:00:00.000Z-2026-12-06T07:10:07.367Z"
   },
   "artifacts": {
-    "aggregation": "cycles/2026-12-06T00-00-00.000Z/aggregation.json",
-    "ranking": "cycles/2026-12-06T00-00-00.000Z/ranking.json",
-    "top10": "cycles/2026-12-06T00-00-00.000Z/top10.json",
+    "aggregation": "cycles/2026-12-06T06-00-00.000Z/aggregation.json",
+    "ranking": "cycles/2026-12-06T06-00-00.000Z/ranking.json",
+    "top10": "cycles/2026-12-06T06-00-00.000Z/top10.json",
     "articles": "latest/articles.json"
   },
   "warnings": [
     {
       "category": "http-error",
-      "count": 84,
+      "count": 69,
       "sample": [
         "[ai] source arxiv.org: fetch failed",
-        "[ai] source arxiv.org: fetch failed",
-        "[ai] source pytorch.org: fetch failed"
+        "[ai] source pytorch.org: fetch failed",
+        "[ai] source arxiv.org: fetch failed"
       ]
     },
     {
       "category": "other",
-      "count": 1145,
+      "count": 1165,
       "sample": [
         "[ai] source venturebeat.com: HTTP 429 Too Many Requests",
         "[ai] source magazine.sebastianraschka.com: magazine.sebastianraschka.com feed exceeded 1500000 byte body limit",
@@ -40,47 +40,56 @@
       ]
     },
     {
+      "category": "blocked-fetch",
+      "count": 6,
+      "sample": [
+        "[ai] source importai.substack.com: HTTP 403 Forbidden",
+        "[models] source importai.substack.com: HTTP 403 Forbidden",
+        "[ai] source importai.substack.com: HTTP 403 Forbidden"
+      ]
+    },
+    {
       "category": "diversity-floor",
       "count": 15,
       "sample": [
-        "[ai] degraded: 9 distinct domains < floor 20",
-        "[models] degraded: 9 distinct domains < floor 20",
-        "[platform] degraded: 8 distinct domains < floor 20"
+        "[ai] degraded: 5 distinct domains < floor 20",
+        "[models] degraded: 5 distinct domains < floor 20",
+        "[platform] degraded: 5 distinct domains < floor 20"
       ]
     },
     {
       "category": "ai-fallback",
-      "count": 1221,
+      "count": 1116,
       "sample": [
         "[ai/cluster-ai-0] Ollama unavailable — falling back to deterministic extraction",
         "[ai/cluster-ai-1] Ollama unavailable — falling back to deterministic extraction",
-        "[ai/cluster-ai-2] fetch budget exhausted (30) — 14 of 16 URLs fetched for this cluster"
+        "[ai/cluster-ai-2] fetch budget exhausted (30) — 13 of 15 URLs fetched for this cluster"
       ]
     },
     {
       "category": "copyright-gate",
-      "count": 38,
+      "count": 40,
       "sample": [
-        "Copyright gate failed for rank 1 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 3 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 4 (verbatim-overlap); article dropped — failing closed"
+        "Copyright gate failed for rank 1 (verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 2 (verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 4 (verbatim-overlap, verbatim-overlap); article dropped — failing closed"
       ]
     },
     {
       "category": "editorial-hold",
-      "count": 11,
+      "count": 13,
       "sample": [
         "AI unavailable for entry 4 (ollama-cloud HTTP 402) and no facts — article held",
         "AI unavailable for entry 5 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 5 (ollama-cloud HTTP 402) and no facts — article held"
+        "AI unavailable for entry 7 (ollama-cloud HTTP 402) and no facts — article held"
       ]
     }
   ],
   "health": {
-    "failedSources": 64,
+    "failedSources": 68,
     "degradedTopics": 5,
     "articlesDropped": 0,
-    "heldArticles": 13,
+    "heldArticles": 11,
     "usedFallback": true
   },
   "summary": {
@@ -99,13 +108,13 @@
       },
       {
         "rank": 2,
-        "topic": "security",
-        "headline": "RHSA-2026:109178: Critical: kernel-rt security update"
+        "topic": "ai",
+        "headline": "Joint statement from OpenAI and Anthropic on recent advances in cryptography"
       },
       {
         "rank": 3,
-        "topic": "ai",
-        "headline": "Joint statement from OpenAI and Anthropic on recent advances in cryptography"
+        "topic": "security",
+        "headline": "RHSA-2026:109179: Critical: kernel security update"
       },
       {
         "rank": 4,
@@ -115,32 +124,32 @@
       {
         "rank": 5,
         "topic": "ai",
-        "headline": "Anthropic and OpenAI Tighten Access to Research After Encryption Threat"
+        "headline": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - ABC News"
       },
       {
         "rank": 6,
-        "topic": "security",
-        "headline": "Mixpanel discloses new security breach impacting customers"
+        "topic": "platform",
+        "headline": "Microsoft Makes Foundry Local and GitHub Enterprise Local Generally Available on Azure Local"
       },
       {
         "rank": 7,
-        "topic": "models",
-        "headline": "Datasette Agent - an AI assistant for analyzing data in SQLite Datasette Advent Day 4"
+        "topic": "kubernetes",
+        "headline": "Paper coating factory fire causes over 10 million baht in damage"
       },
       {
         "rank": 8,
         "topic": "security",
-        "headline": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing"
+        "headline": "Mixpanel discloses new security breach impacting customers"
       },
       {
         "rank": 9,
-        "topic": "platform",
-        "headline": "Google Open-Sources ABFS to Accelerate Development in Large Git Repositories"
+        "topic": "models",
+        "headline": "Datasette Agent - an AI assistant for analyzing data in SQLite Datasette Advent Day 4"
       },
       {
         "rank": 10,
-        "topic": "kubernetes",
-        "headline": "MAIB Links Loss of 16 Containers from Baltic Klipper to Premature Lashing Removal"
+        "topic": "security",
+        "headline": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing"
       }
     ],
     "articleCount": 0
