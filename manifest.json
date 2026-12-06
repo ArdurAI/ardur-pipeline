@@ -1,42 +1,42 @@
 {
   "schemaVersion": "ardur-content-pipeline/v1",
   "cycle": {
-    "id": "2026-12-06T06:00:00.000Z",
-    "windowStart": "2026-12-06T06:00:00.000Z",
-    "windowEnd": "2026-12-06T12:00:00.000Z"
+    "id": "2026-12-06T12:00:00.000Z",
+    "windowStart": "2026-12-06T12:00:00.000Z",
+    "windowEnd": "2026-12-06T18:00:00.000Z"
   },
   "status": "degraded",
-  "publishedAt": "2026-12-06T07:09:51.668Z",
-  "nextRefreshAt": "2026-12-06T12:00:00.000Z",
+  "publishedAt": "2026-12-06T13:03:04.760Z",
+  "nextRefreshAt": "2026-12-06T18:00:00.000Z",
   "runIds": {
-    "aggregation": "f257f618-eefa-4262-a094-6bab9d8e4419",
-    "ranking": "rank-813de5e6",
-    "top10": "top10:2026-12-06T06:00:00.000Z",
-    "articles": "synth-top10:2026-12-06T06:00:00.000Z-2026-12-06T07:10:07.367Z"
+    "aggregation": "ea62d142-1964-4351-9866-f0e6d6299dd7",
+    "ranking": "rank-bbcb34dd",
+    "top10": "top10:2026-12-06T12:00:00.000Z",
+    "articles": "synth-top10:2026-12-06T12:00:00.000Z-2026-12-06T13:03:18.528Z"
   },
   "artifacts": {
-    "aggregation": "cycles/2026-12-06T06-00-00.000Z/aggregation.json",
-    "ranking": "cycles/2026-12-06T06-00-00.000Z/ranking.json",
-    "top10": "cycles/2026-12-06T06-00-00.000Z/top10.json",
+    "aggregation": "cycles/2026-12-06T12-00-00.000Z/aggregation.json",
+    "ranking": "cycles/2026-12-06T12-00-00.000Z/ranking.json",
+    "top10": "cycles/2026-12-06T12-00-00.000Z/top10.json",
     "articles": "latest/articles.json"
   },
   "warnings": [
     {
       "category": "http-error",
-      "count": 69,
+      "count": 66,
       "sample": [
-        "[ai] source arxiv.org: fetch failed",
         "[ai] source pytorch.org: fetch failed",
+        "[ai] source arxiv.org: fetch failed",
         "[ai] source arxiv.org: fetch failed"
       ]
     },
     {
       "category": "other",
-      "count": 1165,
+      "count": 1156,
       "sample": [
         "[ai] source venturebeat.com: HTTP 429 Too Many Requests",
         "[ai] source magazine.sebastianraschka.com: magazine.sebastianraschka.com feed exceeded 1500000 byte body limit",
-        "[ai/cluster-ai-3] no extractable bodies — 0 facts for this cluster"
+        "[ai/cluster-ai-6] no extractable bodies — 0 facts for this cluster"
       ]
     },
     {
@@ -54,42 +54,42 @@
       "sample": [
         "[ai] degraded: 5 distinct domains < floor 20",
         "[models] degraded: 5 distinct domains < floor 20",
-        "[platform] degraded: 5 distinct domains < floor 20"
+        "[platform] degraded: 4 distinct domains < floor 20"
       ]
     },
     {
       "category": "ai-fallback",
-      "count": 1116,
+      "count": 1049,
       "sample": [
         "[ai/cluster-ai-0] Ollama unavailable — falling back to deterministic extraction",
         "[ai/cluster-ai-1] Ollama unavailable — falling back to deterministic extraction",
-        "[ai/cluster-ai-2] fetch budget exhausted (30) — 13 of 15 URLs fetched for this cluster"
+        "[ai/cluster-ai-2] Ollama unavailable — falling back to deterministic extraction"
       ]
     },
     {
       "category": "copyright-gate",
-      "count": 40,
+      "count": 42,
       "sample": [
-        "Copyright gate failed for rank 1 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 2 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 4 (verbatim-overlap, verbatim-overlap); article dropped — failing closed"
+        "Copyright gate failed for rank 1 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 3 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 5 (verbatim-overlap); article dropped — failing closed"
       ]
     },
     {
       "category": "editorial-hold",
-      "count": 13,
+      "count": 14,
       "sample": [
-        "AI unavailable for entry 4 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 3 (ollama-cloud HTTP 402) and no facts — article held",
         "AI unavailable for entry 5 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 7 (ollama-cloud HTTP 402) and no facts — article held"
+        "AI unavailable for entry 9 (ollama-cloud HTTP 402) and no facts — article held"
       ]
     }
   ],
   "health": {
     "failedSources": 68,
     "degradedTopics": 5,
-    "articlesDropped": 0,
-    "heldArticles": 11,
+    "articlesDropped": 1,
+    "heldArticles": 9,
     "usedFallback": true
   },
   "summary": {
@@ -104,27 +104,27 @@
       {
         "rank": 1,
         "topic": "ai",
-        "headline": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade"
+        "headline": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks"
       },
       {
         "rank": 2,
         "topic": "ai",
-        "headline": "Joint statement from OpenAI and Anthropic on recent advances in cryptography"
+        "headline": "datasette-llm 0.2a0"
       },
       {
         "rank": 3,
-        "topic": "security",
-        "headline": "RHSA-2026:109179: Critical: kernel security update"
+        "topic": "ai",
+        "headline": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade"
       },
       {
         "rank": 4,
-        "topic": "ai",
-        "headline": "datasette-llm 0.2a0"
+        "topic": "security",
+        "headline": "RHSA-2026:109177: Critical: kernel security update"
       },
       {
         "rank": 5,
         "topic": "ai",
-        "headline": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - ABC News"
+        "headline": "OpenAI and Anthropic say their discovery prompted US encryption warning"
       },
       {
         "rank": 6,
@@ -133,23 +133,23 @@
       },
       {
         "rank": 7,
-        "topic": "kubernetes",
-        "headline": "Paper coating factory fire causes over 10 million baht in damage"
+        "topic": "models",
+        "headline": "Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won&039;t pay until humans understand it"
       },
       {
         "rank": 8,
-        "topic": "security",
-        "headline": "Mixpanel discloses new security breach impacting customers"
+        "topic": "models",
+        "headline": "Pangram&039;s own CEO says people trust the AI detector more than they should"
       },
       {
         "rank": 9,
-        "topic": "models",
-        "headline": "Datasette Agent - an AI assistant for analyzing data in SQLite Datasette Advent Day 4"
+        "topic": "kubernetes",
+        "headline": "Kubernetes Services, how ClusterIP, NodePort and LoadBalancer work"
       },
       {
         "rank": 10,
-        "topic": "security",
-        "headline": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing"
+        "topic": "models",
+        "headline": "AI models may be building Plato&039;s vision of one shared factual world"
       }
     ],
     "articleCount": 0
