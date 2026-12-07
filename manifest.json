@@ -1,23 +1,23 @@
 {
   "schemaVersion": "ardur-content-pipeline/v1",
   "cycle": {
-    "id": "2026-12-07T06:00:00.000Z",
-    "windowStart": "2026-12-07T06:00:00.000Z",
-    "windowEnd": "2026-12-07T12:00:00.000Z"
+    "id": "2026-12-07T12:00:00.000Z",
+    "windowStart": "2026-12-07T12:00:00.000Z",
+    "windowEnd": "2026-12-07T18:00:00.000Z"
   },
   "status": "degraded",
-  "publishedAt": "2026-12-07T07:45:50.726Z",
-  "nextRefreshAt": "2026-12-07T12:00:00.000Z",
+  "publishedAt": "2026-12-07T14:54:31.806Z",
+  "nextRefreshAt": "2026-12-07T18:00:00.000Z",
   "runIds": {
-    "aggregation": "4b0d2604-2682-4b09-8c6c-2a40af09ed31",
-    "ranking": "rank-ee8dfb90",
-    "top10": "top10:2026-12-07T06:00:00.000Z",
-    "articles": "synth-top10:2026-12-07T06:00:00.000Z-2026-12-07T07:46:04.938Z"
+    "aggregation": "95ada4e8-acc0-4b85-aac7-f43fe98c16e0",
+    "ranking": "rank-cf1edf20",
+    "top10": "top10:2026-12-07T12:00:00.000Z",
+    "articles": "synth-top10:2026-12-07T12:00:00.000Z-2026-12-07T14:54:44.333Z"
   },
   "artifacts": {
-    "aggregation": "cycles/2026-12-07T06-00-00.000Z/aggregation.json",
-    "ranking": "cycles/2026-12-07T06-00-00.000Z/ranking.json",
-    "top10": "cycles/2026-12-07T06-00-00.000Z/top10.json",
+    "aggregation": "cycles/2026-12-07T12-00-00.000Z/aggregation.json",
+    "ranking": "cycles/2026-12-07T12-00-00.000Z/ranking.json",
+    "top10": "cycles/2026-12-07T12-00-00.000Z/top10.json",
     "articles": "latest/articles.json"
   },
   "warnings": [
@@ -32,11 +32,11 @@
     },
     {
       "category": "other",
-      "count": 1199,
+      "count": 1172,
       "sample": [
         "[ai] source venturebeat.com: HTTP 429 Too Many Requests",
         "[ai] source magazine.sebastianraschka.com: magazine.sebastianraschka.com feed exceeded 1500000 byte body limit",
-        "[ai/cluster-ai-1] no extractable bodies — 0 facts for this cluster"
+        "[ai/cluster-ai-1] google-news redirect — no extractable body: https://news.google.com/rss/articles/CBMic0FVX3lxTE9WZUVPQlRLN192bk5Pdm5ZM0VmSF9pR24wTmVoNkFLQmdqU1JQT0I5ZWpjNDFwVUhSQTBVRkczckpvSTMzOTdfS1hneXFXa0cxenZOTVI0OGs2MDZOX1ZIZ183RFNPVGgtSkpKYkJhRmV3OVk?oc=5"
       ]
     },
     {
@@ -52,18 +52,27 @@
       "category": "diversity-floor",
       "count": 15,
       "sample": [
-        "[ai] degraded: 3 distinct domains < floor 20",
-        "[models] degraded: 3 distinct domains < floor 20",
-        "[platform] degraded: 4 distinct domains < floor 20"
+        "[ai] degraded: 4 distinct domains < floor 20",
+        "[models] degraded: 4 distinct domains < floor 20",
+        "[platform] degraded: 6 distinct domains < floor 20"
       ]
     },
     {
       "category": "ai-fallback",
-      "count": 1118,
+      "count": 1227,
       "sample": [
         "[ai/cluster-ai-0] Ollama unavailable — falling back to deterministic extraction",
-        "[ai/cluster-ai-2] Ollama unavailable — falling back to deterministic extraction",
-        "[ai/cluster-ai-4] Ollama unavailable — falling back to deterministic extraction"
+        "[ai/cluster-ai-1] Ollama unavailable — falling back to deterministic extraction",
+        "[ai/cluster-ai-3] Ollama unavailable — falling back to deterministic extraction"
+      ]
+    },
+    {
+      "category": "editorial-hold",
+      "count": 17,
+      "sample": [
+        "AI unavailable for entry 2 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 3 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 4 (ollama-cloud HTTP 402) and no facts — article held"
       ]
     },
     {
@@ -71,17 +80,8 @@
       "count": 34,
       "sample": [
         "Copyright gate failed for rank 2 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 4 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 7 (verbatim-overlap); article dropped — failing closed"
-      ]
-    },
-    {
-      "category": "editorial-hold",
-      "count": 12,
-      "sample": [
-        "AI unavailable for entry 3 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 7 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 9 (ollama-cloud HTTP 402) and no facts — article held"
+        "Copyright gate failed for rank 3 (verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 6 (verbatim-overlap); article dropped — failing closed"
       ]
     }
   ],
@@ -104,52 +104,52 @@
       {
         "rank": 1,
         "topic": "security",
-        "headline": "RHSA-2026:109222: Important: freerdp security update"
+        "headline": "RHSA-2026:109354: Important: spice security update"
       },
       {
         "rank": 2,
         "topic": "security",
-        "headline": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available"
+        "headline": "CISA warns of actively exploited Microsoft Azure vulnerability"
       },
       {
         "rank": 3,
         "topic": "security",
-        "headline": "RHSA-2026:109208: Moderate: glib2 security update"
+        "headline": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available"
       },
       {
         "rank": 4,
-        "topic": "ai",
-        "headline": "Google, OpenAI and Anthropic reportedly froze AI encryption research at the NSA's request"
+        "topic": "security",
+        "headline": "RHSA-2026:109149: Critical: kernel security update"
       },
       {
         "rank": 5,
-        "topic": "kubernetes",
-        "headline": "Helm v4.3.3"
+        "topic": "platform",
+        "headline": "Security updates for Monday"
       },
       {
         "rank": 6,
-        "topic": "security",
-        "headline": "Wireshark 5.0.0 Released, Sun, Dec 6th"
+        "topic": "models",
+        "headline": "Cerebras and NVIDIA partner to accelerate AI inference"
       },
       {
         "rank": 7,
         "topic": "ai",
-        "headline": "Apple Could Launch an App Store Model for AI Agents"
+        "headline": "OpenAI&8217;s chief scientist: “We must establish a stopping point”"
       },
       {
         "rank": 8,
-        "topic": "kubernetes",
-        "headline": "Kubernetes At The Edge: From Cloud Native To Resource-Constrained Devices"
+        "topic": "platform",
+        "headline": "Investigate Red Hat OpenShift audit logs with Perses dashboard"
       },
       {
         "rank": 9,
-        "topic": "ai",
-        "headline": "Amazon Unveils Ergo: 1.1T LLM for Coding"
+        "topic": "platform",
+        "headline": "Red Hat Enterprise Linux installation guide"
       },
       {
         "rank": 10,
         "topic": "ai",
-        "headline": "LLM UI Smells & How to Avoid Them"
+        "headline": "Anthropic CEO Says US Shouldn't Pause AI Unless China Joins"
       }
     ],
     "articleCount": 0
