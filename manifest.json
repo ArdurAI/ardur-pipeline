@@ -1,29 +1,29 @@
 {
   "schemaVersion": "ardur-content-pipeline/v1",
   "cycle": {
-    "id": "2026-12-06T18:00:00.000Z",
-    "windowStart": "2026-12-06T18:00:00.000Z",
-    "windowEnd": "2026-12-07T00:00:00.000Z"
+    "id": "2026-12-07T00:00:00.000Z",
+    "windowStart": "2026-12-07T00:00:00.000Z",
+    "windowEnd": "2026-12-07T06:00:00.000Z"
   },
   "status": "degraded",
-  "publishedAt": "2026-12-06T20:18:54.412Z",
-  "nextRefreshAt": "2026-12-07T00:00:00.000Z",
+  "publishedAt": "2026-12-07T03:09:31.678Z",
+  "nextRefreshAt": "2026-12-07T06:00:00.000Z",
   "runIds": {
-    "aggregation": "b01d8359-1394-4980-bb1d-2b02cb844ef9",
-    "ranking": "rank-09e86ae9",
-    "top10": "top10:2026-12-06T18:00:00.000Z",
-    "articles": "synth-top10:2026-12-06T18:00:00.000Z-2026-12-06T20:19:11.452Z"
+    "aggregation": "f71797b7-fcb2-46f1-a12a-f41e999fade4",
+    "ranking": "rank-eabe7ffb",
+    "top10": "top10:2026-12-07T00:00:00.000Z",
+    "articles": "synth-top10:2026-12-07T00:00:00.000Z-2026-12-07T03:09:49.659Z"
   },
   "artifacts": {
-    "aggregation": "cycles/2026-12-06T18-00-00.000Z/aggregation.json",
-    "ranking": "cycles/2026-12-06T18-00-00.000Z/ranking.json",
-    "top10": "cycles/2026-12-06T18-00-00.000Z/top10.json",
+    "aggregation": "cycles/2026-12-07T00-00-00.000Z/aggregation.json",
+    "ranking": "cycles/2026-12-07T00-00-00.000Z/ranking.json",
+    "top10": "cycles/2026-12-07T00-00-00.000Z/top10.json",
     "articles": "latest/articles.json"
   },
   "warnings": [
     {
       "category": "http-error",
-      "count": 66,
+      "count": 60,
       "sample": [
         "[ai] source pytorch.org: fetch failed",
         "[ai] source arxiv.org: fetch failed",
@@ -32,11 +32,11 @@
     },
     {
       "category": "other",
-      "count": 1168,
+      "count": 1164,
       "sample": [
         "[ai] source venturebeat.com: HTTP 429 Too Many Requests",
         "[ai] source magazine.sebastianraschka.com: magazine.sebastianraschka.com feed exceeded 1500000 byte body limit",
-        "[ai/cluster-ai-1] google-news redirect — no extractable body: https://news.google.com/rss/articles/CBMic0FVX3lxTE9WZUVPQlRLN192bk5Pdm5ZM0VmSF9pR24wTmVoNkFLQmdqU1JQT0I5ZWpjNDFwVUhSQTBVRkczckpvSTMzOTdfS1hneXFXa0cxenZOTVI0OGs2MDZOX1ZIZ183RFNPVGgtSkpKYkJhRmV3OVk?oc=5"
+        "[ai/cluster-ai-0] no extractable bodies — 0 facts for this cluster"
       ]
     },
     {
@@ -52,36 +52,36 @@
       "category": "diversity-floor",
       "count": 15,
       "sample": [
-        "[ai] degraded: 5 distinct domains < floor 20",
-        "[models] degraded: 5 distinct domains < floor 20",
-        "[platform] degraded: 5 distinct domains < floor 20"
+        "[ai] degraded: 3 distinct domains < floor 20",
+        "[models] degraded: 3 distinct domains < floor 20",
+        "[platform] degraded: 4 distinct domains < floor 20"
       ]
     },
     {
       "category": "ai-fallback",
-      "count": 1125,
+      "count": 1160,
       "sample": [
-        "[ai/cluster-ai-0] Ollama unavailable — falling back to deterministic extraction",
         "[ai/cluster-ai-1] Ollama unavailable — falling back to deterministic extraction",
-        "[ai/cluster-ai-2] Ollama unavailable — falling back to deterministic extraction"
+        "[ai/cluster-ai-2] Ollama unavailable — falling back to deterministic extraction",
+        "[ai/cluster-ai-3] Ollama unavailable — falling back to deterministic extraction"
       ]
     },
     {
       "category": "copyright-gate",
-      "count": 38,
+      "count": 33,
       "sample": [
-        "Copyright gate failed for rank 1 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
         "Copyright gate failed for rank 2 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 4 (verbatim-overlap, verbatim-overlap); article dropped — failing closed"
+        "Copyright gate failed for rank 3 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 8 (verbatim-overlap, verbatim-overlap); article dropped — failing closed"
       ]
     },
     {
       "category": "editorial-hold",
-      "count": 13,
+      "count": 10,
       "sample": [
+        "AI unavailable for entry 9 (ollama-cloud HTTP 402) and no facts — article held",
         "AI unavailable for entry 5 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 7 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 5 (ollama-cloud HTTP 402) and no facts — article held"
+        "AI unavailable for entry 6 (ollama-cloud HTTP 402) and no facts — article held"
       ]
     }
   ],
@@ -89,7 +89,7 @@
     "failedSources": 68,
     "degradedTopics": 5,
     "articlesDropped": 0,
-    "heldArticles": 13,
+    "heldArticles": 18,
     "usedFallback": true
   },
   "summary": {
@@ -103,8 +103,8 @@
     "globalTop10": [
       {
         "rank": 1,
-        "topic": "ai",
-        "headline": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks"
+        "topic": "security",
+        "headline": "RHSA-2026:109209: Important: krb5 security, bug fix, and enhancement update"
       },
       {
         "rank": 2,
@@ -113,43 +113,43 @@
       },
       {
         "rank": 3,
-        "topic": "security",
-        "headline": "RHSA-2026:109177: Critical: kernel security update"
+        "topic": "ai",
+        "headline": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks"
       },
       {
         "rank": 4,
-        "topic": "ai",
-        "headline": "OpenAI, Anthropic say their nonpublic cryptography research presents no ‘immediate threat to the public’"
+        "topic": "security",
+        "headline": "RHSA-2026:109213: Important: xorg-x11-server-Xwayland security update"
       },
       {
         "rank": 5,
+        "topic": "security",
+        "headline": "Wireshark 5.0.0 Released, Sun, Dec 6th"
+      },
+      {
+        "rank": 6,
+        "topic": "security",
+        "headline": "RHSA-2026:109206: Moderate: glib2 security update"
+      },
+      {
+        "rank": 7,
+        "topic": "kubernetes",
+        "headline": "Helm v4.3.3"
+      },
+      {
+        "rank": 8,
+        "topic": "ai",
+        "headline": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade"
+      },
+      {
+        "rank": 9,
         "topic": "ai",
         "headline": "Chinese AI developers target Google&039;s Gemini 4 for distillation after Anthropic and OpenAI lock down their models"
       },
       {
-        "rank": 6,
+        "rank": 10,
         "topic": "platform",
         "headline": "Datadog Open-Sources PG Proxy to Unify PostgreSQL Pooling and Routing"
-      },
-      {
-        "rank": 7,
-        "topic": "models",
-        "headline": "Amazon Embraces Open Model Boom"
-      },
-      {
-        "rank": 8,
-        "topic": "platform",
-        "headline": "Microsoft Makes Foundry Local and GitHub Enterprise Local Generally Available on Azure Local"
-      },
-      {
-        "rank": 9,
-        "topic": "kubernetes",
-        "headline": "The migration pattern that turns rollback into a config change, not a fire drill"
-      },
-      {
-        "rank": 10,
-        "topic": "kubernetes",
-        "headline": "Try again, please: Why coding agents should go back and check their work."
       }
     ],
     "articleCount": 0
