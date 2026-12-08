@@ -1,86 +1,95 @@
 {
   "schemaVersion": "ardur-content-pipeline/v1",
   "cycle": {
-    "id": "2026-12-08T00:00:00.000Z",
-    "windowStart": "2026-12-08T00:00:00.000Z",
-    "windowEnd": "2026-12-08T06:00:00.000Z"
+    "id": "2026-12-08T12:00:00.000Z",
+    "windowStart": "2026-12-08T12:00:00.000Z",
+    "windowEnd": "2026-12-08T18:00:00.000Z"
   },
   "status": "degraded",
-  "publishedAt": "2026-12-08T01:47:52.612Z",
-  "nextRefreshAt": "2026-12-08T06:00:00.000Z",
+  "publishedAt": "2026-12-08T17:56:12.342Z",
+  "nextRefreshAt": "2026-12-08T18:00:00.000Z",
   "runIds": {
-    "aggregation": "e9ee0b5a-28d9-4df3-82c3-a06a16902d1b",
-    "ranking": "rank-d5e30350",
-    "top10": "top10:2026-12-08T00:00:00.000Z",
-    "articles": "synth-top10:2026-12-08T00:00:00.000Z-2026-12-08T01:48:02.569Z"
+    "aggregation": "2a06c5b7-aa69-4d34-9dc6-c2a2bee54021",
+    "ranking": "rank-ce3391ba",
+    "top10": "top10:2026-12-08T12:00:00.000Z",
+    "articles": "synth-top10:2026-12-08T12:00:00.000Z-2026-12-08T17:56:28.388Z"
   },
   "artifacts": {
-    "aggregation": "cycles/2026-12-08T00-00-00.000Z/aggregation.json",
-    "ranking": "cycles/2026-12-08T00-00-00.000Z/ranking.json",
-    "top10": "cycles/2026-12-08T00-00-00.000Z/top10.json",
+    "aggregation": "cycles/2026-12-08T12-00-00.000Z/aggregation.json",
+    "ranking": "cycles/2026-12-08T12-00-00.000Z/ranking.json",
+    "top10": "cycles/2026-12-08T12-00-00.000Z/top10.json",
     "articles": "latest/articles.json"
   },
   "warnings": [
     {
       "category": "http-error",
-      "count": 63,
+      "count": 66,
       "sample": [
+        "[ai] source pytorch.org: fetch failed",
         "[ai] source arxiv.org: fetch failed",
-        "[ai] source arxiv.org: fetch failed",
-        "[ai] source pytorch.org: fetch failed"
+        "[ai] source arxiv.org: fetch failed"
       ]
     },
     {
       "category": "other",
-      "count": 1327,
+      "count": 1457,
       "sample": [
         "[ai] source venturebeat.com: HTTP 429 Too Many Requests",
         "[ai] source magazine.sebastianraschka.com: magazine.sebastianraschka.com feed exceeded 1500000 byte body limit",
-        "[ai/cluster-ai-7] no extractable bodies — 0 facts for this cluster"
+        "[ai/cluster-ai-1] no extractable bodies — 0 facts for this cluster"
+      ]
+    },
+    {
+      "category": "blocked-fetch",
+      "count": 6,
+      "sample": [
+        "[ai] source importai.substack.com: HTTP 403 Forbidden",
+        "[models] source importai.substack.com: HTTP 403 Forbidden",
+        "[ai] source importai.substack.com: HTTP 403 Forbidden"
       ]
     },
     {
       "category": "diversity-floor",
       "count": 15,
       "sample": [
-        "[ai] degraded: 7 distinct domains < floor 20",
-        "[models] degraded: 7 distinct domains < floor 20",
-        "[platform] degraded: 13 distinct domains < floor 20"
+        "[ai] degraded: 8 distinct domains < floor 20",
+        "[models] degraded: 8 distinct domains < floor 20",
+        "[platform] degraded: 17 distinct domains < floor 20"
       ]
     },
     {
       "category": "ai-fallback",
-      "count": 1587,
+      "count": 1719,
       "sample": [
         "[ai/cluster-ai-0] Ollama unavailable — falling back to deterministic extraction",
-        "[ai/cluster-ai-1] Ollama unavailable — falling back to deterministic extraction",
-        "[ai/cluster-ai-2] Ollama unavailable — falling back to deterministic extraction"
-      ]
-    },
-    {
-      "category": "editorial-hold",
-      "count": 13,
-      "sample": [
-        "AI unavailable for entry 2 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 3 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 5 (ollama-cloud HTTP 402) and no facts — article held"
+        "[ai/cluster-ai-2] Ollama unavailable — falling back to deterministic extraction",
+        "[ai/cluster-ai-3] Ollama unavailable — falling back to deterministic extraction"
       ]
     },
     {
       "category": "copyright-gate",
-      "count": 29,
+      "count": 28,
       "sample": [
-        "Copyright gate failed for rank 5 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 6 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 7 (verbatim-overlap); article dropped — failing closed"
+        "Copyright gate failed for rank 1 (verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 3 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 4 (verbatim-overlap); article dropped — failing closed"
+      ]
+    },
+    {
+      "category": "editorial-hold",
+      "count": 11,
+      "sample": [
+        "AI unavailable for entry 3 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 4 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 5 (ollama-cloud HTTP 402) and no facts — article held"
       ]
     }
   ],
   "health": {
-    "failedSources": 64,
+    "failedSources": 68,
     "degradedTopics": 5,
     "articlesDropped": 0,
-    "heldArticles": 22,
+    "heldArticles": 23,
     "usedFallback": true
   },
   "summary": {
@@ -94,53 +103,53 @@
     "globalTop10": [
       {
         "rank": 1,
-        "topic": "security",
-        "headline": "RHSA-2026:109348: Important: zstd security update"
+        "topic": "kubernetes",
+        "headline": "3.17.0-rc.1 / 2026-12-08"
       },
       {
         "rank": 2,
         "topic": "security",
-        "headline": "RHSA-2026:109885: Moderate: iscsi-initiator-utils security update"
+        "headline": "RHSA-2026:110681: Important: ghostscript security update"
       },
       {
         "rank": 3,
-        "topic": "security",
-        "headline": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw"
+        "topic": "ai",
+        "headline": "Could OpenAI's Struggles Be a Sign of Things to Come for Anthropic?"
       },
       {
         "rank": 4,
-        "topic": "kubernetes",
-        "headline": "v1.9.5 LTS"
+        "topic": "security",
+        "headline": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks"
       },
       {
         "rank": 5,
         "topic": "security",
-        "headline": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach"
+        "headline": "RHSA-2026:109517: Moderate: glib2 security update"
       },
       {
         "rank": 6,
-        "topic": "ai",
-        "headline": "Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable"
+        "topic": "kubernetes",
+        "headline": "v0.317.0-rc.1"
       },
       {
         "rank": 7,
         "topic": "ai",
-        "headline": "Anthropic Mathematician Claims Claude-Aided Proofs"
+        "headline": "Millennium expands access to OpenAI models and expertise"
       },
       {
         "rank": 8,
-        "topic": "ai",
-        "headline": "Build a governed generative AI inference solution on Amazon Bedrock"
+        "topic": "security",
+        "headline": "RHSA-2026:109533: Critical: kernel security, bug fix, and enhancement update"
       },
       {
         "rank": 9,
-        "topic": "kubernetes",
-        "headline": "v1.15.1"
+        "topic": "ai",
+        "headline": "Intuit and Anthropic Enable Businesses to Use QuickBooks Within Claude"
       },
       {
         "rank": 10,
         "topic": "ai",
-        "headline": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette Datasette Advent Day 7"
+        "headline": "Anthropic tells companies to check whether simple code will do before building an AI agent"
       }
     ],
     "articleCount": 0
