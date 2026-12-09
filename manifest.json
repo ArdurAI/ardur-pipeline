@@ -1,29 +1,29 @@
 {
   "schemaVersion": "ardur-content-pipeline/v1",
   "cycle": {
-    "id": "2026-12-09T00:00:00.000Z",
-    "windowStart": "2026-12-09T00:00:00.000Z",
-    "windowEnd": "2026-12-09T06:00:00.000Z"
+    "id": "2026-12-09T06:00:00.000Z",
+    "windowStart": "2026-12-09T06:00:00.000Z",
+    "windowEnd": "2026-12-09T12:00:00.000Z"
   },
   "status": "degraded",
-  "publishedAt": "2026-12-09T03:30:12.856Z",
-  "nextRefreshAt": "2026-12-09T06:00:00.000Z",
+  "publishedAt": "2026-12-09T10:59:48.334Z",
+  "nextRefreshAt": "2026-12-09T12:00:00.000Z",
   "runIds": {
-    "aggregation": "cdf4c865-feeb-4eea-9701-21708065771e",
-    "ranking": "rank-feb850bb",
-    "top10": "top10:2026-12-09T00:00:00.000Z",
-    "articles": "synth-top10:2026-12-09T00:00:00.000Z-2026-12-09T03:30:44.877Z"
+    "aggregation": "0ce34f2b-2b69-4b52-93eb-58703e941e3f",
+    "ranking": "rank-29e25f97",
+    "top10": "top10:2026-12-09T06:00:00.000Z",
+    "articles": "synth-top10:2026-12-09T06:00:00.000Z-2026-12-09T11:00:05.605Z"
   },
   "artifacts": {
-    "aggregation": "cycles/2026-12-09T00-00-00.000Z/aggregation.json",
-    "ranking": "cycles/2026-12-09T00-00-00.000Z/ranking.json",
-    "top10": "cycles/2026-12-09T00-00-00.000Z/top10.json",
+    "aggregation": "cycles/2026-12-09T06-00-00.000Z/aggregation.json",
+    "ranking": "cycles/2026-12-09T06-00-00.000Z/ranking.json",
+    "top10": "cycles/2026-12-09T06-00-00.000Z/top10.json",
     "articles": "latest/articles.json"
   },
   "warnings": [
     {
       "category": "http-error",
-      "count": 75,
+      "count": 84,
       "sample": [
         "[ai] source pytorch.org: fetch failed",
         "[ai] source arxiv.org: fetch failed",
@@ -32,34 +32,25 @@
     },
     {
       "category": "other",
-      "count": 1609,
+      "count": 1428,
       "sample": [
         "[ai] source venturebeat.com: HTTP 429 Too Many Requests",
         "[ai] source magazine.sebastianraschka.com: magazine.sebastianraschka.com feed exceeded 1500000 byte body limit",
-        "[ai/cluster-ai-3] google-news redirect — no extractable body: https://news.google.com/rss/articles/CBMitAFBVV95cUxPcU5qUGFKT3VjYUstTmdOT3NIWGoxVk9TQ3YwVzdnaDZ6REFRNV9CNnJ1MHdwUEZfN1pLRktGN2JrNFpWWnd4SlJtT3oyNEVDdWgzTUNtN1lubXNXVW43Xzd0eUlzN3hFYU52MXZqZUVMOEhMcU1hYWJ2QTljYjZsOWtkUk00U2ZUYmkzZm5kajhCVFhQRXFBR09tUWt6YjlYWjFvU3RqMnBQb0tVX29EZ0w3WXI?oc=5"
-      ]
-    },
-    {
-      "category": "blocked-fetch",
-      "count": 6,
-      "sample": [
-        "[ai] source importai.substack.com: HTTP 403 Forbidden",
-        "[models] source importai.substack.com: HTTP 403 Forbidden",
-        "[ai] source importai.substack.com: HTTP 403 Forbidden"
+        "[ai/cluster-ai-4] no extractable bodies — 0 facts for this cluster"
       ]
     },
     {
       "category": "diversity-floor",
-      "count": 15,
+      "count": 12,
       "sample": [
         "[ai] degraded: 10 distinct domains < floor 20",
         "[models] degraded: 10 distinct domains < floor 20",
-        "[platform] degraded: 19 distinct domains < floor 20"
+        "[kubernetes] degraded: 12 distinct domains < floor 20"
       ]
     },
     {
       "category": "ai-fallback",
-      "count": 1844,
+      "count": 1706,
       "sample": [
         "[ai/cluster-ai-0] Ollama unavailable — falling back to deterministic extraction",
         "[ai/cluster-ai-1] Ollama unavailable — falling back to deterministic extraction",
@@ -67,27 +58,27 @@
       ]
     },
     {
-      "category": "editorial-hold",
-      "count": 14,
-      "sample": [
-        "AI unavailable for entry 1 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 5 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 8 (ollama-cloud HTTP 402) and no facts — article held"
-      ]
-    },
-    {
       "category": "copyright-gate",
       "count": 24,
       "sample": [
-        "Copyright gate failed for rank 2 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
         "Copyright gate failed for rank 5 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 9 (verbatim-overlap); article dropped — failing closed"
+        "Copyright gate failed for rank 6 (verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 7 (verbatim-overlap, verbatim-overlap); article dropped — failing closed"
+      ]
+    },
+    {
+      "category": "editorial-hold",
+      "count": 10,
+      "sample": [
+        "AI unavailable for entry 10 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 5 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 6 (ollama-cloud HTTP 402) and no facts — article held"
       ]
     }
   ],
   "health": {
-    "failedSources": 70,
-    "degradedTopics": 5,
+    "failedSources": 64,
+    "degradedTopics": 4,
     "articlesDropped": 0,
     "heldArticles": 27,
     "usedFallback": true
@@ -108,18 +99,18 @@
       },
       {
         "rank": 2,
-        "topic": "ai",
-        "headline": "Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory"
+        "topic": "security",
+        "headline": "RHSA-2026:111088: Moderate: gcc-toolset-16-gcc security update"
       },
       {
         "rank": 3,
-        "topic": "security",
-        "headline": "RHSA-2026:111015: Important: ghostscript security update"
+        "topic": "kubernetes",
+        "headline": "CI/CD is now AI/CD"
       },
       {
         "rank": 4,
-        "topic": "kubernetes",
-        "headline": "v1.58.0-next.2"
+        "topic": "security",
+        "headline": "RHSA-2026:111081: Important: gstreamer1 security update"
       },
       {
         "rank": 5,
@@ -128,23 +119,23 @@
       },
       {
         "rank": 6,
-        "topic": "kubernetes",
-        "headline": "3.17.0-rc.1 / 2026-12-08"
+        "topic": "ai",
+        "headline": "Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory"
       },
       {
         "rank": 7,
-        "topic": "kubernetes",
-        "headline": "Terraform Enterprise 2.1: Advancing governance, automation, and infrastructure operations"
+        "topic": "ai",
+        "headline": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow"
       },
       {
         "rank": 8,
-        "topic": "security",
-        "headline": "RHSA-2026:110850: Moderate: container-tools:rhel8 security update"
+        "topic": "kubernetes",
+        "headline": "v1.58.0-next.2"
       },
       {
         "rank": 9,
-        "topic": "models",
-        "headline": "Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200"
+        "topic": "kubernetes",
+        "headline": "Terraform Enterprise 2.1: Advancing governance, automation, and infrastructure operations"
       },
       {
         "rank": 10,
