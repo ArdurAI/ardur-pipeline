@@ -1,38 +1,38 @@
 {
   "schemaVersion": "ardur-content-pipeline/v1",
   "cycle": {
-    "id": "2026-12-10T00:00:00.000Z",
-    "windowStart": "2026-12-10T00:00:00.000Z",
-    "windowEnd": "2026-12-10T06:00:00.000Z"
+    "id": "2026-12-10T06:00:00.000Z",
+    "windowStart": "2026-12-10T06:00:00.000Z",
+    "windowEnd": "2026-12-10T12:00:00.000Z"
   },
   "status": "degraded",
-  "publishedAt": "2026-12-10T02:51:02.050Z",
-  "nextRefreshAt": "2026-12-10T06:00:00.000Z",
+  "publishedAt": "2026-12-10T07:28:08.477Z",
+  "nextRefreshAt": "2026-12-10T12:00:00.000Z",
   "runIds": {
-    "aggregation": "2b241fe1-fe1c-45db-ac1f-58730816ee9b",
-    "ranking": "rank-5fa76ebe",
-    "top10": "top10:2026-12-10T00:00:00.000Z",
-    "articles": "synth-top10:2026-12-10T00:00:00.000Z-2026-12-10T02:51:24.255Z"
+    "aggregation": "4e23ec69-f5e3-4ce6-bcbc-9c96f1d9f555",
+    "ranking": "rank-66c68a1d",
+    "top10": "top10:2026-12-10T06:00:00.000Z",
+    "articles": "synth-top10:2026-12-10T06:00:00.000Z-2026-12-10T07:28:31.925Z"
   },
   "artifacts": {
-    "aggregation": "cycles/2026-12-10T00-00-00.000Z/aggregation.json",
-    "ranking": "cycles/2026-12-10T00-00-00.000Z/ranking.json",
-    "top10": "cycles/2026-12-10T00-00-00.000Z/top10.json",
+    "aggregation": "cycles/2026-12-10T06-00-00.000Z/aggregation.json",
+    "ranking": "cycles/2026-12-10T06-00-00.000Z/ranking.json",
+    "top10": "cycles/2026-12-10T06-00-00.000Z/top10.json",
     "articles": "latest/articles.json"
   },
   "warnings": [
     {
       "category": "http-error",
-      "count": 84,
+      "count": 81,
       "sample": [
+        "[ai] source pytorch.org: fetch failed",
         "[ai] source arxiv.org: fetch failed",
-        "[ai] source arxiv.org: fetch failed",
-        "[ai] source pytorch.org: fetch failed"
+        "[ai] source arxiv.org: fetch failed"
       ]
     },
     {
       "category": "other",
-      "count": 1664,
+      "count": 1542,
       "sample": [
         "[ai] source venturebeat.com: HTTP 429 Too Many Requests",
         "[ai] source magazine.sebastianraschka.com: magazine.sebastianraschka.com feed exceeded 1500000 byte body limit",
@@ -54,12 +54,12 @@
       "sample": [
         "[ai] degraded: 9 distinct domains < floor 20",
         "[models] degraded: 9 distinct domains < floor 20",
-        "[kubernetes] degraded: 14 distinct domains < floor 20"
+        "[kubernetes] degraded: 13 distinct domains < floor 20"
       ]
     },
     {
       "category": "ai-fallback",
-      "count": 1917,
+      "count": 1785,
       "sample": [
         "[ai/cluster-ai-0] Ollama unavailable — falling back to deterministic extraction",
         "[ai/cluster-ai-2] Ollama unavailable — falling back to deterministic extraction",
@@ -68,20 +68,20 @@
     },
     {
       "category": "editorial-hold",
-      "count": 11,
+      "count": 15,
       "sample": [
-        "AI unavailable for entry 2 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 3 (ollama-cloud HTTP 402) and no facts — article held",
         "AI unavailable for entry 4 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 6 (ollama-cloud HTTP 402) and no facts — article held"
+        "AI unavailable for entry 7 (ollama-cloud HTTP 402) and no facts — article held"
       ]
     },
     {
       "category": "copyright-gate",
-      "count": 26,
+      "count": 29,
       "sample": [
-        "Copyright gate failed for rank 2 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 4 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 6 (verbatim-overlap); article dropped — failing closed"
+        "Copyright gate failed for rank 3 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 7 (verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 9 (verbatim-overlap); article dropped — failing closed"
       ]
     }
   ],
@@ -89,7 +89,7 @@
     "failedSources": 68,
     "degradedTopics": 4,
     "articlesDropped": 0,
-    "heldArticles": 25,
+    "heldArticles": 22,
     "usedFallback": true
   },
   "summary": {
@@ -109,17 +109,17 @@
       {
         "rank": 2,
         "topic": "security",
-        "headline": "NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited"
+        "headline": "RHSA-2026:111465: Moderate: luksmeta security update"
       },
       {
         "rank": 3,
         "topic": "security",
-        "headline": "RHSA-2026:111465: Moderate: luksmeta security update"
+        "headline": "CVE-2026-0335 Idira PAM Self-Hosted- Digital Vault: Improper Authorization Vulnerability Severity: MEDIUM"
       },
       {
         "rank": 4,
         "topic": "security",
-        "headline": "CVE-2026-0335 Idira PAM Self-Hosted- Digital Vault: Improper Authorization Vulnerability Severity: MEDIUM"
+        "headline": "RHSA-2026:111913: Important: webkit2gtk3 security update"
       },
       {
         "rank": 5,
@@ -129,27 +129,27 @@
       {
         "rank": 6,
         "topic": "kubernetes",
-        "headline": "v3.6.5: chore: bump version to 3.6.5 on release-3.6 branch 31631"
+        "headline": "Terraform Enterprise 2.1: Advancing governance, automation, and infrastructure operations"
       },
       {
         "rank": 7,
         "topic": "kubernetes",
-        "headline": "CNCF Announces KubeCon + CloudNativeCon Europe 2027 Schedule"
+        "headline": "v3.6.5: chore: bump version to 3.6.5 on release-3.6 branch 31631"
       },
       {
         "rank": 8,
         "topic": "kubernetes",
-        "headline": "CI/CD is now AI/CD"
+        "headline": "CNCF Announces KubeCon + CloudNativeCon Europe 2027 Schedule"
       },
       {
         "rank": 9,
         "topic": "platform",
-        "headline": "Terraform Enterprise 2.1: Advancing governance, automation, and infrastructure operations"
+        "headline": "A Bootiful Podcast: Microsoft’s Full-Stack AI Bet: Agents, Security, and the Future of Development"
       },
       {
         "rank": 10,
         "topic": "ai",
-        "headline": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm"
+        "headline": "Google brings rival AI models into its Gemini business agent while launching \"Minis\" as AI teammates"
       }
     ],
     "articleCount": 0
