@@ -1,42 +1,42 @@
 {
   "schemaVersion": "ardur-content-pipeline/v1",
   "cycle": {
-    "id": "2026-12-09T12:00:00.000Z",
-    "windowStart": "2026-12-09T12:00:00.000Z",
-    "windowEnd": "2026-12-09T18:00:00.000Z"
+    "id": "2026-12-10T00:00:00.000Z",
+    "windowStart": "2026-12-10T00:00:00.000Z",
+    "windowEnd": "2026-12-10T06:00:00.000Z"
   },
   "status": "degraded",
-  "publishedAt": "2026-12-09T17:45:42.899Z",
-  "nextRefreshAt": "2026-12-09T18:00:00.000Z",
+  "publishedAt": "2026-12-10T02:51:02.050Z",
+  "nextRefreshAt": "2026-12-10T06:00:00.000Z",
   "runIds": {
-    "aggregation": "81a6d87e-bca5-4992-bfc0-f7ce704f5914",
-    "ranking": "rank-e8c87b61",
-    "top10": "top10:2026-12-09T12:00:00.000Z",
-    "articles": "synth-top10:2026-12-09T12:00:00.000Z-2026-12-09T17:46:04.065Z"
+    "aggregation": "2b241fe1-fe1c-45db-ac1f-58730816ee9b",
+    "ranking": "rank-5fa76ebe",
+    "top10": "top10:2026-12-10T00:00:00.000Z",
+    "articles": "synth-top10:2026-12-10T00:00:00.000Z-2026-12-10T02:51:24.255Z"
   },
   "artifacts": {
-    "aggregation": "cycles/2026-12-09T12-00-00.000Z/aggregation.json",
-    "ranking": "cycles/2026-12-09T12-00-00.000Z/ranking.json",
-    "top10": "cycles/2026-12-09T12-00-00.000Z/top10.json",
+    "aggregation": "cycles/2026-12-10T00-00-00.000Z/aggregation.json",
+    "ranking": "cycles/2026-12-10T00-00-00.000Z/ranking.json",
+    "top10": "cycles/2026-12-10T00-00-00.000Z/top10.json",
     "articles": "latest/articles.json"
   },
   "warnings": [
     {
       "category": "http-error",
-      "count": 78,
+      "count": 84,
       "sample": [
-        "[ai] source pytorch.org: fetch failed",
         "[ai] source arxiv.org: fetch failed",
-        "[ai] source arxiv.org: fetch failed"
+        "[ai] source arxiv.org: fetch failed",
+        "[ai] source pytorch.org: fetch failed"
       ]
     },
     {
       "category": "other",
-      "count": 1423,
+      "count": 1664,
       "sample": [
         "[ai] source venturebeat.com: HTTP 429 Too Many Requests",
         "[ai] source magazine.sebastianraschka.com: magazine.sebastianraschka.com feed exceeded 1500000 byte body limit",
-        "[ai/cluster-ai-3] no extractable bodies — 0 facts for this cluster"
+        "[ai/cluster-ai-1] no extractable bodies — 0 facts for this cluster"
       ]
     },
     {
@@ -50,46 +50,46 @@
     },
     {
       "category": "diversity-floor",
-      "count": 15,
+      "count": 12,
       "sample": [
-        "[ai] degraded: 10 distinct domains < floor 20",
-        "[models] degraded: 10 distinct domains < floor 20",
-        "[platform] degraded: 18 distinct domains < floor 20"
+        "[ai] degraded: 9 distinct domains < floor 20",
+        "[models] degraded: 9 distinct domains < floor 20",
+        "[kubernetes] degraded: 14 distinct domains < floor 20"
       ]
     },
     {
       "category": "ai-fallback",
-      "count": 1650,
+      "count": 1917,
       "sample": [
         "[ai/cluster-ai-0] Ollama unavailable — falling back to deterministic extraction",
-        "[ai/cluster-ai-1] Ollama unavailable — falling back to deterministic extraction",
-        "[ai/cluster-ai-2] Ollama unavailable — falling back to deterministic extraction"
-      ]
-    },
-    {
-      "category": "copyright-gate",
-      "count": 25,
-      "sample": [
-        "Copyright gate failed for rank 1 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 4 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 8 (verbatim-overlap); article dropped — failing closed"
+        "[ai/cluster-ai-2] Ollama unavailable — falling back to deterministic extraction",
+        "[ai/cluster-ai-3] Ollama unavailable — falling back to deterministic extraction"
       ]
     },
     {
       "category": "editorial-hold",
-      "count": 13,
+      "count": 11,
       "sample": [
-        "AI unavailable for entry 6 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 10 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 3 (ollama-cloud HTTP 402) and no facts — article held"
+        "AI unavailable for entry 2 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 4 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 6 (ollama-cloud HTTP 402) and no facts — article held"
+      ]
+    },
+    {
+      "category": "copyright-gate",
+      "count": 26,
+      "sample": [
+        "Copyright gate failed for rank 2 (verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 4 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 6 (verbatim-overlap); article dropped — failing closed"
       ]
     }
   ],
   "health": {
     "failedSources": 68,
-    "degradedTopics": 5,
+    "degradedTopics": 4,
     "articlesDropped": 0,
-    "heldArticles": 26,
+    "heldArticles": 25,
     "usedFallback": true
   },
   "summary": {
@@ -104,52 +104,52 @@
       {
         "rank": 1,
         "topic": "security",
-        "headline": "NemesIIS"
+        "headline": "CVE-2026-142748 NemesIIS and CVE-2026-145705 IIS2Bleed"
       },
       {
         "rank": 2,
-        "topic": "kubernetes",
-        "headline": "CI/CD is now AI/CD"
+        "topic": "security",
+        "headline": "NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited"
       },
       {
         "rank": 3,
+        "topic": "security",
+        "headline": "RHSA-2026:111465: Moderate: luksmeta security update"
+      },
+      {
+        "rank": 4,
+        "topic": "security",
+        "headline": "CVE-2026-0335 Idira PAM Self-Hosted- Digital Vault: Improper Authorization Vulnerability Severity: MEDIUM"
+      },
+      {
+        "rank": 5,
         "topic": "kubernetes",
         "headline": "v1.73.0/v0.167.0"
       },
       {
-        "rank": 4,
-        "topic": "ai",
-        "headline": "Anthropic bars Claude use for new methods to break encryption"
-      },
-      {
-        "rank": 5,
-        "topic": "security",
-        "headline": "RHSA-2026:111457: Important: libreswan security update"
-      },
-      {
         "rank": 6,
-        "topic": "security",
-        "headline": "RHSA-2026:111400: Moderate: rpm security update"
+        "topic": "kubernetes",
+        "headline": "v3.6.5: chore: bump version to 3.6.5 on release-3.6 branch 31631"
       },
       {
         "rank": 7,
         "topic": "kubernetes",
-        "headline": "Terraform Enterprise 2.1: Advancing governance, automation, and infrastructure operations"
+        "headline": "CNCF Announces KubeCon + CloudNativeCon Europe 2027 Schedule"
       },
       {
         "rank": 8,
-        "topic": "platform",
-        "headline": "Is your language runtime part of the app or part of the platform?"
+        "topic": "kubernetes",
+        "headline": "CI/CD is now AI/CD"
       },
       {
         "rank": 9,
-        "topic": "kubernetes",
-        "headline": "Grafana 13.4 release: easier dashboard editing, new ways to work with Grafana Assistant, and more"
+        "topic": "platform",
+        "headline": "Terraform Enterprise 2.1: Advancing governance, automation, and infrastructure operations"
       },
       {
         "rank": 10,
-        "topic": "security",
-        "headline": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day"
+        "topic": "ai",
+        "headline": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm"
       }
     ],
     "articleCount": 0
