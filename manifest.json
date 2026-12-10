@@ -1,29 +1,29 @@
 {
   "schemaVersion": "ardur-content-pipeline/v1",
   "cycle": {
-    "id": "2026-12-10T06:00:00.000Z",
-    "windowStart": "2026-12-10T06:00:00.000Z",
-    "windowEnd": "2026-12-10T12:00:00.000Z"
+    "id": "2026-12-10T18:00:00.000Z",
+    "windowStart": "2026-12-10T18:00:00.000Z",
+    "windowEnd": "2026-12-11T00:00:00.000Z"
   },
   "status": "degraded",
-  "publishedAt": "2026-12-10T07:28:08.477Z",
-  "nextRefreshAt": "2026-12-10T12:00:00.000Z",
+  "publishedAt": "2026-12-10T22:22:53.859Z",
+  "nextRefreshAt": "2026-12-11T00:00:00.000Z",
   "runIds": {
-    "aggregation": "4e23ec69-f5e3-4ce6-bcbc-9c96f1d9f555",
-    "ranking": "rank-66c68a1d",
-    "top10": "top10:2026-12-10T06:00:00.000Z",
-    "articles": "synth-top10:2026-12-10T06:00:00.000Z-2026-12-10T07:28:31.925Z"
+    "aggregation": "d79adc6b-834e-4c1f-9df4-a424e2afba71",
+    "ranking": "rank-0c2dc9f3",
+    "top10": "top10:2026-12-10T18:00:00.000Z",
+    "articles": "synth-top10:2026-12-10T18:00:00.000Z-2026-12-10T22:23:12.555Z"
   },
   "artifacts": {
-    "aggregation": "cycles/2026-12-10T06-00-00.000Z/aggregation.json",
-    "ranking": "cycles/2026-12-10T06-00-00.000Z/ranking.json",
-    "top10": "cycles/2026-12-10T06-00-00.000Z/top10.json",
+    "aggregation": "cycles/2026-12-10T18-00-00.000Z/aggregation.json",
+    "ranking": "cycles/2026-12-10T18-00-00.000Z/ranking.json",
+    "top10": "cycles/2026-12-10T18-00-00.000Z/top10.json",
     "articles": "latest/articles.json"
   },
   "warnings": [
     {
       "category": "http-error",
-      "count": 81,
+      "count": 75,
       "sample": [
         "[ai] source pytorch.org: fetch failed",
         "[ai] source arxiv.org: fetch failed",
@@ -32,11 +32,11 @@
     },
     {
       "category": "other",
-      "count": 1542,
+      "count": 1748,
       "sample": [
         "[ai] source venturebeat.com: HTTP 429 Too Many Requests",
         "[ai] source magazine.sebastianraschka.com: magazine.sebastianraschka.com feed exceeded 1500000 byte body limit",
-        "[ai/cluster-ai-1] no extractable bodies — 0 facts for this cluster"
+        "[ai/cluster-ai-2] no extractable bodies — 0 facts for this cluster"
       ]
     },
     {
@@ -52,36 +52,36 @@
       "category": "diversity-floor",
       "count": 12,
       "sample": [
-        "[ai] degraded: 9 distinct domains < floor 20",
-        "[models] degraded: 9 distinct domains < floor 20",
-        "[kubernetes] degraded: 13 distinct domains < floor 20"
+        "[ai] degraded: 8 distinct domains < floor 20",
+        "[models] degraded: 8 distinct domains < floor 20",
+        "[kubernetes] degraded: 14 distinct domains < floor 20"
       ]
     },
     {
       "category": "ai-fallback",
-      "count": 1785,
+      "count": 1911,
       "sample": [
         "[ai/cluster-ai-0] Ollama unavailable — falling back to deterministic extraction",
-        "[ai/cluster-ai-2] Ollama unavailable — falling back to deterministic extraction",
+        "[ai/cluster-ai-1] Ollama unavailable — falling back to deterministic extraction",
         "[ai/cluster-ai-3] Ollama unavailable — falling back to deterministic extraction"
       ]
     },
     {
-      "category": "editorial-hold",
-      "count": 15,
+      "category": "copyright-gate",
+      "count": 27,
       "sample": [
-        "AI unavailable for entry 3 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 4 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 7 (ollama-cloud HTTP 402) and no facts — article held"
+        "Copyright gate failed for rank 1 (verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 2 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 3 (verbatim-overlap); article dropped — failing closed"
       ]
     },
     {
-      "category": "copyright-gate",
-      "count": 29,
+      "category": "editorial-hold",
+      "count": 11,
       "sample": [
-        "Copyright gate failed for rank 3 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 7 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 9 (verbatim-overlap); article dropped — failing closed"
+        "AI unavailable for entry 4 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 5 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 7 (ollama-cloud HTTP 402) and no facts — article held"
       ]
     }
   ],
@@ -89,7 +89,7 @@
     "failedSources": 68,
     "degradedTopics": 4,
     "articlesDropped": 0,
-    "heldArticles": 22,
+    "heldArticles": 24,
     "usedFallback": true
   },
   "summary": {
@@ -103,53 +103,53 @@
     "globalTop10": [
       {
         "rank": 1,
-        "topic": "security",
-        "headline": "CVE-2026-142748 NemesIIS and CVE-2026-145705 IIS2Bleed"
+        "topic": "models",
+        "headline": "Quoting Claude Model 4"
       },
       {
         "rank": 2,
         "topic": "security",
-        "headline": "RHSA-2026:111465: Moderate: luksmeta security update"
+        "headline": "NemesIIS Update: What are our honeypots seeing so far CVE-2026-142748, Thu, Dec 10th"
       },
       {
         "rank": 3,
         "topic": "security",
-        "headline": "CVE-2026-0335 Idira PAM Self-Hosted- Digital Vault: Improper Authorization Vulnerability Severity: MEDIUM"
+        "headline": "RHSA-2026:113212: Important: Red Hat OpenStack Platform 16.2 python-webob security update"
       },
       {
         "rank": 4,
         "topic": "security",
-        "headline": "RHSA-2026:111913: Important: webkit2gtk3 security update"
+        "headline": "RHSA-2026:112866: Important: gdm security, bug fix, and enhancement update"
       },
       {
         "rank": 5,
-        "topic": "kubernetes",
-        "headline": "v1.73.0/v0.167.0"
+        "topic": "security",
+        "headline": "Fortinet Warns of Exploited FortiManager Vulnerability"
       },
       {
         "rank": 6,
-        "topic": "kubernetes",
-        "headline": "Terraform Enterprise 2.1: Advancing governance, automation, and infrastructure operations"
+        "topic": "platform",
+        "headline": "Contained, and Visible: Bringing Agentic Development Security and Dependency Firewall Into Docker"
       },
       {
         "rank": 7,
-        "topic": "kubernetes",
-        "headline": "v3.6.5: chore: bump version to 3.6.5 on release-3.6 branch 31631"
+        "topic": "ai",
+        "headline": "Reconstructing molecular structures with AI"
       },
       {
         "rank": 8,
         "topic": "kubernetes",
-        "headline": "CNCF Announces KubeCon + CloudNativeCon Europe 2027 Schedule"
+        "headline": "3.13.7 / 2026-12-09"
       },
       {
         "rank": 9,
-        "topic": "platform",
-        "headline": "A Bootiful Podcast: Microsoft’s Full-Stack AI Bet: Agents, Security, and the Future of Development"
+        "topic": "kubernetes",
+        "headline": "Terraform Enterprise 2.1: Advancing governance, automation, and infrastructure operations"
       },
       {
         "rank": 10,
         "topic": "ai",
-        "headline": "Google brings rival AI models into its Gemini business agent while launching \"Minis\" as AI teammates"
+        "headline": "Dario Amodei: Person of the Year 2026"
       }
     ],
     "articleCount": 0
