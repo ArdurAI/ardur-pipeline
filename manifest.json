@@ -1,29 +1,29 @@
 {
   "schemaVersion": "ardur-content-pipeline/v1",
   "cycle": {
-    "id": "2026-12-10T18:00:00.000Z",
-    "windowStart": "2026-12-10T18:00:00.000Z",
-    "windowEnd": "2026-12-11T00:00:00.000Z"
+    "id": "2026-12-11T00:00:00.000Z",
+    "windowStart": "2026-12-11T00:00:00.000Z",
+    "windowEnd": "2026-12-11T06:00:00.000Z"
   },
   "status": "degraded",
-  "publishedAt": "2026-12-10T22:22:53.859Z",
-  "nextRefreshAt": "2026-12-11T00:00:00.000Z",
+  "publishedAt": "2026-12-11T01:18:51.008Z",
+  "nextRefreshAt": "2026-12-11T06:00:00.000Z",
   "runIds": {
-    "aggregation": "d79adc6b-834e-4c1f-9df4-a424e2afba71",
-    "ranking": "rank-0c2dc9f3",
-    "top10": "top10:2026-12-10T18:00:00.000Z",
-    "articles": "synth-top10:2026-12-10T18:00:00.000Z-2026-12-10T22:23:12.555Z"
+    "aggregation": "964f845b-2d8a-49bd-8a42-a8ca398ff337",
+    "ranking": "rank-1b2952dd",
+    "top10": "top10:2026-12-11T00:00:00.000Z",
+    "articles": "synth-top10:2026-12-11T00:00:00.000Z-2026-12-11T01:19:10.365Z"
   },
   "artifacts": {
-    "aggregation": "cycles/2026-12-10T18-00-00.000Z/aggregation.json",
-    "ranking": "cycles/2026-12-10T18-00-00.000Z/ranking.json",
-    "top10": "cycles/2026-12-10T18-00-00.000Z/top10.json",
+    "aggregation": "cycles/2026-12-11T00-00-00.000Z/aggregation.json",
+    "ranking": "cycles/2026-12-11T00-00-00.000Z/ranking.json",
+    "top10": "cycles/2026-12-11T00-00-00.000Z/top10.json",
     "articles": "latest/articles.json"
   },
   "warnings": [
     {
       "category": "http-error",
-      "count": 75,
+      "count": 87,
       "sample": [
         "[ai] source pytorch.org: fetch failed",
         "[ai] source arxiv.org: fetch failed",
@@ -32,7 +32,7 @@
     },
     {
       "category": "other",
-      "count": 1748,
+      "count": 1728,
       "sample": [
         "[ai] source venturebeat.com: HTTP 429 Too Many Requests",
         "[ai] source magazine.sebastianraschka.com: magazine.sebastianraschka.com feed exceeded 1500000 byte body limit",
@@ -54,12 +54,12 @@
       "sample": [
         "[ai] degraded: 8 distinct domains < floor 20",
         "[models] degraded: 8 distinct domains < floor 20",
-        "[kubernetes] degraded: 14 distinct domains < floor 20"
+        "[kubernetes] degraded: 15 distinct domains < floor 20"
       ]
     },
     {
       "category": "ai-fallback",
-      "count": 1911,
+      "count": 2022,
       "sample": [
         "[ai/cluster-ai-0] Ollama unavailable — falling back to deterministic extraction",
         "[ai/cluster-ai-1] Ollama unavailable — falling back to deterministic extraction",
@@ -68,20 +68,20 @@
     },
     {
       "category": "copyright-gate",
-      "count": 27,
+      "count": 31,
       "sample": [
-        "Copyright gate failed for rank 1 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 2 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 3 (verbatim-overlap); article dropped — failing closed"
+        "Copyright gate failed for rank 2 (verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 3 (verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 4 (verbatim-overlap, verbatim-overlap); article dropped — failing closed"
       ]
     },
     {
       "category": "editorial-hold",
-      "count": 11,
+      "count": 15,
       "sample": [
-        "AI unavailable for entry 4 (ollama-cloud HTTP 402) and no facts — article held",
         "AI unavailable for entry 5 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 7 (ollama-cloud HTTP 402) and no facts — article held"
+        "AI unavailable for entry 6 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 9 (ollama-cloud HTTP 402) and no facts — article held"
       ]
     }
   ],
@@ -89,7 +89,7 @@
     "failedSources": 68,
     "degradedTopics": 4,
     "articlesDropped": 0,
-    "heldArticles": 24,
+    "heldArticles": 20,
     "usedFallback": true
   },
   "summary": {
@@ -103,23 +103,23 @@
     "globalTop10": [
       {
         "rank": 1,
-        "topic": "models",
-        "headline": "Quoting Claude Model 4"
+        "topic": "kubernetes",
+        "headline": "3.13.7 / 2026-12-09"
       },
       {
         "rank": 2,
         "topic": "security",
-        "headline": "NemesIIS Update: What are our honeypots seeing so far CVE-2026-142748, Thu, Dec 10th"
+        "headline": "NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited"
       },
       {
         "rank": 3,
         "topic": "security",
-        "headline": "RHSA-2026:113212: Important: Red Hat OpenStack Platform 16.2 python-webob security update"
+        "headline": "RHSA-2026:113216: Important: gdm security update"
       },
       {
         "rank": 4,
-        "topic": "security",
-        "headline": "RHSA-2026:112866: Important: gdm security, bug fix, and enhancement update"
+        "topic": "ai",
+        "headline": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist"
       },
       {
         "rank": 5,
@@ -128,28 +128,28 @@
       },
       {
         "rank": 6,
-        "topic": "platform",
-        "headline": "Contained, and Visible: Bringing Agentic Development Security and Dependency Firewall Into Docker"
+        "topic": "security",
+        "headline": "RHSA-2026:112781: Moderate: rpm security update"
       },
       {
         "rank": 7,
-        "topic": "ai",
-        "headline": "Reconstructing molecular structures with AI"
-      },
-      {
-        "rank": 8,
-        "topic": "kubernetes",
-        "headline": "3.13.7 / 2026-12-09"
-      },
-      {
-        "rank": 9,
         "topic": "kubernetes",
         "headline": "Terraform Enterprise 2.1: Advancing governance, automation, and infrastructure operations"
       },
       {
+        "rank": 8,
+        "topic": "platform",
+        "headline": "Contained, and Visible: Bringing Agentic Development Security and Dependency Firewall Into Docker"
+      },
+      {
+        "rank": 9,
+        "topic": "ai",
+        "headline": "Anthropic and OpenAI Back $240 Million Housing Fund"
+      },
+      {
         "rank": 10,
         "topic": "ai",
-        "headline": "Dario Amodei: Person of the Year 2026"
+        "headline": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database Advent Day 10"
       }
     ],
     "articleCount": 0
