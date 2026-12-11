@@ -1,42 +1,42 @@
 {
   "schemaVersion": "ardur-content-pipeline/v1",
   "cycle": {
-    "id": "2026-12-11T00:00:00.000Z",
-    "windowStart": "2026-12-11T00:00:00.000Z",
-    "windowEnd": "2026-12-11T06:00:00.000Z"
+    "id": "2026-12-11T12:00:00.000Z",
+    "windowStart": "2026-12-11T12:00:00.000Z",
+    "windowEnd": "2026-12-11T18:00:00.000Z"
   },
   "status": "degraded",
-  "publishedAt": "2026-12-11T01:18:51.008Z",
-  "nextRefreshAt": "2026-12-11T06:00:00.000Z",
+  "publishedAt": "2026-12-11T14:48:47.708Z",
+  "nextRefreshAt": "2026-12-11T18:00:00.000Z",
   "runIds": {
-    "aggregation": "964f845b-2d8a-49bd-8a42-a8ca398ff337",
-    "ranking": "rank-1b2952dd",
-    "top10": "top10:2026-12-11T00:00:00.000Z",
-    "articles": "synth-top10:2026-12-11T00:00:00.000Z-2026-12-11T01:19:10.365Z"
+    "aggregation": "dd54c653-97d4-441a-8e69-9d9b46d75fc1",
+    "ranking": "rank-4a463c9c",
+    "top10": "top10:2026-12-11T12:00:00.000Z",
+    "articles": "synth-top10:2026-12-11T12:00:00.000Z-2026-12-11T14:49:07.723Z"
   },
   "artifacts": {
-    "aggregation": "cycles/2026-12-11T00-00-00.000Z/aggregation.json",
-    "ranking": "cycles/2026-12-11T00-00-00.000Z/ranking.json",
-    "top10": "cycles/2026-12-11T00-00-00.000Z/top10.json",
+    "aggregation": "cycles/2026-12-11T12-00-00.000Z/aggregation.json",
+    "ranking": "cycles/2026-12-11T12-00-00.000Z/ranking.json",
+    "top10": "cycles/2026-12-11T12-00-00.000Z/top10.json",
     "articles": "latest/articles.json"
   },
   "warnings": [
     {
       "category": "http-error",
-      "count": 87,
+      "count": 81,
       "sample": [
-        "[ai] source pytorch.org: fetch failed",
         "[ai] source arxiv.org: fetch failed",
-        "[ai] source arxiv.org: fetch failed"
+        "[ai] source arxiv.org: fetch failed",
+        "[ai] source pytorch.org: fetch failed"
       ]
     },
     {
       "category": "other",
-      "count": 1728,
+      "count": 1586,
       "sample": [
         "[ai] source venturebeat.com: HTTP 429 Too Many Requests",
         "[ai] source magazine.sebastianraschka.com: magazine.sebastianraschka.com feed exceeded 1500000 byte body limit",
-        "[ai/cluster-ai-2] no extractable bodies — 0 facts for this cluster"
+        "[ai/cluster-ai-0] no extractable bodies — 0 facts for this cluster"
       ]
     },
     {
@@ -50,46 +50,46 @@
     },
     {
       "category": "diversity-floor",
-      "count": 12,
+      "count": 15,
       "sample": [
         "[ai] degraded: 8 distinct domains < floor 20",
         "[models] degraded: 8 distinct domains < floor 20",
-        "[kubernetes] degraded: 15 distinct domains < floor 20"
+        "[platform] degraded: 15 distinct domains < floor 20"
       ]
     },
     {
       "category": "ai-fallback",
-      "count": 2022,
+      "count": 1851,
       "sample": [
-        "[ai/cluster-ai-0] Ollama unavailable — falling back to deterministic extraction",
         "[ai/cluster-ai-1] Ollama unavailable — falling back to deterministic extraction",
+        "[ai/cluster-ai-2] Ollama unavailable — falling back to deterministic extraction",
         "[ai/cluster-ai-3] Ollama unavailable — falling back to deterministic extraction"
       ]
     },
     {
       "category": "copyright-gate",
-      "count": 31,
+      "count": 33,
       "sample": [
-        "Copyright gate failed for rank 2 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 3 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 4 (verbatim-overlap, verbatim-overlap); article dropped — failing closed"
+        "Copyright gate failed for rank 1 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 6 (verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 7 (verbatim-overlap, verbatim-overlap); article dropped — failing closed"
       ]
     },
     {
       "category": "editorial-hold",
-      "count": 15,
+      "count": 11,
       "sample": [
-        "AI unavailable for entry 5 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 6 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 9 (ollama-cloud HTTP 402) and no facts — article held"
+        "AI unavailable for entry 7 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 3 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 5 (ollama-cloud HTTP 402) and no facts — article held"
       ]
     }
   ],
   "health": {
     "failedSources": 68,
-    "degradedTopics": 4,
+    "degradedTopics": 5,
     "articlesDropped": 0,
-    "heldArticles": 20,
+    "heldArticles": 18,
     "usedFallback": true
   },
   "summary": {
@@ -103,53 +103,53 @@
     "globalTop10": [
       {
         "rank": 1,
-        "topic": "kubernetes",
-        "headline": "3.13.7 / 2026-12-09"
+        "topic": "ai",
+        "headline": "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold"
       },
       {
         "rank": 2,
         "topic": "security",
-        "headline": "NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited"
+        "headline": "RHSA-2026:113732: Critical: httpd and modhttp2 security update"
       },
       {
         "rank": 3,
-        "topic": "security",
-        "headline": "RHSA-2026:113216: Important: gdm security update"
+        "topic": "kubernetes",
+        "headline": "3.17.0 / 2026-12-10"
       },
       {
         "rank": 4,
-        "topic": "ai",
-        "headline": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist"
+        "topic": "kubernetes",
+        "headline": "パナソニック コネクト、SaaS共通プラットフォームの統合可観測性基盤に「Grafana Cloud」を採用"
       },
       {
         "rank": 5,
         "topic": "security",
-        "headline": "Fortinet Warns of Exploited FortiManager Vulnerability"
+        "headline": "RHSA-2026:113721: Important: kernel security, bug fix, and enhancement update"
       },
       {
         "rank": 6,
         "topic": "security",
-        "headline": "RHSA-2026:112781: Moderate: rpm security update"
+        "headline": "Microsoft Releases Update to Address CVE-2026-105519"
       },
       {
         "rank": 7,
-        "topic": "kubernetes",
-        "headline": "Terraform Enterprise 2.1: Advancing governance, automation, and infrastructure operations"
+        "topic": "security",
+        "headline": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks"
       },
       {
         "rank": 8,
         "topic": "platform",
-        "headline": "Contained, and Visible: Bringing Agentic Development Security and Dependency Firewall Into Docker"
+        "headline": "GitLab 19.6 Expands Agentic Development with Greater AI Governance and Automated Security"
       },
       {
         "rank": 9,
-        "topic": "ai",
-        "headline": "Anthropic and OpenAI Back $240 Million Housing Fund"
+        "topic": "kubernetes",
+        "headline": "Terraform Enterprise 2.1: Advancing governance, automation, and infrastructure operations"
       },
       {
         "rank": 10,
         "topic": "ai",
-        "headline": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database Advent Day 10"
+        "headline": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist"
       }
     ],
     "articleCount": 0
