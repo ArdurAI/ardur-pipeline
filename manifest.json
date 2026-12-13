@@ -1,29 +1,29 @@
 {
   "schemaVersion": "ardur-content-pipeline/v1",
   "cycle": {
-    "id": "2026-12-12T06:00:00.000Z",
-    "windowStart": "2026-12-12T06:00:00.000Z",
-    "windowEnd": "2026-12-12T12:00:00.000Z"
+    "id": "2026-12-13T00:00:00.000Z",
+    "windowStart": "2026-12-13T00:00:00.000Z",
+    "windowEnd": "2026-12-13T06:00:00.000Z"
   },
   "status": "degraded",
-  "publishedAt": "2026-12-12T09:17:34.777Z",
-  "nextRefreshAt": "2026-12-12T12:00:00.000Z",
+  "publishedAt": "2026-12-13T01:54:57.744Z",
+  "nextRefreshAt": "2026-12-13T06:00:00.000Z",
   "runIds": {
-    "aggregation": "2e67fcd5-d1e7-4537-a54d-a39069f0f94d",
-    "ranking": "rank-4b13c2e9",
-    "top10": "top10:2026-12-12T06:00:00.000Z",
-    "articles": "synth-top10:2026-12-12T06:00:00.000Z-2026-12-12T09:17:51.007Z"
+    "aggregation": "5fa98544-5c0e-497e-9926-a45e6431b04b",
+    "ranking": "rank-5f0efd83",
+    "top10": "top10:2026-12-13T00:00:00.000Z",
+    "articles": "synth-top10:2026-12-13T00:00:00.000Z-2026-12-13T01:55:07.577Z"
   },
   "artifacts": {
-    "aggregation": "cycles/2026-12-12T06-00-00.000Z/aggregation.json",
-    "ranking": "cycles/2026-12-12T06-00-00.000Z/ranking.json",
-    "top10": "cycles/2026-12-12T06-00-00.000Z/top10.json",
+    "aggregation": "cycles/2026-12-13T00-00-00.000Z/aggregation.json",
+    "ranking": "cycles/2026-12-13T00-00-00.000Z/ranking.json",
+    "top10": "cycles/2026-12-13T00-00-00.000Z/top10.json",
     "articles": "latest/articles.json"
   },
   "warnings": [
     {
       "category": "http-error",
-      "count": 75,
+      "count": 72,
       "sample": [
         "[ai] source pytorch.org: fetch failed",
         "[ai] source arxiv.org: fetch failed",
@@ -32,11 +32,11 @@
     },
     {
       "category": "other",
-      "count": 1317,
+      "count": 1202,
       "sample": [
         "[ai] source venturebeat.com: HTTP 429 Too Many Requests",
         "[ai] source magazine.sebastianraschka.com: magazine.sebastianraschka.com feed exceeded 1500000 byte body limit",
-        "[ai/cluster-ai-0] no extractable bodies — 0 facts for this cluster"
+        "[ai/cluster-ai-1] no extractable bodies — 0 facts for this cluster"
       ]
     },
     {
@@ -52,36 +52,36 @@
       "category": "diversity-floor",
       "count": 15,
       "sample": [
-        "[ai] degraded: 10 distinct domains < floor 20",
-        "[models] degraded: 10 distinct domains < floor 20",
-        "[platform] degraded: 14 distinct domains < floor 20"
+        "[ai] degraded: 8 distinct domains < floor 20",
+        "[models] degraded: 8 distinct domains < floor 20",
+        "[platform] degraded: 7 distinct domains < floor 20"
       ]
     },
     {
       "category": "ai-fallback",
-      "count": 1574,
+      "count": 1410,
       "sample": [
-        "[ai/cluster-ai-1] Ollama unavailable — falling back to deterministic extraction",
+        "[ai/cluster-ai-0] Ollama unavailable — falling back to deterministic extraction",
         "[ai/cluster-ai-2] Ollama unavailable — falling back to deterministic extraction",
         "[ai/cluster-ai-3] Ollama unavailable — falling back to deterministic extraction"
       ]
     },
     {
       "category": "copyright-gate",
-      "count": 35,
+      "count": 38,
       "sample": [
         "Copyright gate failed for rank 1 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 3 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 5 (verbatim-overlap); article dropped — failing closed"
+        "Copyright gate failed for rank 2 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 4 (verbatim-overlap, verbatim-overlap); article dropped — failing closed"
       ]
     },
     {
       "category": "editorial-hold",
-      "count": 16,
+      "count": 11,
       "sample": [
-        "AI unavailable for entry 3 (ollama-cloud HTTP 402) and no facts — article held",
         "AI unavailable for entry 5 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 6 (ollama-cloud HTTP 402) and no facts — article held"
+        "AI unavailable for entry 5 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 7 (ollama-cloud HTTP 402) and no facts — article held"
       ]
     }
   ],
@@ -89,7 +89,7 @@
     "failedSources": 68,
     "degradedTopics": 5,
     "articlesDropped": 0,
-    "heldArticles": 16,
+    "heldArticles": 13,
     "usedFallback": true
   },
   "summary": {
@@ -104,52 +104,52 @@
       {
         "rank": 1,
         "topic": "ai",
-        "headline": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode"
+        "headline": "OpenAI details Codex&039;s Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts"
       },
       {
         "rank": 2,
-        "topic": "security",
-        "headline": "RHSA-2026:113830: Important: kernel security, bug fix, and enhancement update"
+        "topic": "ai",
+        "headline": "OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds"
       },
       {
         "rank": 3,
         "topic": "ai",
-        "headline": "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold"
+        "headline": "datasette-auth-atproto 0.1"
       },
       {
         "rank": 4,
-        "topic": "kubernetes",
-        "headline": "3.17.0 / 2026-12-10"
+        "topic": "security",
+        "headline": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited Updated Dec 12"
       },
       {
         "rank": 5,
-        "topic": "security",
-        "headline": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution RCE Severity: MEDIUM"
+        "topic": "ai",
+        "headline": "OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO"
       },
       {
         "rank": 6,
         "topic": "security",
-        "headline": "RHSA-2026:113785: Critical: httpd:2.4 security update"
+        "headline": "RHSA-2026:113830: Important: kernel security, bug fix, and enhancement update"
       },
       {
         "rank": 7,
-        "topic": "ai",
-        "headline": "Anthropic co-founder gifts shares to U.S. children"
+        "topic": "kubernetes",
+        "headline": "Experimental browser SDK 1e4c96b8caf165fe75aa36213dee8a6483abb290"
       },
       {
         "rank": 8,
-        "topic": "security",
-        "headline": "Microsoft Releases Update to Address CVE-2026-105519"
+        "topic": "models",
+        "headline": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions Advent Day 12"
       },
       {
         "rank": 9,
-        "topic": "ai",
-        "headline": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model"
+        "topic": "security",
+        "headline": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution RCE Severity: MEDIUM"
       },
       {
         "rank": 10,
-        "topic": "platform",
-        "headline": "AWS Launches Elastic Load Balancing for Envoy with Managed Patching and Nitro Isolation"
+        "topic": "models",
+        "headline": "Molmo 3 brings open-source 3D spatial understanding to compact vision models"
       }
     ],
     "articleCount": 0
