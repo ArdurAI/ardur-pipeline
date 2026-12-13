@@ -1,29 +1,29 @@
 {
   "schemaVersion": "ardur-content-pipeline/v1",
   "cycle": {
-    "id": "2026-12-13T00:00:00.000Z",
-    "windowStart": "2026-12-13T00:00:00.000Z",
-    "windowEnd": "2026-12-13T06:00:00.000Z"
+    "id": "2026-12-13T12:00:00.000Z",
+    "windowStart": "2026-12-13T12:00:00.000Z",
+    "windowEnd": "2026-12-13T18:00:00.000Z"
   },
   "status": "degraded",
-  "publishedAt": "2026-12-13T01:54:57.744Z",
-  "nextRefreshAt": "2026-12-13T06:00:00.000Z",
+  "publishedAt": "2026-12-13T15:45:26.044Z",
+  "nextRefreshAt": "2026-12-13T18:00:00.000Z",
   "runIds": {
-    "aggregation": "5fa98544-5c0e-497e-9926-a45e6431b04b",
-    "ranking": "rank-5f0efd83",
-    "top10": "top10:2026-12-13T00:00:00.000Z",
-    "articles": "synth-top10:2026-12-13T00:00:00.000Z-2026-12-13T01:55:07.577Z"
+    "aggregation": "b2d7331a-fb47-47c0-b485-12290545b942",
+    "ranking": "rank-6bcaf694",
+    "top10": "top10:2026-12-13T12:00:00.000Z",
+    "articles": "synth-top10:2026-12-13T12:00:00.000Z-2026-12-13T15:45:36.426Z"
   },
   "artifacts": {
-    "aggregation": "cycles/2026-12-13T00-00-00.000Z/aggregation.json",
-    "ranking": "cycles/2026-12-13T00-00-00.000Z/ranking.json",
-    "top10": "cycles/2026-12-13T00-00-00.000Z/top10.json",
+    "aggregation": "cycles/2026-12-13T12-00-00.000Z/aggregation.json",
+    "ranking": "cycles/2026-12-13T12-00-00.000Z/ranking.json",
+    "top10": "cycles/2026-12-13T12-00-00.000Z/top10.json",
     "articles": "latest/articles.json"
   },
   "warnings": [
     {
       "category": "http-error",
-      "count": 72,
+      "count": 60,
       "sample": [
         "[ai] source pytorch.org: fetch failed",
         "[ai] source arxiv.org: fetch failed",
@@ -32,7 +32,7 @@
     },
     {
       "category": "other",
-      "count": 1202,
+      "count": 1288,
       "sample": [
         "[ai] source venturebeat.com: HTTP 429 Too Many Requests",
         "[ai] source magazine.sebastianraschka.com: magazine.sebastianraschka.com feed exceeded 1500000 byte body limit",
@@ -52,14 +52,14 @@
       "category": "diversity-floor",
       "count": 15,
       "sample": [
-        "[ai] degraded: 8 distinct domains < floor 20",
-        "[models] degraded: 8 distinct domains < floor 20",
-        "[platform] degraded: 7 distinct domains < floor 20"
+        "[ai] degraded: 3 distinct domains < floor 20",
+        "[models] degraded: 3 distinct domains < floor 20",
+        "[platform] degraded: 3 distinct domains < floor 20"
       ]
     },
     {
       "category": "ai-fallback",
-      "count": 1410,
+      "count": 1139,
       "sample": [
         "[ai/cluster-ai-0] Ollama unavailable — falling back to deterministic extraction",
         "[ai/cluster-ai-2] Ollama unavailable — falling back to deterministic extraction",
@@ -68,20 +68,20 @@
     },
     {
       "category": "copyright-gate",
-      "count": 38,
+      "count": 39,
       "sample": [
         "Copyright gate failed for rank 1 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
         "Copyright gate failed for rank 2 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 4 (verbatim-overlap, verbatim-overlap); article dropped — failing closed"
+        "Copyright gate failed for rank 3 (verbatim-overlap, verbatim-overlap); article dropped — failing closed"
       ]
     },
     {
       "category": "editorial-hold",
-      "count": 11,
+      "count": 8,
       "sample": [
+        "AI unavailable for entry 3 (ollama-cloud HTTP 402) and no facts — article held",
         "AI unavailable for entry 5 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 5 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 7 (ollama-cloud HTTP 402) and no facts — article held"
+        "AI unavailable for entry 6 (ollama-cloud HTTP 402) and no facts — article held"
       ]
     }
   ],
@@ -89,7 +89,7 @@
     "failedSources": 68,
     "degradedTopics": 5,
     "articlesDropped": 0,
-    "heldArticles": 13,
+    "heldArticles": 12,
     "usedFallback": true
   },
   "summary": {
@@ -104,52 +104,52 @@
       {
         "rank": 1,
         "topic": "ai",
-        "headline": "OpenAI details Codex&039;s Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts"
+        "headline": "Nvidia&039;s Nanolize uses AI agents to rebuild bloated codebases from scratch"
       },
       {
         "rank": 2,
         "topic": "ai",
-        "headline": "OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds"
+        "headline": "OpenAI details Codex&039;s Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts"
       },
       {
         "rank": 3,
         "topic": "ai",
-        "headline": "datasette-auth-atproto 0.1"
+        "headline": "What Anthropic’s New Cryptanalysis Limits on Claude Mean for Open-Source AI"
       },
       {
         "rank": 4,
-        "topic": "security",
-        "headline": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited Updated Dec 12"
+        "topic": "ai",
+        "headline": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes"
       },
       {
         "rank": 5,
-        "topic": "ai",
-        "headline": "OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO"
+        "topic": "security",
+        "headline": "ArtexPot: Defensive Deception, Sun, Dec 13th"
       },
       {
         "rank": 6,
-        "topic": "security",
-        "headline": "RHSA-2026:113830: Important: kernel security, bug fix, and enhancement update"
+        "topic": "kubernetes",
+        "headline": "I&8217;m running browser tests from my terminal in natural language"
       },
       {
         "rank": 7,
         "topic": "kubernetes",
-        "headline": "Experimental browser SDK 1e4c96b8caf165fe75aa36213dee8a6483abb290"
+        "headline": "Build a zero-shot time series forecast with Chronos-2 and InfluxDB 3"
       },
       {
         "rank": 8,
         "topic": "models",
-        "headline": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions Advent Day 12"
+        "headline": "datasette-auth-atproto 0.1"
       },
       {
         "rank": 9,
         "topic": "security",
-        "headline": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution RCE Severity: MEDIUM"
+        "headline": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2"
       },
       {
         "rank": 10,
         "topic": "models",
-        "headline": "Molmo 3 brings open-source 3D spatial understanding to compact vision models"
+        "headline": "Anthropic Pushes Next Frontier Model to January 2027 While Ritter Flags a 42x Sales Multiple - ad-hoc-news.de"
       }
     ],
     "articleCount": 0
