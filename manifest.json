@@ -1,65 +1,56 @@
 {
   "schemaVersion": "ardur-content-pipeline/v1",
   "cycle": {
-    "id": "2026-12-14T06:00:00.000Z",
-    "windowStart": "2026-12-14T06:00:00.000Z",
-    "windowEnd": "2026-12-14T12:00:00.000Z"
+    "id": "2026-12-14T12:00:00.000Z",
+    "windowStart": "2026-12-14T12:00:00.000Z",
+    "windowEnd": "2026-12-14T18:00:00.000Z"
   },
   "status": "degraded",
-  "publishedAt": "2026-12-14T06:13:49.816Z",
-  "nextRefreshAt": "2026-12-14T12:00:00.000Z",
+  "publishedAt": "2026-12-14T13:46:16.677Z",
+  "nextRefreshAt": "2026-12-14T18:00:00.000Z",
   "runIds": {
-    "aggregation": "bddfa605-f327-4414-9bb1-8bc75c73dc6e",
-    "ranking": "rank-dcca5615",
-    "top10": "top10:2026-12-14T06:00:00.000Z",
-    "articles": "synth-top10:2026-12-14T06:00:00.000Z-2026-12-14T06:14:01.504Z"
+    "aggregation": "a8a3c88e-56cc-4ce5-a59f-f753f7c8b2c6",
+    "ranking": "rank-35cb5973",
+    "top10": "top10:2026-12-14T12:00:00.000Z",
+    "articles": "synth-top10:2026-12-14T12:00:00.000Z-2026-12-14T13:46:46.686Z"
   },
   "artifacts": {
-    "aggregation": "cycles/2026-12-14T06-00-00.000Z/aggregation.json",
-    "ranking": "cycles/2026-12-14T06-00-00.000Z/ranking.json",
-    "top10": "cycles/2026-12-14T06-00-00.000Z/top10.json",
+    "aggregation": "cycles/2026-12-14T12-00-00.000Z/aggregation.json",
+    "ranking": "cycles/2026-12-14T12-00-00.000Z/ranking.json",
+    "top10": "cycles/2026-12-14T12-00-00.000Z/top10.json",
     "articles": "latest/articles.json"
   },
   "warnings": [
     {
       "category": "http-error",
-      "count": 60,
+      "count": 66,
       "sample": [
-        "[ai] source pytorch.org: fetch failed",
+        "[ai] source arxiv.org: fetch failed",
         "[ai] source arxiv.org: fetch failed",
         "[ai] source arxiv.org: fetch failed"
       ]
     },
     {
       "category": "other",
-      "count": 1239,
+      "count": 1128,
       "sample": [
         "[ai] source venturebeat.com: HTTP 429 Too Many Requests",
         "[ai] source magazine.sebastianraschka.com: magazine.sebastianraschka.com feed exceeded 1500000 byte body limit",
-        "[ai/cluster-ai-0] google-news redirect — no extractable body: https://news.google.com/rss/articles/CBMia0FVX3lxTFA2OFdCYk5BdTRmbkd6ZnVnZjNENGZueHQ1cnBiN2FLZzVCNk41d2NhcTRkdEt1RG5DS2I2bGVGS1FmMjd1R2JqQ1NiYUFHbEEzNnN6NEpJN2c0SVBvWWlFdkd2SnVDNkp5UTRB?oc=5"
-      ]
-    },
-    {
-      "category": "blocked-fetch",
-      "count": 6,
-      "sample": [
-        "[ai] source importai.substack.com: HTTP 403 Forbidden",
-        "[models] source importai.substack.com: HTTP 403 Forbidden",
-        "[ai] source importai.substack.com: HTTP 403 Forbidden"
+        "[ai/cluster-ai-0] google-news redirect — no extractable body: https://news.google.com/rss/articles/CBMiYkFVX3lxTFBxV2lfRy1wYUIzcEx3OE12aFZUYk5BR1dZajNoQWNvd21ZNG9ickRPd2k4aUl2MGNYSkZ4djN4Rmg3UDl0THp5T19hcExlaHJTam5HWVF6ejhvVGl5S1JNaFB3?oc=5"
       ]
     },
     {
       "category": "diversity-floor",
       "count": 15,
       "sample": [
-        "[ai] degraded: 3 distinct domains < floor 20",
-        "[models] degraded: 3 distinct domains < floor 20",
-        "[platform] degraded: 5 distinct domains < floor 20"
+        "[ai] degraded: 4 distinct domains < floor 20",
+        "[models] degraded: 4 distinct domains < floor 20",
+        "[platform] degraded: 7 distinct domains < floor 20"
       ]
     },
     {
       "category": "ai-fallback",
-      "count": 1077,
+      "count": 1175,
       "sample": [
         "[ai/cluster-ai-0] Ollama unavailable — falling back to deterministic extraction",
         "[ai/cluster-ai-1] Ollama unavailable — falling back to deterministic extraction",
@@ -67,29 +58,29 @@
       ]
     },
     {
-      "category": "copyright-gate",
-      "count": 40,
+      "category": "editorial-hold",
+      "count": 10,
       "sample": [
-        "Copyright gate failed for rank 1 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 2 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 4 (verbatim-overlap); article dropped — failing closed"
+        "AI unavailable for entry 1 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 10 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 6 (ollama-cloud HTTP 402) and no facts — article held"
       ]
     },
     {
-      "category": "editorial-hold",
-      "count": 9,
+      "category": "copyright-gate",
+      "count": 33,
       "sample": [
-        "AI unavailable for entry 8 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 5 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 6 (ollama-cloud HTTP 402) and no facts — article held"
+        "Copyright gate failed for rank 1 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 2 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 3 (verbatim-overlap); article dropped — failing closed"
       ]
     }
   ],
   "health": {
-    "failedSources": 68,
+    "failedSources": 70,
     "degradedTopics": 5,
     "articlesDropped": 0,
-    "heldArticles": 11,
+    "heldArticles": 18,
     "usedFallback": true
   },
   "summary": {
@@ -103,53 +94,53 @@
     "globalTop10": [
       {
         "rank": 1,
-        "topic": "security",
-        "headline": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution RCE Severity: MEDIUM"
+        "topic": "ai",
+        "headline": "OpenAI rolls out GPT-6.3 Astra to ChatGPT Edu"
       },
       {
         "rank": 2,
-        "topic": "security",
-        "headline": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability Severity: HIGH"
+        "topic": "ai",
+        "headline": "Anthropic CEO Says Risk Of AI Wiping Out Humanity Is ‘Much Lower’ Than 10%"
       },
       {
         "rank": 3,
         "topic": "security",
-        "headline": "RHSA-2026:113932: Moderate: rpm security update"
+        "headline": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution RCE Severity: MEDIUM"
       },
       {
         "rank": 4,
-        "topic": "ai",
-        "headline": "GPT-6.3 Astra is a beast at video creation and 3D modeling"
+        "topic": "security",
+        "headline": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches"
       },
       {
         "rank": 5,
-        "topic": "models",
-        "headline": "The last real frontier model"
+        "topic": "security",
+        "headline": "Critical Vite Vulnerability Exploited Before CVE Publication"
       },
       {
         "rank": 6,
-        "topic": "ai",
-        "headline": "OpenAI details Codex&039;s Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts"
+        "topic": "security",
+        "headline": "RHSA-2026:114077: Important: Apicurio Registry container images release and security update 3.2.4 GA"
       },
       {
         "rank": 7,
-        "topic": "kubernetes",
-        "headline": "I evaluated OpenCode AI tests for Hono with a mutation gate."
+        "topic": "ai",
+        "headline": "Anthropic CEO Says None of Its AI Too Risky to Release"
       },
       {
         "rank": 8,
-        "topic": "ai",
-        "headline": "Anthropic CEO Says None of Its Models Too Dangerous to Release"
+        "topic": "platform",
+        "headline": "Kinference Adds Policy-Driven Inference Control to Kubernetes"
       },
       {
         "rank": 9,
-        "topic": "ai",
-        "headline": "OpenAI chief says no evidence links company’s models to Australian cyberattacks"
+        "topic": "kubernetes",
+        "headline": "Prompt injection evals: Six models, one boundary, nothing left the company"
       },
       {
         "rank": 10,
-        "topic": "security",
-        "headline": "ISC Stormcast For Monday, December 14th, 2026 https://isc.sans.edu/podcastdetail/10216, Mon, Dec 14th"
+        "topic": "ai",
+        "headline": "Anthropic CEO does not currently consider any AI model too dangerous"
       }
     ],
     "articleCount": 0
