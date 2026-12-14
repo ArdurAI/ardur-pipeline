@@ -1,29 +1,29 @@
 {
   "schemaVersion": "ardur-content-pipeline/v1",
   "cycle": {
-    "id": "2026-12-13T18:00:00.000Z",
-    "windowStart": "2026-12-13T18:00:00.000Z",
-    "windowEnd": "2026-12-14T00:00:00.000Z"
+    "id": "2026-12-14T06:00:00.000Z",
+    "windowStart": "2026-12-14T06:00:00.000Z",
+    "windowEnd": "2026-12-14T12:00:00.000Z"
   },
   "status": "degraded",
-  "publishedAt": "2026-12-13T21:17:54.103Z",
-  "nextRefreshAt": "2026-12-14T00:00:00.000Z",
+  "publishedAt": "2026-12-14T06:13:49.816Z",
+  "nextRefreshAt": "2026-12-14T12:00:00.000Z",
   "runIds": {
-    "aggregation": "a83ca5b3-83f3-4f21-80ed-ff6a90128f12",
-    "ranking": "rank-ef1f1307",
-    "top10": "top10:2026-12-13T18:00:00.000Z",
-    "articles": "synth-top10:2026-12-13T18:00:00.000Z-2026-12-13T21:18:13.401Z"
+    "aggregation": "bddfa605-f327-4414-9bb1-8bc75c73dc6e",
+    "ranking": "rank-dcca5615",
+    "top10": "top10:2026-12-14T06:00:00.000Z",
+    "articles": "synth-top10:2026-12-14T06:00:00.000Z-2026-12-14T06:14:01.504Z"
   },
   "artifacts": {
-    "aggregation": "cycles/2026-12-13T18-00-00.000Z/aggregation.json",
-    "ranking": "cycles/2026-12-13T18-00-00.000Z/ranking.json",
-    "top10": "cycles/2026-12-13T18-00-00.000Z/top10.json",
+    "aggregation": "cycles/2026-12-14T06-00-00.000Z/aggregation.json",
+    "ranking": "cycles/2026-12-14T06-00-00.000Z/ranking.json",
+    "top10": "cycles/2026-12-14T06-00-00.000Z/top10.json",
     "articles": "latest/articles.json"
   },
   "warnings": [
     {
       "category": "http-error",
-      "count": 63,
+      "count": 60,
       "sample": [
         "[ai] source pytorch.org: fetch failed",
         "[ai] source arxiv.org: fetch failed",
@@ -32,11 +32,20 @@
     },
     {
       "category": "other",
-      "count": 1128,
+      "count": 1239,
       "sample": [
         "[ai] source venturebeat.com: HTTP 429 Too Many Requests",
         "[ai] source magazine.sebastianraschka.com: magazine.sebastianraschka.com feed exceeded 1500000 byte body limit",
-        "[ai/cluster-ai-1] no extractable bodies — 0 facts for this cluster"
+        "[ai/cluster-ai-0] google-news redirect — no extractable body: https://news.google.com/rss/articles/CBMia0FVX3lxTFA2OFdCYk5BdTRmbkd6ZnVnZjNENGZueHQ1cnBiN2FLZzVCNk41d2NhcTRkdEt1RG5DS2I2bGVGS1FmMjd1R2JqQ1NiYUFHbEEzNnN6NEpJN2c0SVBvWWlFdkd2SnVDNkp5UTRB?oc=5"
+      ]
+    },
+    {
+      "category": "blocked-fetch",
+      "count": 6,
+      "sample": [
+        "[ai] source importai.substack.com: HTTP 403 Forbidden",
+        "[models] source importai.substack.com: HTTP 403 Forbidden",
+        "[ai] source importai.substack.com: HTTP 403 Forbidden"
       ]
     },
     {
@@ -45,39 +54,39 @@
       "sample": [
         "[ai] degraded: 3 distinct domains < floor 20",
         "[models] degraded: 3 distinct domains < floor 20",
-        "[platform] degraded: 3 distinct domains < floor 20"
+        "[platform] degraded: 5 distinct domains < floor 20"
       ]
     },
     {
       "category": "ai-fallback",
-      "count": 1127,
+      "count": 1077,
       "sample": [
         "[ai/cluster-ai-0] Ollama unavailable — falling back to deterministic extraction",
-        "[ai/cluster-ai-2] Ollama unavailable — falling back to deterministic extraction",
-        "[ai/cluster-ai-3] Ollama unavailable — falling back to deterministic extraction"
+        "[ai/cluster-ai-1] Ollama unavailable — falling back to deterministic extraction",
+        "[ai/cluster-ai-2] Ollama unavailable — falling back to deterministic extraction"
       ]
     },
     {
       "category": "copyright-gate",
-      "count": 39,
+      "count": 40,
       "sample": [
-        "Copyright gate failed for rank 1 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 2 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 3 (verbatim-overlap, verbatim-overlap); article dropped — failing closed"
+        "Copyright gate failed for rank 1 (verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 2 (verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 4 (verbatim-overlap); article dropped — failing closed"
       ]
     },
     {
       "category": "editorial-hold",
       "count": 9,
       "sample": [
-        "AI unavailable for entry 7 (ollama-cloud HTTP 402) and no facts — article held",
         "AI unavailable for entry 8 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 5 (ollama-cloud HTTP 402) and no facts — article held"
+        "AI unavailable for entry 5 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 6 (ollama-cloud HTTP 402) and no facts — article held"
       ]
     }
   ],
   "health": {
-    "failedSources": 66,
+    "failedSources": 68,
     "degradedTopics": 5,
     "articlesDropped": 0,
     "heldArticles": 11,
@@ -94,53 +103,53 @@
     "globalTop10": [
       {
         "rank": 1,
-        "topic": "ai",
-        "headline": "OpenAI details Codex&039;s Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts"
+        "topic": "security",
+        "headline": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution RCE Severity: MEDIUM"
       },
       {
         "rank": 2,
-        "topic": "models",
-        "headline": "The last real frontier model"
+        "topic": "security",
+        "headline": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability Severity: HIGH"
       },
       {
         "rank": 3,
-        "topic": "ai",
-        "headline": "Nvidia&039;s Nanolize uses AI agents to rebuild bloated codebases from scratch"
+        "topic": "security",
+        "headline": "RHSA-2026:113932: Moderate: rpm security update"
       },
       {
         "rank": 4,
         "topic": "ai",
-        "headline": "People worry they&039;ll forget how to think for themselves, Anthropic survey finds"
+        "headline": "GPT-6.3 Astra is a beast at video creation and 3D modeling"
       },
       {
         "rank": 5,
-        "topic": "platform",
-        "headline": "DuckLabs Extends DuckDB Across Many Nodes with DuckDB Scales"
+        "topic": "models",
+        "headline": "The last real frontier model"
       },
       {
         "rank": 6,
-        "topic": "kubernetes",
-        "headline": "Experimental browser SDK 11b1abf9ce8eb925d648fd9f78ab688f18750592"
+        "topic": "ai",
+        "headline": "OpenAI details Codex&039;s Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts"
       },
       {
         "rank": 7,
-        "topic": "ai",
-        "headline": "OpenAI misses revenue targets as IPO plans emerge"
+        "topic": "kubernetes",
+        "headline": "I evaluated OpenCode AI tests for Hono with a mutation gate."
       },
       {
         "rank": 8,
-        "topic": "security",
-        "headline": "ArtexPot: Defensive Deception, Sun, Dec 13th"
+        "topic": "ai",
+        "headline": "Anthropic CEO Says None of Its Models Too Dangerous to Release"
       },
       {
         "rank": 9,
-        "topic": "kubernetes",
-        "headline": "Cat Litter Containers And A Prison Cellphone Land Georgia Inmate Another 17 Years Behind Bars"
+        "topic": "ai",
+        "headline": "OpenAI chief says no evidence links company’s models to Australian cyberattacks"
       },
       {
         "rank": 10,
-        "topic": "kubernetes",
-        "headline": "Wisconsin, One of the Drunkest States, Could Finally Ban Open Containers in UTVs and ATVs"
+        "topic": "security",
+        "headline": "ISC Stormcast For Monday, December 14th, 2026 https://isc.sans.edu/podcastdetail/10216, Mon, Dec 14th"
       }
     ],
     "articleCount": 0
