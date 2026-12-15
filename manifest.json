@@ -1,29 +1,29 @@
 {
   "schemaVersion": "ardur-content-pipeline/v1",
   "cycle": {
-    "id": "2026-12-15T00:00:00.000Z",
-    "windowStart": "2026-12-15T00:00:00.000Z",
-    "windowEnd": "2026-12-15T06:00:00.000Z"
+    "id": "2026-12-15T12:00:00.000Z",
+    "windowStart": "2026-12-15T12:00:00.000Z",
+    "windowEnd": "2026-12-15T18:00:00.000Z"
   },
   "status": "degraded",
-  "publishedAt": "2026-12-15T04:44:44.500Z",
-  "nextRefreshAt": "2026-12-15T06:00:00.000Z",
+  "publishedAt": "2026-12-15T13:50:36.775Z",
+  "nextRefreshAt": "2026-12-15T18:00:00.000Z",
   "runIds": {
-    "aggregation": "9fcef773-a154-4ed6-96d4-2998d2b0e7ce",
-    "ranking": "rank-4035aa22",
-    "top10": "top10:2026-12-15T00:00:00.000Z",
-    "articles": "synth-top10:2026-12-15T00:00:00.000Z-2026-12-15T04:45:08.860Z"
+    "aggregation": "6429305a-2d3b-4ace-bae9-a8f087683795",
+    "ranking": "rank-087ad430",
+    "top10": "top10:2026-12-15T12:00:00.000Z",
+    "articles": "synth-top10:2026-12-15T12:00:00.000Z-2026-12-15T13:50:57.290Z"
   },
   "artifacts": {
-    "aggregation": "cycles/2026-12-15T00-00-00.000Z/aggregation.json",
-    "ranking": "cycles/2026-12-15T00-00-00.000Z/ranking.json",
-    "top10": "cycles/2026-12-15T00-00-00.000Z/top10.json",
+    "aggregation": "cycles/2026-12-15T12-00-00.000Z/aggregation.json",
+    "ranking": "cycles/2026-12-15T12-00-00.000Z/ranking.json",
+    "top10": "cycles/2026-12-15T12-00-00.000Z/top10.json",
     "articles": "latest/articles.json"
   },
   "warnings": [
     {
       "category": "http-error",
-      "count": 96,
+      "count": 84,
       "sample": [
         "[ai] source arxiv.org: fetch failed",
         "[ai] source pytorch.org: fetch failed",
@@ -32,11 +32,11 @@
     },
     {
       "category": "other",
-      "count": 1223,
+      "count": 1301,
       "sample": [
         "[ai] source venturebeat.com: HTTP 429 Too Many Requests",
         "[ai] source magazine.sebastianraschka.com: magazine.sebastianraschka.com feed exceeded 1500000 byte body limit",
-        "[ai/cluster-ai-0] no extractable bodies — 0 facts for this cluster"
+        "[ai/cluster-ai-2] no extractable bodies — 0 facts for this cluster"
       ]
     },
     {
@@ -54,15 +54,15 @@
       "sample": [
         "[ai] degraded: 11 distinct domains < floor 20",
         "[models] degraded: 11 distinct domains < floor 20",
-        "[platform] degraded: 14 distinct domains < floor 20"
+        "[platform] degraded: 10 distinct domains < floor 20"
       ]
     },
     {
       "category": "ai-fallback",
-      "count": 1509,
+      "count": 1563,
       "sample": [
+        "[ai/cluster-ai-0] Ollama unavailable — falling back to deterministic extraction",
         "[ai/cluster-ai-1] Ollama unavailable — falling back to deterministic extraction",
-        "[ai/cluster-ai-2] Ollama unavailable — falling back to deterministic extraction",
         "[ai/cluster-ai-3] Ollama unavailable — falling back to deterministic extraction"
       ]
     },
@@ -70,26 +70,26 @@
       "category": "editorial-hold",
       "count": 17,
       "sample": [
-        "AI unavailable for entry 1 (ollama-cloud HTTP 402) and no facts — article held",
         "AI unavailable for entry 2 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 3 (ollama-cloud HTTP 402) and no facts — article held"
+        "AI unavailable for entry 3 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 4 (ollama-cloud HTTP 402) and no facts — article held"
       ]
     },
     {
       "category": "copyright-gate",
-      "count": 27,
+      "count": 37,
       "sample": [
+        "Copyright gate failed for rank 3 (verbatim-overlap); article dropped — failing closed",
         "Copyright gate failed for rank 4 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 7 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 8 (verbatim-overlap); article dropped — failing closed"
+        "Copyright gate failed for rank 5 (verbatim-overlap, verbatim-overlap); article dropped — failing closed"
       ]
     }
   ],
   "health": {
-    "failedSources": 68,
+    "failedSources": 70,
     "degradedTopics": 5,
     "articlesDropped": 0,
-    "heldArticles": 24,
+    "heldArticles": 14,
     "usedFallback": true
   },
   "summary": {
@@ -104,52 +104,52 @@
       {
         "rank": 1,
         "topic": "security",
-        "headline": "Fortinet Unveils Three AI and Cloud Security Features"
+        "headline": "RHSA-2026:114430: Moderate: gawk security update"
       },
       {
         "rank": 2,
-        "topic": "ai",
-        "headline": "How teams across MIXI build software with Codex"
+        "topic": "security",
+        "headline": "RHSA-2026:115025: Important: nodejs22 security update"
       },
       {
         "rank": 3,
-        "topic": "kubernetes",
-        "headline": "Fluent Bit 5.2.2"
+        "topic": "security",
+        "headline": "Fortinet Unveils Three AI and Cloud Security Features"
       },
       {
         "rank": 4,
-        "topic": "ai",
-        "headline": "PixVerse Unveils V7: Frontier AI Video Model With Greater Speed, Precision, and Lower Cost"
+        "topic": "security",
+        "headline": "RHSA-2026:114424: Critical: kpatch-patch-4180-4771071, kpatch-patch-4180-4771201, kpatch-patch-4180-4771301, kpatch-patch-4180-4771431, kpatch-patch-4180-4771611, and kpatch-patch-4180-4771811 security update"
       },
       {
         "rank": 5,
-        "topic": "ai",
-        "headline": "Is insurance the answer?"
+        "topic": "models",
+        "headline": "Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus"
       },
       {
         "rank": 6,
-        "topic": "ai",
-        "headline": "sqlite-utils 4.4"
+        "topic": "kubernetes",
+        "headline": "The platform must account for what its agents do"
       },
       {
         "rank": 7,
-        "topic": "models",
-        "headline": "DeepSeek-V4.1-Flash-20261214 tops Code Arena: WebDev open model category"
+        "topic": "ai",
+        "headline": "Vigilo: CERT-EU’s open-source AI agents pentest your apps and prove what they find"
       },
       {
         "rank": 8,
-        "topic": "models",
-        "headline": "NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin"
+        "topic": "kubernetes",
+        "headline": "Kimchi, Goose and agentgateway: AI Agents in CI/CD"
       },
       {
         "rank": 9,
-        "topic": "kubernetes",
-        "headline": "Experimental browser SDK da48bebbd878116853252914d9766491449e770f"
+        "topic": "ai",
+        "headline": "OpenAI launches Skydive, a faster real-time way for ChatGPT to operate a Mac"
       },
       {
         "rank": 10,
-        "topic": "security",
-        "headline": "RHSA-2026:113964: Important: postgresql:16 security update"
+        "topic": "kubernetes",
+        "headline": "Fluent Bit 5.2.2"
       }
     ],
     "articleCount": 0
