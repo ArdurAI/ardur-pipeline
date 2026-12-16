@@ -1,29 +1,29 @@
 {
   "schemaVersion": "ardur-content-pipeline/v1",
   "cycle": {
-    "id": "2026-12-16T12:00:00.000Z",
-    "windowStart": "2026-12-16T12:00:00.000Z",
-    "windowEnd": "2026-12-16T18:00:00.000Z"
+    "id": "2026-12-16T18:00:00.000Z",
+    "windowStart": "2026-12-16T18:00:00.000Z",
+    "windowEnd": "2026-12-17T00:00:00.000Z"
   },
   "status": "degraded",
-  "publishedAt": "2026-12-16T15:13:01.719Z",
-  "nextRefreshAt": "2026-12-16T18:00:00.000Z",
+  "publishedAt": "2026-12-16T20:59:45.589Z",
+  "nextRefreshAt": "2026-12-17T00:00:00.000Z",
   "runIds": {
-    "aggregation": "c2441f0b-da6d-4bb2-8166-dc29ff432b83",
-    "ranking": "rank-6a5b4513",
-    "top10": "top10:2026-12-16T12:00:00.000Z",
-    "articles": "synth-top10:2026-12-16T12:00:00.000Z-2026-12-16T15:13:48.125Z"
+    "aggregation": "ddec381a-3a88-4893-a3da-33e6160789f4",
+    "ranking": "rank-07d3520e",
+    "top10": "top10:2026-12-16T18:00:00.000Z",
+    "articles": "synth-top10:2026-12-16T18:00:00.000Z-2026-12-16T21:00:07.916Z"
   },
   "artifacts": {
-    "aggregation": "cycles/2026-12-16T12-00-00.000Z/aggregation.json",
-    "ranking": "cycles/2026-12-16T12-00-00.000Z/ranking.json",
-    "top10": "cycles/2026-12-16T12-00-00.000Z/top10.json",
+    "aggregation": "cycles/2026-12-16T18-00-00.000Z/aggregation.json",
+    "ranking": "cycles/2026-12-16T18-00-00.000Z/ranking.json",
+    "top10": "cycles/2026-12-16T18-00-00.000Z/top10.json",
     "articles": "latest/articles.json"
   },
   "warnings": [
     {
       "category": "http-error",
-      "count": 84,
+      "count": 78,
       "sample": [
         "[ai] source pytorch.org: fetch failed",
         "[ai] source arxiv.org: fetch failed",
@@ -32,11 +32,11 @@
     },
     {
       "category": "other",
-      "count": 1542,
+      "count": 1726,
       "sample": [
         "[ai] source venturebeat.com: HTTP 429 Too Many Requests",
         "[ai] source magazine.sebastianraschka.com: magazine.sebastianraschka.com feed exceeded 1500000 byte body limit",
-        "[ai/cluster-ai-4] no extractable bodies — 0 facts for this cluster"
+        "[ai/cluster-ai-7] no extractable bodies — 0 facts for this cluster"
       ]
     },
     {
@@ -54,12 +54,12 @@
       "sample": [
         "[ai] degraded: 9 distinct domains < floor 20",
         "[models] degraded: 9 distinct domains < floor 20",
-        "[platform] degraded: 13 distinct domains < floor 20"
+        "[platform] degraded: 15 distinct domains < floor 20"
       ]
     },
     {
       "category": "ai-fallback",
-      "count": 1827,
+      "count": 1941,
       "sample": [
         "[ai/cluster-ai-0] Ollama unavailable — falling back to deterministic extraction",
         "[ai/cluster-ai-1] Ollama unavailable — falling back to deterministic extraction",
@@ -68,20 +68,20 @@
     },
     {
       "category": "editorial-hold",
-      "count": 15,
+      "count": 13,
       "sample": [
-        "AI unavailable for entry 1 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 4 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 8 (ollama-cloud HTTP 402) and no facts — article held"
+        "AI unavailable for entry 3 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 5 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 6 (ollama-cloud HTTP 402) and no facts — article held"
       ]
     },
     {
       "category": "copyright-gate",
-      "count": 28,
+      "count": 26,
       "sample": [
-        "Copyright gate failed for rank 1 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 6 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 9 (verbatim-overlap, verbatim-overlap); article dropped — failing closed"
+        "Copyright gate failed for rank 4 (verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 5 (verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 6 (verbatim-overlap); article dropped — failing closed"
       ]
     }
   ],
@@ -89,7 +89,7 @@
     "failedSources": 72,
     "degradedTopics": 5,
     "articlesDropped": 0,
-    "heldArticles": 23,
+    "heldArticles": 25,
     "usedFallback": true
   },
   "summary": {
@@ -103,53 +103,53 @@
     "globalTop10": [
       {
         "rank": 1,
-        "topic": "security",
-        "headline": "Cloud security: Credentials can be rotated, but trust can't"
+        "topic": "kubernetes",
+        "headline": "Kubernetes v1.38: The Lotus of the Heart"
       },
       {
         "rank": 2,
         "topic": "security",
-        "headline": "RHSA-2026:116703: Important: sqlite security update"
+        "headline": "RHSA-2026:117267: Important: modsecurity security update"
       },
       {
         "rank": 3,
-        "topic": "platform",
-        "headline": "Introducing Kotlin Long-Term Security Support"
+        "topic": "security",
+        "headline": "RHSA-2026:117143: Moderate: libreswan security update"
       },
       {
         "rank": 4,
-        "topic": "security",
-        "headline": "RHSA-2026:116534: Moderate: openssh security update"
+        "topic": "ai",
+        "headline": "States sue OpenAI, Anthropic, other labs to halt frontier AI development"
       },
       {
         "rank": 5,
         "topic": "security",
-        "headline": "Oracle Critical Security Patch Update, December 2026 Review"
+        "headline": "Cloud security: Credentials can be rotated, but trust can't"
       },
       {
         "rank": 6,
-        "topic": "ai",
-        "headline": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks"
+        "topic": "security",
+        "headline": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls"
       },
       {
         "rank": 7,
-        "topic": "kubernetes",
-        "headline": "tests/v3.7.5"
+        "topic": "platform",
+        "headline": "Introducing Kotlin Long-Term Security Support"
       },
       {
         "rank": 8,
         "topic": "kubernetes",
-        "headline": "server/v3.7.5"
+        "headline": "v1.23.3"
       },
       {
         "rank": 9,
-        "topic": "ai",
-        "headline": "New Mexico and three other states sue OpenAI, Meta and Google over 'high-risk AI' safety"
+        "topic": "kubernetes",
+        "headline": "v3.7.0-rc1"
       },
       {
         "rank": 10,
         "topic": "ai",
-        "headline": "How Deutsche Telekom turns conversation into connection"
+        "headline": "Four States Sue OpenAI, Google and Meta to Halt Development of High-Risk AI Without Independent Oversight"
       }
     ],
     "articleCount": 0
