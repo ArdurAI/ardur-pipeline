@@ -1,23 +1,23 @@
 {
   "schemaVersion": "ardur-content-pipeline/v1",
   "cycle": {
-    "id": "2026-12-16T00:00:00.000Z",
-    "windowStart": "2026-12-16T00:00:00.000Z",
-    "windowEnd": "2026-12-16T06:00:00.000Z"
+    "id": "2026-12-16T06:00:00.000Z",
+    "windowStart": "2026-12-16T06:00:00.000Z",
+    "windowEnd": "2026-12-16T12:00:00.000Z"
   },
   "status": "degraded",
-  "publishedAt": "2026-12-16T02:05:33.425Z",
-  "nextRefreshAt": "2026-12-16T06:00:00.000Z",
+  "publishedAt": "2026-12-16T08:28:14.022Z",
+  "nextRefreshAt": "2026-12-16T12:00:00.000Z",
   "runIds": {
-    "aggregation": "571f4b69-8619-4f0e-a7bb-11dc6ff71707",
-    "ranking": "rank-d535f9c8",
-    "top10": "top10:2026-12-16T00:00:00.000Z",
-    "articles": "synth-top10:2026-12-16T00:00:00.000Z-2026-12-16T02:05:55.567Z"
+    "aggregation": "b4febfad-5831-422a-bd8a-ab130dbf15c9",
+    "ranking": "rank-c20c7e71",
+    "top10": "top10:2026-12-16T06:00:00.000Z",
+    "articles": "synth-top10:2026-12-16T06:00:00.000Z-2026-12-16T08:28:39.023Z"
   },
   "artifacts": {
-    "aggregation": "cycles/2026-12-16T00-00-00.000Z/aggregation.json",
-    "ranking": "cycles/2026-12-16T00-00-00.000Z/ranking.json",
-    "top10": "cycles/2026-12-16T00-00-00.000Z/top10.json",
+    "aggregation": "cycles/2026-12-16T06-00-00.000Z/aggregation.json",
+    "ranking": "cycles/2026-12-16T06-00-00.000Z/ranking.json",
+    "top10": "cycles/2026-12-16T06-00-00.000Z/top10.json",
     "articles": "latest/articles.json"
   },
   "warnings": [
@@ -31,21 +31,12 @@
       ]
     },
     {
-      "category": "blocked-fetch",
-      "count": 18,
-      "sample": [
-        "[ai] source microsoft.com: HTTP 403 Forbidden",
-        "[models] source microsoft.com: HTTP 403 Forbidden",
-        "[platform] source octopus.com: HTTP 403 Forbidden"
-      ]
-    },
-    {
       "category": "other",
-      "count": 1590,
+      "count": 1496,
       "sample": [
         "[ai] source venturebeat.com: HTTP 429 Too Many Requests",
         "[ai] source magazine.sebastianraschka.com: magazine.sebastianraschka.com feed exceeded 1500000 byte body limit",
-        "[ai/cluster-ai-5] google-news redirect — no extractable body: https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yb3drMjQxcmF1eTZBZG5pc04ySkNhWllJamtnZmJpaWlfcGp4TXNRcDFVNmk2cGY1N2ZUSjBQSmtGamdOWDRhLUxxdXc1OVZZOUVFbi0wa3FiUQ?oc=5"
+        "[ai/cluster-ai-1] google-news redirect — no extractable body: https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qb0pYT2E5MEduS2ViUE5jRXZMSUJ6akdkMnVCOVpTQUtKbXJUbzJvcjBkZzhabHhqSTJ4YlpEdlh3MjM2OHBpcG03bk80UHRYa2dBVlRR?oc=5"
       ]
     },
     {
@@ -59,37 +50,37 @@
     },
     {
       "category": "ai-fallback",
-      "count": 1823,
+      "count": 1749,
       "sample": [
         "[ai/cluster-ai-0] Ollama unavailable — falling back to deterministic extraction",
-        "[ai/cluster-ai-1] Ollama unavailable — falling back to deterministic extraction",
-        "[ai/cluster-ai-2] Ollama unavailable — falling back to deterministic extraction"
+        "[ai/cluster-ai-2] Ollama unavailable — falling back to deterministic extraction",
+        "[ai/cluster-ai-3] Ollama unavailable — falling back to deterministic extraction"
       ]
     },
     {
       "category": "copyright-gate",
-      "count": 28,
+      "count": 27,
       "sample": [
-        "Copyright gate failed for rank 1 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 3 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
         "Copyright gate failed for rank 4 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 5 (verbatim-overlap, verbatim-overlap); article dropped — failing closed"
+        "Copyright gate failed for rank 6 (verbatim-overlap, verbatim-overlap); article dropped — failing closed"
       ]
     },
     {
       "category": "editorial-hold",
-      "count": 16,
+      "count": 17,
       "sample": [
         "AI unavailable for entry 4 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 5 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 6 (ollama-cloud HTTP 402) and no facts — article held"
+        "AI unavailable for entry 6 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 7 (ollama-cloud HTTP 402) and no facts — article held"
       ]
     }
   ],
   "health": {
-    "failedSources": 80,
+    "failedSources": 68,
     "degradedTopics": 5,
     "articlesDropped": 0,
-    "heldArticles": 23,
+    "heldArticles": 24,
     "usedFallback": true
   },
   "summary": {
@@ -103,18 +94,18 @@
     "globalTop10": [
       {
         "rank": 1,
-        "topic": "kubernetes",
-        "headline": "AI rewrote legacy code and passed 4,339 tests — but the job wasn&8217;t done"
+        "topic": "security",
+        "headline": "RHSA-2026:116469: Important: postgresql16 security update"
       },
       {
         "rank": 2,
-        "topic": "security",
-        "headline": "RHSA-2026:116007: Important: libreswan security update"
+        "topic": "platform",
+        "headline": "Introducing Kotlin Long-Term Security Support"
       },
       {
         "rank": 3,
         "topic": "kubernetes",
-        "headline": "Breaking the performance barrier: OpenShift Virtualization delivers enterprise-grade SQL server performance"
+        "headline": "AI rewrote legacy code and passed 4,339 tests — but the job wasn&8217;t done"
       },
       {
         "rank": 4,
@@ -123,33 +114,33 @@
       },
       {
         "rank": 5,
-        "topic": "security",
-        "headline": "RHSA-2026:115469: Moderate: patch security update"
+        "topic": "kubernetes",
+        "headline": "Breaking the performance barrier: OpenShift Virtualization delivers enterprise-grade SQL server performance"
       },
       {
         "rank": 6,
         "topic": "security",
-        "headline": "RHSA-2026:115641: Critical: Red Hat Single Sign-On 7.6.15 for OpenShift image security update"
+        "headline": "RHSA-2026:115469: Moderate: patch security update"
       },
       {
         "rank": 7,
-        "topic": "platform",
-        "headline": "December 2026 Security Release"
+        "topic": "security",
+        "headline": "RHSA-2026:115641: Critical: Red Hat Single Sign-On 7.6.15 for OpenShift image security update"
       },
       {
         "rank": 8,
-        "topic": "kubernetes",
-        "headline": "etcdutl/v3.7.5"
+        "topic": "ai",
+        "headline": "OpenAI unveils voice tool hoping for its iPhone moment"
       },
       {
         "rank": 9,
         "topic": "kubernetes",
-        "headline": "pkg/v3.7.5"
+        "headline": "AI Agents in CI/CD: How MCP Connects and Governs Pipelines"
       },
       {
         "rank": 10,
         "topic": "ai",
-        "headline": "Evidence from scaling agents at Anthropic"
+        "headline": "OpenAI unveils tool that lets users control computers by voice"
       }
     ],
     "articleCount": 0
