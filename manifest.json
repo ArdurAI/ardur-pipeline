@@ -1,29 +1,29 @@
 {
   "schemaVersion": "ardur-content-pipeline/v1",
   "cycle": {
-    "id": "2026-12-16T06:00:00.000Z",
-    "windowStart": "2026-12-16T06:00:00.000Z",
-    "windowEnd": "2026-12-16T12:00:00.000Z"
+    "id": "2026-12-16T12:00:00.000Z",
+    "windowStart": "2026-12-16T12:00:00.000Z",
+    "windowEnd": "2026-12-16T18:00:00.000Z"
   },
   "status": "degraded",
-  "publishedAt": "2026-12-16T08:28:14.022Z",
-  "nextRefreshAt": "2026-12-16T12:00:00.000Z",
+  "publishedAt": "2026-12-16T15:13:01.719Z",
+  "nextRefreshAt": "2026-12-16T18:00:00.000Z",
   "runIds": {
-    "aggregation": "b4febfad-5831-422a-bd8a-ab130dbf15c9",
-    "ranking": "rank-c20c7e71",
-    "top10": "top10:2026-12-16T06:00:00.000Z",
-    "articles": "synth-top10:2026-12-16T06:00:00.000Z-2026-12-16T08:28:39.023Z"
+    "aggregation": "c2441f0b-da6d-4bb2-8166-dc29ff432b83",
+    "ranking": "rank-6a5b4513",
+    "top10": "top10:2026-12-16T12:00:00.000Z",
+    "articles": "synth-top10:2026-12-16T12:00:00.000Z-2026-12-16T15:13:48.125Z"
   },
   "artifacts": {
-    "aggregation": "cycles/2026-12-16T06-00-00.000Z/aggregation.json",
-    "ranking": "cycles/2026-12-16T06-00-00.000Z/ranking.json",
-    "top10": "cycles/2026-12-16T06-00-00.000Z/top10.json",
+    "aggregation": "cycles/2026-12-16T12-00-00.000Z/aggregation.json",
+    "ranking": "cycles/2026-12-16T12-00-00.000Z/ranking.json",
+    "top10": "cycles/2026-12-16T12-00-00.000Z/top10.json",
     "articles": "latest/articles.json"
   },
   "warnings": [
     {
       "category": "http-error",
-      "count": 81,
+      "count": 84,
       "sample": [
         "[ai] source pytorch.org: fetch failed",
         "[ai] source arxiv.org: fetch failed",
@@ -32,11 +32,20 @@
     },
     {
       "category": "other",
-      "count": 1496,
+      "count": 1542,
       "sample": [
         "[ai] source venturebeat.com: HTTP 429 Too Many Requests",
         "[ai] source magazine.sebastianraschka.com: magazine.sebastianraschka.com feed exceeded 1500000 byte body limit",
-        "[ai/cluster-ai-1] google-news redirect — no extractable body: https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qb0pYT2E5MEduS2ViUE5jRXZMSUJ6akdkMnVCOVpTQUtKbXJUbzJvcjBkZzhabHhqSTJ4YlpEdlh3MjM2OHBpcG03bk80UHRYa2dBVlRR?oc=5"
+        "[ai/cluster-ai-4] no extractable bodies — 0 facts for this cluster"
+      ]
+    },
+    {
+      "category": "blocked-fetch",
+      "count": 6,
+      "sample": [
+        "[ai] source importai.substack.com: HTTP 403 Forbidden",
+        "[models] source importai.substack.com: HTTP 403 Forbidden",
+        "[ai] source importai.substack.com: HTTP 403 Forbidden"
       ]
     },
     {
@@ -45,42 +54,42 @@
       "sample": [
         "[ai] degraded: 9 distinct domains < floor 20",
         "[models] degraded: 9 distinct domains < floor 20",
-        "[platform] degraded: 18 distinct domains < floor 20"
+        "[platform] degraded: 13 distinct domains < floor 20"
       ]
     },
     {
       "category": "ai-fallback",
-      "count": 1749,
+      "count": 1827,
       "sample": [
         "[ai/cluster-ai-0] Ollama unavailable — falling back to deterministic extraction",
-        "[ai/cluster-ai-2] Ollama unavailable — falling back to deterministic extraction",
-        "[ai/cluster-ai-3] Ollama unavailable — falling back to deterministic extraction"
-      ]
-    },
-    {
-      "category": "copyright-gate",
-      "count": 27,
-      "sample": [
-        "Copyright gate failed for rank 3 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 4 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 6 (verbatim-overlap, verbatim-overlap); article dropped — failing closed"
+        "[ai/cluster-ai-1] Ollama unavailable — falling back to deterministic extraction",
+        "[ai/cluster-ai-2] Ollama unavailable — falling back to deterministic extraction"
       ]
     },
     {
       "category": "editorial-hold",
-      "count": 17,
+      "count": 15,
       "sample": [
+        "AI unavailable for entry 1 (ollama-cloud HTTP 402) and no facts — article held",
         "AI unavailable for entry 4 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 6 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 7 (ollama-cloud HTTP 402) and no facts — article held"
+        "AI unavailable for entry 8 (ollama-cloud HTTP 402) and no facts — article held"
+      ]
+    },
+    {
+      "category": "copyright-gate",
+      "count": 28,
+      "sample": [
+        "Copyright gate failed for rank 1 (verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 6 (verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 9 (verbatim-overlap, verbatim-overlap); article dropped — failing closed"
       ]
     }
   ],
   "health": {
-    "failedSources": 68,
+    "failedSources": 72,
     "degradedTopics": 5,
     "articlesDropped": 0,
-    "heldArticles": 24,
+    "heldArticles": 23,
     "usedFallback": true
   },
   "summary": {
@@ -95,52 +104,52 @@
       {
         "rank": 1,
         "topic": "security",
-        "headline": "RHSA-2026:116469: Important: postgresql16 security update"
+        "headline": "Cloud security: Credentials can be rotated, but trust can't"
       },
       {
         "rank": 2,
+        "topic": "security",
+        "headline": "RHSA-2026:116703: Important: sqlite security update"
+      },
+      {
+        "rank": 3,
         "topic": "platform",
         "headline": "Introducing Kotlin Long-Term Security Support"
       },
       {
-        "rank": 3,
-        "topic": "kubernetes",
-        "headline": "AI rewrote legacy code and passed 4,339 tests — but the job wasn&8217;t done"
-      },
-      {
         "rank": 4,
         "topic": "security",
-        "headline": "Cloud security: Credentials can be rotated, but trust can't"
+        "headline": "RHSA-2026:116534: Moderate: openssh security update"
       },
       {
         "rank": 5,
-        "topic": "kubernetes",
-        "headline": "Breaking the performance barrier: OpenShift Virtualization delivers enterprise-grade SQL server performance"
+        "topic": "security",
+        "headline": "Oracle Critical Security Patch Update, December 2026 Review"
       },
       {
         "rank": 6,
-        "topic": "security",
-        "headline": "RHSA-2026:115469: Moderate: patch security update"
+        "topic": "ai",
+        "headline": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks"
       },
       {
         "rank": 7,
-        "topic": "security",
-        "headline": "RHSA-2026:115641: Critical: Red Hat Single Sign-On 7.6.15 for OpenShift image security update"
+        "topic": "kubernetes",
+        "headline": "tests/v3.7.5"
       },
       {
         "rank": 8,
-        "topic": "ai",
-        "headline": "OpenAI unveils voice tool hoping for its iPhone moment"
+        "topic": "kubernetes",
+        "headline": "server/v3.7.5"
       },
       {
         "rank": 9,
-        "topic": "kubernetes",
-        "headline": "AI Agents in CI/CD: How MCP Connects and Governs Pipelines"
+        "topic": "ai",
+        "headline": "New Mexico and three other states sue OpenAI, Meta and Google over 'high-risk AI' safety"
       },
       {
         "rank": 10,
         "topic": "ai",
-        "headline": "OpenAI unveils tool that lets users control computers by voice"
+        "headline": "How Deutsche Telekom turns conversation into connection"
       }
     ],
     "articleCount": 0
