@@ -1,42 +1,42 @@
 {
   "schemaVersion": "ardur-content-pipeline/v1",
   "cycle": {
-    "id": "2026-12-17T00:00:00.000Z",
-    "windowStart": "2026-12-17T00:00:00.000Z",
-    "windowEnd": "2026-12-17T06:00:00.000Z"
+    "id": "2026-12-17T12:00:00.000Z",
+    "windowStart": "2026-12-17T12:00:00.000Z",
+    "windowEnd": "2026-12-17T18:00:00.000Z"
   },
   "status": "degraded",
-  "publishedAt": "2026-12-17T05:15:51.533Z",
-  "nextRefreshAt": "2026-12-17T06:00:00.000Z",
+  "publishedAt": "2026-12-17T12:41:50.437Z",
+  "nextRefreshAt": "2026-12-17T18:00:00.000Z",
   "runIds": {
-    "aggregation": "88ddf470-82e2-4a59-acd8-d32f0bd6eb37",
-    "ranking": "rank-151d06ca",
-    "top10": "top10:2026-12-17T00:00:00.000Z",
-    "articles": "synth-top10:2026-12-17T00:00:00.000Z-2026-12-17T05:16:20.980Z"
+    "aggregation": "368bc912-4080-44f0-b8fc-5b00eab00cd9",
+    "ranking": "rank-020b06ac",
+    "top10": "top10:2026-12-17T12:00:00.000Z",
+    "articles": "synth-top10:2026-12-17T12:00:00.000Z-2026-12-17T12:42:05.537Z"
   },
   "artifacts": {
-    "aggregation": "cycles/2026-12-17T00-00-00.000Z/aggregation.json",
-    "ranking": "cycles/2026-12-17T00-00-00.000Z/ranking.json",
-    "top10": "cycles/2026-12-17T00-00-00.000Z/top10.json",
+    "aggregation": "cycles/2026-12-17T12-00-00.000Z/aggregation.json",
+    "ranking": "cycles/2026-12-17T12-00-00.000Z/ranking.json",
+    "top10": "cycles/2026-12-17T12-00-00.000Z/top10.json",
     "articles": "latest/articles.json"
   },
   "warnings": [
     {
       "category": "http-error",
-      "count": 81,
+      "count": 66,
       "sample": [
-        "[ai] source pytorch.org: fetch failed",
         "[ai] source arxiv.org: fetch failed",
-        "[ai] source arxiv.org: fetch failed"
+        "[ai] source arxiv.org: fetch failed",
+        "[ai] source pytorch.org: fetch failed"
       ]
     },
     {
       "category": "other",
-      "count": 1376,
+      "count": 1364,
       "sample": [
         "[ai] source venturebeat.com: HTTP 429 Too Many Requests",
         "[ai] source magazine.sebastianraschka.com: magazine.sebastianraschka.com feed exceeded 1500000 byte body limit",
-        "[ai/cluster-ai-5] no extractable bodies — 0 facts for this cluster"
+        "[ai/cluster-ai-3] no extractable bodies — 0 facts for this cluster"
       ]
     },
     {
@@ -54,12 +54,12 @@
       "sample": [
         "[ai] degraded: 10 distinct domains < floor 20",
         "[models] degraded: 10 distinct domains < floor 20",
-        "[platform] degraded: 14 distinct domains < floor 20"
+        "[platform] degraded: 13 distinct domains < floor 20"
       ]
     },
     {
       "category": "ai-fallback",
-      "count": 1635,
+      "count": 1656,
       "sample": [
         "[ai/cluster-ai-0] Ollama unavailable — falling back to deterministic extraction",
         "[ai/cluster-ai-1] Ollama unavailable — falling back to deterministic extraction",
@@ -67,21 +67,21 @@
       ]
     },
     {
-      "category": "copyright-gate",
-      "count": 24,
-      "sample": [
-        "Copyright gate failed for rank 1 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 2 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 5 (verbatim-overlap, verbatim-overlap); article dropped — failing closed"
-      ]
-    },
-    {
       "category": "editorial-hold",
       "count": 17,
       "sample": [
-        "AI unavailable for entry 5 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 6 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 7 (ollama-cloud HTTP 402) and no facts — article held"
+        "AI unavailable for entry 2 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 3 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 5 (ollama-cloud HTTP 402) and no facts — article held"
+      ]
+    },
+    {
+      "category": "copyright-gate",
+      "count": 27,
+      "sample": [
+        "Copyright gate failed for rank 2 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 3 (verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 4 (verbatim-overlap); article dropped — failing closed"
       ]
     }
   ],
@@ -89,7 +89,7 @@
     "failedSources": 74,
     "degradedTopics": 5,
     "articlesDropped": 0,
-    "heldArticles": 27,
+    "heldArticles": 24,
     "usedFallback": true
   },
   "summary": {
@@ -103,53 +103,53 @@
     "globalTop10": [
       {
         "rank": 1,
-        "topic": "kubernetes",
-        "headline": "Kubernetes v1.38: The Lotus of the Heart"
+        "topic": "security",
+        "headline": "RHSA-2026:117913: Important: redis:6 security update"
       },
       {
         "rank": 2,
         "topic": "ai",
-        "headline": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI"
+        "headline": "Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-Modell findet über 100 Zero-Days in 48 Stunden"
       },
       {
         "rank": 3,
         "topic": "ai",
-        "headline": "Build agentic customer research workflows with AWS Quick and Listen Labs"
+        "headline": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI"
       },
       {
         "rank": 4,
-        "topic": "security",
-        "headline": "RHSA-2026:117267: Important: modsecurity security update"
+        "topic": "ai",
+        "headline": "Google releases Gemini Live 1 and Gemini Live Duplex 1 for voice and video conversations"
       },
       {
         "rank": 5,
-        "topic": "ai",
-        "headline": "OpenAI&039;s Skydive allegedly cheated at Minecraft the moment its human walked away"
+        "topic": "security",
+        "headline": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching"
       },
       {
         "rank": 6,
-        "topic": "kubernetes",
-        "headline": "v1.15.1"
+        "topic": "ai",
+        "headline": "Anthropic in talks to buy $17 billion in Nvidia chips"
       },
       {
         "rank": 7,
-        "topic": "ai",
-        "headline": "Google debuts Titanium, a restricted-access AI model for cyber defense"
+        "topic": "security",
+        "headline": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data"
       },
       {
         "rank": 8,
         "topic": "security",
-        "headline": "RHSA-2026:117143: Moderate: libreswan security update"
+        "headline": "0security: Open-source AI security agents"
       },
       {
         "rank": 9,
-        "topic": "security",
-        "headline": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls"
+        "topic": "kubernetes",
+        "headline": "Instrumenting Spring Boot 4 with the OpenTelemetry starter and Micrometer"
       },
       {
         "rank": 10,
-        "topic": "security",
-        "headline": "CVE-2026-131524, Critical RCE Vulnerability in Cisco ASA and FTD"
+        "topic": "platform",
+        "headline": "Cisco and OpenAI Launch Shirudo for Runtime Vulnerability Protection"
       }
     ],
     "articleCount": 0
