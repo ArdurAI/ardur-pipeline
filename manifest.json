@@ -1,29 +1,29 @@
 {
   "schemaVersion": "ardur-content-pipeline/v1",
   "cycle": {
-    "id": "2026-12-17T18:00:00.000Z",
-    "windowStart": "2026-12-17T18:00:00.000Z",
-    "windowEnd": "2026-12-18T00:00:00.000Z"
+    "id": "2026-12-18T00:00:00.000Z",
+    "windowStart": "2026-12-18T00:00:00.000Z",
+    "windowEnd": "2026-12-18T06:00:00.000Z"
   },
   "status": "degraded",
-  "publishedAt": "2026-12-17T18:54:11.546Z",
-  "nextRefreshAt": "2026-12-18T00:00:00.000Z",
+  "publishedAt": "2026-12-18T04:43:07.659Z",
+  "nextRefreshAt": "2026-12-18T06:00:00.000Z",
   "runIds": {
-    "aggregation": "81273bab-8d47-428f-8f64-0d086e3a7134",
-    "ranking": "rank-2085541d",
-    "top10": "top10:2026-12-17T18:00:00.000Z",
-    "articles": "synth-top10:2026-12-17T18:00:00.000Z-2026-12-17T18:54:28.611Z"
+    "aggregation": "686d5d4f-ac13-4c69-9552-8285a4d49325",
+    "ranking": "rank-4225a8c5",
+    "top10": "top10:2026-12-18T00:00:00.000Z",
+    "articles": "synth-top10:2026-12-18T00:00:00.000Z-2026-12-18T04:43:22.955Z"
   },
   "artifacts": {
-    "aggregation": "cycles/2026-12-17T18-00-00.000Z/aggregation.json",
-    "ranking": "cycles/2026-12-17T18-00-00.000Z/ranking.json",
-    "top10": "cycles/2026-12-17T18-00-00.000Z/top10.json",
+    "aggregation": "cycles/2026-12-18T00-00-00.000Z/aggregation.json",
+    "ranking": "cycles/2026-12-18T00-00-00.000Z/ranking.json",
+    "top10": "cycles/2026-12-18T00-00-00.000Z/top10.json",
     "articles": "latest/articles.json"
   },
   "warnings": [
     {
       "category": "http-error",
-      "count": 75,
+      "count": 78,
       "sample": [
         "[ai] source pytorch.org: fetch failed",
         "[ai] source arxiv.org: fetch failed",
@@ -32,11 +32,11 @@
     },
     {
       "category": "other",
-      "count": 1535,
+      "count": 1546,
       "sample": [
         "[ai] source venturebeat.com: HTTP 429 Too Many Requests",
         "[ai] source magazine.sebastianraschka.com: magazine.sebastianraschka.com feed exceeded 1500000 byte body limit",
-        "[ai/cluster-ai-5] google-news redirect — no extractable body: https://news.google.com/rss/articles/CBMiY0FVX3lxTE0yTmxqa0xJNkZaTVNRRGRBTlZSMmV6N0VQbEs3VkZhTHI1WDNpSFpBbF8tTF82SHc0UTgydUNZaFNCakdWcmw5X1Q1Y05wTUlaVFhWMWFydTN1NHFIeWhRaERqZw?oc=5"
+        "[ai/cluster-ai-4] no extractable bodies — 0 facts for this cluster"
       ]
     },
     {
@@ -52,14 +52,14 @@
       "category": "diversity-floor",
       "count": 12,
       "sample": [
-        "[ai] degraded: 10 distinct domains < floor 20",
-        "[models] degraded: 10 distinct domains < floor 20",
-        "[kubernetes] degraded: 10 distinct domains < floor 20"
+        "[ai] degraded: 9 distinct domains < floor 20",
+        "[models] degraded: 9 distinct domains < floor 20",
+        "[kubernetes] degraded: 12 distinct domains < floor 20"
       ]
     },
     {
       "category": "ai-fallback",
-      "count": 1839,
+      "count": 1842,
       "sample": [
         "[ai/cluster-ai-0] Ollama unavailable — falling back to deterministic extraction",
         "[ai/cluster-ai-1] Ollama unavailable — falling back to deterministic extraction",
@@ -70,18 +70,18 @@
       "category": "copyright-gate",
       "count": 24,
       "sample": [
+        "Copyright gate failed for rank 1 (verbatim-overlap); article dropped — failing closed",
         "Copyright gate failed for rank 2 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 3 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 4 (verbatim-overlap, verbatim-overlap); article dropped — failing closed"
+        "Copyright gate failed for rank 3 (verbatim-overlap); article dropped — failing closed"
       ]
     },
     {
       "category": "editorial-hold",
-      "count": 11,
+      "count": 13,
       "sample": [
-        "AI unavailable for entry 3 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 6 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 8 (ollama-cloud HTTP 402) and no facts — article held"
+        "AI unavailable for entry 4 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 8 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 9 (ollama-cloud HTTP 402) and no facts — article held"
       ]
     }
   ],
@@ -104,47 +104,47 @@
       {
         "rank": 1,
         "topic": "security",
-        "headline": "RHSA-2026:118191: Important: Satellite 6.16 EUS security update"
+        "headline": "CVE-2026-131524: Frequently asked questions about the Cisco Secure Firewall ASA and FTD VPN web server RCE vulnerability"
       },
       {
         "rank": 2,
         "topic": "security",
-        "headline": "RHSA-2026:113726: Critical: OpenShift Container Platform 4.14.81 bug fix and security update"
+        "headline": "RHSA-2026:118196: Important: flatpak security update"
       },
       {
         "rank": 3,
-        "topic": "security",
-        "headline": "RHSA-2026:118045: Important: xorg-x11-server security update"
+        "topic": "models",
+        "headline": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents"
       },
       {
         "rank": 4,
         "topic": "ai",
-        "headline": "Making conjectures with Claude"
+        "headline": "Anthropic launches Claude Conjectures biology catalog with up to $100M in grants"
       },
       {
         "rank": 5,
         "topic": "security",
-        "headline": "Supercharge your security program with open-source agentic AI: Meet the winners of the 2026 Agentic Cyber Awards"
+        "headline": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution"
       },
       {
         "rank": 6,
-        "topic": "ai",
-        "headline": "Global post-election report"
+        "topic": "kubernetes",
+        "headline": "Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta"
       },
       {
         "rank": 7,
-        "topic": "platform",
-        "headline": "Introducing Kotlin Long-Term Security Support"
+        "topic": "security",
+        "headline": "Outpacing a Zero-Day Outbreak: How Continuous Red Teaming Contained the NemesIIS Threat"
       },
       {
         "rank": 8,
-        "topic": "ai",
-        "headline": "Anthropic in talks to buy $17 billion in Nvidia chips"
+        "topic": "platform",
+        "headline": "X.Org Xservers 26.1.0 released"
       },
       {
         "rank": 9,
-        "topic": "platform",
-        "headline": "X.Org Xservers 26.1.0 released"
+        "topic": "ai",
+        "headline": "Blockchain company XYO unveils Chronicle black box for robots and AI agents"
       },
       {
         "rank": 10,
