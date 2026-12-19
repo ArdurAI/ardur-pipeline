@@ -1,23 +1,23 @@
 {
   "schemaVersion": "ardur-content-pipeline/v1",
   "cycle": {
-    "id": "2026-12-19T00:00:00.000Z",
-    "windowStart": "2026-12-19T00:00:00.000Z",
-    "windowEnd": "2026-12-19T06:00:00.000Z"
+    "id": "2026-12-19T06:00:00.000Z",
+    "windowStart": "2026-12-19T06:00:00.000Z",
+    "windowEnd": "2026-12-19T12:00:00.000Z"
   },
   "status": "degraded",
-  "publishedAt": "2026-12-19T04:34:47.772Z",
-  "nextRefreshAt": "2026-12-19T06:00:00.000Z",
+  "publishedAt": "2026-12-19T11:44:05.326Z",
+  "nextRefreshAt": "2026-12-19T12:00:00.000Z",
   "runIds": {
-    "aggregation": "fed3c8f8-a7ae-4e5f-a550-25ff2f9d097e",
-    "ranking": "rank-81db9e30",
-    "top10": "top10:2026-12-19T00:00:00.000Z",
-    "articles": "synth-top10:2026-12-19T00:00:00.000Z-2026-12-19T04:34:59.387Z"
+    "aggregation": "a1c7d32b-be29-48e0-8603-3ba2a13e7b21",
+    "ranking": "rank-e8e6b34d",
+    "top10": "top10:2026-12-19T06:00:00.000Z",
+    "articles": "synth-top10:2026-12-19T06:00:00.000Z-2026-12-19T11:44:17.105Z"
   },
   "artifacts": {
-    "aggregation": "cycles/2026-12-19T00-00-00.000Z/aggregation.json",
-    "ranking": "cycles/2026-12-19T00-00-00.000Z/ranking.json",
-    "top10": "cycles/2026-12-19T00-00-00.000Z/top10.json",
+    "aggregation": "cycles/2026-12-19T06-00-00.000Z/aggregation.json",
+    "ranking": "cycles/2026-12-19T06-00-00.000Z/ranking.json",
+    "top10": "cycles/2026-12-19T06-00-00.000Z/top10.json",
     "articles": "latest/articles.json"
   },
   "warnings": [
@@ -32,11 +32,11 @@
     },
     {
       "category": "other",
-      "count": 1555,
+      "count": 1406,
       "sample": [
         "[ai] source venturebeat.com: HTTP 429 Too Many Requests",
         "[ai] source magazine.sebastianraschka.com: magazine.sebastianraschka.com feed exceeded 1500000 byte body limit",
-        "[ai/cluster-ai-0] no extractable bodies — 0 facts for this cluster"
+        "[ai/cluster-ai-1] no extractable bodies — 0 facts for this cluster"
       ]
     },
     {
@@ -54,34 +54,34 @@
       "sample": [
         "[ai] degraded: 9 distinct domains < floor 20",
         "[models] degraded: 9 distinct domains < floor 20",
-        "[platform] degraded: 19 distinct domains < floor 20"
+        "[platform] degraded: 18 distinct domains < floor 20"
       ]
     },
     {
       "category": "ai-fallback",
-      "count": 1806,
+      "count": 1643,
       "sample": [
-        "[ai/cluster-ai-1] Ollama unavailable — falling back to deterministic extraction",
+        "[ai/cluster-ai-0] Ollama unavailable — falling back to deterministic extraction",
         "[ai/cluster-ai-2] Ollama unavailable — falling back to deterministic extraction",
         "[ai/cluster-ai-3] Ollama unavailable — falling back to deterministic extraction"
       ]
     },
     {
       "category": "copyright-gate",
-      "count": 33,
+      "count": 35,
       "sample": [
-        "Copyright gate failed for rank 1 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 2 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 4 (verbatim-overlap); article dropped — failing closed"
+        "Copyright gate failed for rank 2 (verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 3 (verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 6 (verbatim-overlap, verbatim-overlap); article dropped — failing closed"
       ]
     },
     {
       "category": "editorial-hold",
-      "count": 19,
+      "count": 18,
       "sample": [
-        "AI unavailable for entry 2 (ollama-cloud HTTP 402) and no facts — article held",
         "AI unavailable for entry 3 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 4 (ollama-cloud HTTP 402) and no facts — article held"
+        "AI unavailable for entry 5 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 6 (ollama-cloud HTTP 402) and no facts — article held"
       ]
     }
   ],
@@ -89,7 +89,7 @@
     "failedSources": 72,
     "degradedTopics": 5,
     "articlesDropped": 0,
-    "heldArticles": 18,
+    "heldArticles": 16,
     "usedFallback": true
   },
   "summary": {
@@ -104,52 +104,52 @@
       {
         "rank": 1,
         "topic": "security",
-        "headline": "RHSA-2026:119021: Important: php security update"
+        "headline": "RHSA-2026:119053: Important: php:7.4 security update"
       },
       {
         "rank": 2,
-        "topic": "security",
-        "headline": "CVE-2026-0339 Idira PAM Self-Hosted"
-      },
-      {
-        "rank": 3,
-        "topic": "security",
-        "headline": "RHSA-2026:118890: Critical: kpatch-patch-5140-741271 security update"
-      },
-      {
-        "rank": 4,
-        "topic": "ai",
-        "headline": "How a small wealth firm puts ChatGPT, Codex, and dots to work"
-      },
-      {
-        "rank": 5,
         "topic": "ai",
         "headline": "Anthropic expands Claude safeguards on AI research"
       },
       {
+        "rank": 3,
+        "topic": "ai",
+        "headline": "Introducing GPT-Live-1.2 with full-duplex video"
+      },
+      {
+        "rank": 4,
+        "topic": "platform",
+        "headline": "CI Egress Control: Domain and Path Security | Harness"
+      },
+      {
+        "rank": 5,
+        "topic": "security",
+        "headline": "RHSA-2026:118890: Critical: kpatch-patch-5140-741271 security update"
+      },
+      {
         "rank": 6,
         "topic": "security",
-        "headline": "RHSA-2026:115812: Critical: OpenShift Container Platform 4.18.64 bug fix and security update"
+        "headline": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution Severity: MEDIUM"
       },
       {
         "rank": 7,
         "topic": "ai",
-        "headline": "Qodo reviews code 1.5x as fast with 50% fewer tokens"
+        "headline": "Four States Sue Anthropic, OpenAI And Others To Halt “High-Risk” AI. Here’s The Legal Case"
       },
       {
         "rank": 8,
+        "topic": "ai",
+        "headline": "Ending \"Code Written for Humans\": Anthropic Open-Sources New Programming Language Rattle, Targeting 10x Speed Performance Over Rust"
+      },
+      {
+        "rank": 9,
         "topic": "models",
         "headline": "Tether AI Research Launches QVAC Grid: High-Performance Open-Source AI Inference Engine"
       },
       {
-        "rank": 9,
-        "topic": "ai",
-        "headline": "From better models to faster inference with Etched"
-      },
-      {
         "rank": 10,
-        "topic": "kubernetes",
-        "headline": "Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files"
+        "topic": "models",
+        "headline": "Best Open Source AI Models in 2026, Ranked and Compared"
       }
     ],
     "articleCount": 0
