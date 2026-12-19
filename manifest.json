@@ -1,29 +1,29 @@
 {
   "schemaVersion": "ardur-content-pipeline/v1",
   "cycle": {
-    "id": "2026-12-19T12:00:00.000Z",
-    "windowStart": "2026-12-19T12:00:00.000Z",
-    "windowEnd": "2026-12-19T18:00:00.000Z"
+    "id": "2026-12-19T18:00:00.000Z",
+    "windowStart": "2026-12-19T18:00:00.000Z",
+    "windowEnd": "2026-12-20T00:00:00.000Z"
   },
   "status": "degraded",
-  "publishedAt": "2026-12-19T16:47:38.244Z",
-  "nextRefreshAt": "2026-12-19T18:00:00.000Z",
+  "publishedAt": "2026-12-19T21:02:18.644Z",
+  "nextRefreshAt": "2026-12-20T00:00:00.000Z",
   "runIds": {
-    "aggregation": "e4a4f653-71cb-4d2a-ba34-71fb5d6c5ce7",
-    "ranking": "rank-5b1dfbb3",
-    "top10": "top10:2026-12-19T12:00:00.000Z",
-    "articles": "synth-top10:2026-12-19T12:00:00.000Z-2026-12-19T16:47:54.628Z"
+    "aggregation": "44d09a1e-160f-420d-a36e-5c984de9a767",
+    "ranking": "rank-8f4f9335",
+    "top10": "top10:2026-12-19T18:00:00.000Z",
+    "articles": "synth-top10:2026-12-19T18:00:00.000Z-2026-12-19T21:02:37.137Z"
   },
   "artifacts": {
-    "aggregation": "cycles/2026-12-19T12-00-00.000Z/aggregation.json",
-    "ranking": "cycles/2026-12-19T12-00-00.000Z/ranking.json",
-    "top10": "cycles/2026-12-19T12-00-00.000Z/top10.json",
+    "aggregation": "cycles/2026-12-19T18-00-00.000Z/aggregation.json",
+    "ranking": "cycles/2026-12-19T18-00-00.000Z/ranking.json",
+    "top10": "cycles/2026-12-19T18-00-00.000Z/top10.json",
     "articles": "latest/articles.json"
   },
   "warnings": [
     {
       "category": "http-error",
-      "count": 78,
+      "count": 72,
       "sample": [
         "[ai] source pytorch.org: fetch failed",
         "[ai] source arxiv.org: fetch failed",
@@ -32,7 +32,7 @@
     },
     {
       "category": "other",
-      "count": 1337,
+      "count": 1251,
       "sample": [
         "[ai] source venturebeat.com: HTTP 429 Too Many Requests",
         "[ai] source magazine.sebastianraschka.com: magazine.sebastianraschka.com feed exceeded 1500000 byte body limit",
@@ -52,14 +52,14 @@
       "category": "diversity-floor",
       "count": 15,
       "sample": [
-        "[ai] degraded: 9 distinct domains < floor 20",
-        "[models] degraded: 9 distinct domains < floor 20",
+        "[ai] degraded: 8 distinct domains < floor 20",
+        "[models] degraded: 8 distinct domains < floor 20",
         "[platform] degraded: 13 distinct domains < floor 20"
       ]
     },
     {
       "category": "ai-fallback",
-      "count": 1572,
+      "count": 1509,
       "sample": [
         "[ai/cluster-ai-0] Ollama unavailable — falling back to deterministic extraction",
         "[ai/cluster-ai-2] Ollama unavailable — falling back to deterministic extraction",
@@ -68,20 +68,20 @@
     },
     {
       "category": "editorial-hold",
-      "count": 17,
+      "count": 15,
       "sample": [
-        "AI unavailable for entry 2 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 1 (ollama-cloud HTTP 402) and no facts — article held",
         "AI unavailable for entry 3 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 5 (ollama-cloud HTTP 402) and no facts — article held"
+        "AI unavailable for entry 6 (ollama-cloud HTTP 402) and no facts — article held"
       ]
     },
     {
       "category": "copyright-gate",
-      "count": 38,
+      "count": 39,
       "sample": [
-        "Copyright gate failed for rank 2 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 3 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 6 (verbatim-overlap, verbatim-overlap); article dropped — failing closed"
+        "Copyright gate failed for rank 1 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 3 (verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 4 (verbatim-overlap, verbatim-overlap); article dropped — failing closed"
       ]
     }
   ],
@@ -89,7 +89,7 @@
     "failedSources": 72,
     "degradedTopics": 5,
     "articlesDropped": 0,
-    "heldArticles": 13,
+    "heldArticles": 12,
     "usedFallback": true
   },
   "summary": {
@@ -103,38 +103,38 @@
     "globalTop10": [
       {
         "rank": 1,
-        "topic": "security",
-        "headline": "RHSA-2026:119053: Important: php:7.4 security update"
-      },
-      {
-        "rank": 2,
         "topic": "ai",
         "headline": "Anthropic to block Claude users from AI pretraining research while exempting its own labs"
       },
       {
+        "rank": 2,
+        "topic": "security",
+        "headline": "RHSA-2026:119053: Important: php:7.4 security update"
+      },
+      {
         "rank": 3,
-        "topic": "ai",
-        "headline": "Anthropic built a programming language to verify AI-generated code — but there’s a catch"
+        "topic": "models",
+        "headline": "Meta Muse Glimmer 1.5: 30B Open Model on One GPU"
       },
       {
         "rank": 4,
         "topic": "ai",
-        "headline": "OpenAI launches Skydive to let ChatGPT control computers via live video"
+        "headline": "OpenAI&039;s AI agents took on more research decisions while humans lost track"
       },
       {
         "rank": 5,
         "topic": "security",
-        "headline": "RHSA-2026:118890: Critical: kpatch-patch-5140-741271 security update"
+        "headline": "CVE-2026-0339 Idira PAM Self-Hosted"
       },
       {
         "rank": 6,
-        "topic": "security",
-        "headline": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution Severity: MEDIUM"
+        "topic": "ai",
+        "headline": "Former employees say OpenAI and Anthropic prioritized winning over safety"
       },
       {
         "rank": 7,
-        "topic": "ai",
-        "headline": "Four States Sue Anthropic, OpenAI And Others To Halt “High-Risk” AI. Here’s The Legal Case"
+        "topic": "security",
+        "headline": "RHSA-2026:118890: Critical: kpatch-patch-5140-741271 security update"
       },
       {
         "rank": 8,
@@ -143,13 +143,13 @@
       },
       {
         "rank": 9,
-        "topic": "platform",
-        "headline": "CI Egress Control: Domain and Path Security | Harness"
+        "topic": "models",
+        "headline": "Best Open Source AI Models in 2026, Ranked and Compared"
       },
       {
         "rank": 10,
-        "topic": "models",
-        "headline": "Best Open Source AI Models in 2026, Ranked and Compared"
+        "topic": "ai",
+        "headline": "Four States Sue Anthropic, OpenAI And Others To Halt “High-Risk” AI. Here’s The Legal Case"
       }
     ],
     "articleCount": 0
