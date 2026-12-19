@@ -1,29 +1,29 @@
 {
   "schemaVersion": "ardur-content-pipeline/v1",
   "cycle": {
-    "id": "2026-12-19T06:00:00.000Z",
-    "windowStart": "2026-12-19T06:00:00.000Z",
-    "windowEnd": "2026-12-19T12:00:00.000Z"
+    "id": "2026-12-19T12:00:00.000Z",
+    "windowStart": "2026-12-19T12:00:00.000Z",
+    "windowEnd": "2026-12-19T18:00:00.000Z"
   },
   "status": "degraded",
-  "publishedAt": "2026-12-19T11:44:05.326Z",
-  "nextRefreshAt": "2026-12-19T12:00:00.000Z",
+  "publishedAt": "2026-12-19T16:47:38.244Z",
+  "nextRefreshAt": "2026-12-19T18:00:00.000Z",
   "runIds": {
-    "aggregation": "a1c7d32b-be29-48e0-8603-3ba2a13e7b21",
-    "ranking": "rank-e8e6b34d",
-    "top10": "top10:2026-12-19T06:00:00.000Z",
-    "articles": "synth-top10:2026-12-19T06:00:00.000Z-2026-12-19T11:44:17.105Z"
+    "aggregation": "e4a4f653-71cb-4d2a-ba34-71fb5d6c5ce7",
+    "ranking": "rank-5b1dfbb3",
+    "top10": "top10:2026-12-19T12:00:00.000Z",
+    "articles": "synth-top10:2026-12-19T12:00:00.000Z-2026-12-19T16:47:54.628Z"
   },
   "artifacts": {
-    "aggregation": "cycles/2026-12-19T06-00-00.000Z/aggregation.json",
-    "ranking": "cycles/2026-12-19T06-00-00.000Z/ranking.json",
-    "top10": "cycles/2026-12-19T06-00-00.000Z/top10.json",
+    "aggregation": "cycles/2026-12-19T12-00-00.000Z/aggregation.json",
+    "ranking": "cycles/2026-12-19T12-00-00.000Z/ranking.json",
+    "top10": "cycles/2026-12-19T12-00-00.000Z/top10.json",
     "articles": "latest/articles.json"
   },
   "warnings": [
     {
       "category": "http-error",
-      "count": 84,
+      "count": 78,
       "sample": [
         "[ai] source pytorch.org: fetch failed",
         "[ai] source arxiv.org: fetch failed",
@@ -32,11 +32,11 @@
     },
     {
       "category": "other",
-      "count": 1406,
+      "count": 1337,
       "sample": [
         "[ai] source venturebeat.com: HTTP 429 Too Many Requests",
         "[ai] source magazine.sebastianraschka.com: magazine.sebastianraschka.com feed exceeded 1500000 byte body limit",
-        "[ai/cluster-ai-1] no extractable bodies — 0 facts for this cluster"
+        "[ai/cluster-ai-0] google-news redirect — no extractable body: https://news.google.com/rss/articles/CBMihAFBVV95cUxOSW5XZ0c0MXpxZXotVU9EWk5XT3ZjQ0RhNlJWbnctX01EQmRpRFIzZ21Md2p1bG9BckN2ZDMxazZncnMwbEFObjZCWVZTVjZETVllZGxLLVlJSEY1emlFN0pIRDZSZ0FmQ2gtR2lxMXQzbEVrdlNsYnVtS3FoQ3hKRnEtckQ?oc=5"
       ]
     },
     {
@@ -54,12 +54,12 @@
       "sample": [
         "[ai] degraded: 9 distinct domains < floor 20",
         "[models] degraded: 9 distinct domains < floor 20",
-        "[platform] degraded: 18 distinct domains < floor 20"
+        "[platform] degraded: 13 distinct domains < floor 20"
       ]
     },
     {
       "category": "ai-fallback",
-      "count": 1643,
+      "count": 1572,
       "sample": [
         "[ai/cluster-ai-0] Ollama unavailable — falling back to deterministic extraction",
         "[ai/cluster-ai-2] Ollama unavailable — falling back to deterministic extraction",
@@ -67,21 +67,21 @@
       ]
     },
     {
-      "category": "copyright-gate",
-      "count": 35,
+      "category": "editorial-hold",
+      "count": 17,
       "sample": [
-        "Copyright gate failed for rank 2 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 3 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 6 (verbatim-overlap, verbatim-overlap); article dropped — failing closed"
+        "AI unavailable for entry 2 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 3 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 5 (ollama-cloud HTTP 402) and no facts — article held"
       ]
     },
     {
-      "category": "editorial-hold",
-      "count": 18,
+      "category": "copyright-gate",
+      "count": 38,
       "sample": [
-        "AI unavailable for entry 3 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 5 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 6 (ollama-cloud HTTP 402) and no facts — article held"
+        "Copyright gate failed for rank 2 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 3 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 6 (verbatim-overlap, verbatim-overlap); article dropped — failing closed"
       ]
     }
   ],
@@ -89,7 +89,7 @@
     "failedSources": 72,
     "degradedTopics": 5,
     "articlesDropped": 0,
-    "heldArticles": 16,
+    "heldArticles": 13,
     "usedFallback": true
   },
   "summary": {
@@ -109,17 +109,17 @@
       {
         "rank": 2,
         "topic": "ai",
-        "headline": "Anthropic expands Claude safeguards on AI research"
+        "headline": "Anthropic to block Claude users from AI pretraining research while exempting its own labs"
       },
       {
         "rank": 3,
         "topic": "ai",
-        "headline": "Introducing GPT-Live-1.2 with full-duplex video"
+        "headline": "Anthropic built a programming language to verify AI-generated code — but there’s a catch"
       },
       {
         "rank": 4,
-        "topic": "platform",
-        "headline": "CI Egress Control: Domain and Path Security | Harness"
+        "topic": "ai",
+        "headline": "OpenAI launches Skydive to let ChatGPT control computers via live video"
       },
       {
         "rank": 5,
@@ -138,13 +138,13 @@
       },
       {
         "rank": 8,
-        "topic": "ai",
-        "headline": "Ending \"Code Written for Humans\": Anthropic Open-Sources New Programming Language Rattle, Targeting 10x Speed Performance Over Rust"
+        "topic": "security",
+        "headline": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks"
       },
       {
         "rank": 9,
-        "topic": "models",
-        "headline": "Tether AI Research Launches QVAC Grid: High-Performance Open-Source AI Inference Engine"
+        "topic": "platform",
+        "headline": "CI Egress Control: Domain and Path Security | Harness"
       },
       {
         "rank": 10,
