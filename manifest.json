@@ -1,29 +1,29 @@
 {
   "schemaVersion": "ardur-content-pipeline/v1",
   "cycle": {
-    "id": "2026-12-19T18:00:00.000Z",
-    "windowStart": "2026-12-19T18:00:00.000Z",
-    "windowEnd": "2026-12-20T00:00:00.000Z"
+    "id": "2026-12-20T00:00:00.000Z",
+    "windowStart": "2026-12-20T00:00:00.000Z",
+    "windowEnd": "2026-12-20T06:00:00.000Z"
   },
   "status": "degraded",
-  "publishedAt": "2026-12-19T21:02:18.644Z",
-  "nextRefreshAt": "2026-12-20T00:00:00.000Z",
+  "publishedAt": "2026-12-20T00:37:20.285Z",
+  "nextRefreshAt": "2026-12-20T06:00:00.000Z",
   "runIds": {
-    "aggregation": "44d09a1e-160f-420d-a36e-5c984de9a767",
-    "ranking": "rank-8f4f9335",
-    "top10": "top10:2026-12-19T18:00:00.000Z",
-    "articles": "synth-top10:2026-12-19T18:00:00.000Z-2026-12-19T21:02:37.137Z"
+    "aggregation": "9ecdfc01-a5de-4a68-8812-113a81f81b9a",
+    "ranking": "rank-da1c4a37",
+    "top10": "top10:2026-12-20T00:00:00.000Z",
+    "articles": "synth-top10:2026-12-20T00:00:00.000Z-2026-12-20T00:37:34.236Z"
   },
   "artifacts": {
-    "aggregation": "cycles/2026-12-19T18-00-00.000Z/aggregation.json",
-    "ranking": "cycles/2026-12-19T18-00-00.000Z/ranking.json",
-    "top10": "cycles/2026-12-19T18-00-00.000Z/top10.json",
+    "aggregation": "cycles/2026-12-20T00-00-00.000Z/aggregation.json",
+    "ranking": "cycles/2026-12-20T00-00-00.000Z/ranking.json",
+    "top10": "cycles/2026-12-20T00-00-00.000Z/top10.json",
     "articles": "latest/articles.json"
   },
   "warnings": [
     {
       "category": "http-error",
-      "count": 72,
+      "count": 66,
       "sample": [
         "[ai] source pytorch.org: fetch failed",
         "[ai] source arxiv.org: fetch failed",
@@ -32,11 +32,11 @@
     },
     {
       "category": "other",
-      "count": 1251,
+      "count": 1184,
       "sample": [
         "[ai] source venturebeat.com: HTTP 429 Too Many Requests",
         "[ai] source magazine.sebastianraschka.com: magazine.sebastianraschka.com feed exceeded 1500000 byte body limit",
-        "[ai/cluster-ai-0] google-news redirect — no extractable body: https://news.google.com/rss/articles/CBMihAFBVV95cUxOSW5XZ0c0MXpxZXotVU9EWk5XT3ZjQ0RhNlJWbnctX01EQmRpRFIzZ21Md2p1bG9BckN2ZDMxazZncnMwbEFObjZCWVZTVjZETVllZGxLLVlJSEY1emlFN0pIRDZSZ0FmQ2gtR2lxMXQzbEVrdlNsYnVtS3FoQ3hKRnEtckQ?oc=5"
+        "[ai/cluster-ai-1] google-news redirect — no extractable body: https://news.google.com/rss/articles/CBMihAFBVV95cUxOSW5XZ0c0MXpxZXotVU9EWk5XT3ZjQ0RhNlJWbnctX01EQmRpRFIzZ21Md2p1bG9BckN2ZDMxazZncnMwbEFObjZCWVZTVjZETVllZGxLLVlJSEY1emlFN0pIRDZSZ0FmQ2gtR2lxMXQzbEVrdlNsYnVtS3FoQ3hKRnEtckQ?oc=5"
       ]
     },
     {
@@ -52,36 +52,36 @@
       "category": "diversity-floor",
       "count": 15,
       "sample": [
-        "[ai] degraded: 8 distinct domains < floor 20",
-        "[models] degraded: 8 distinct domains < floor 20",
-        "[platform] degraded: 13 distinct domains < floor 20"
+        "[ai] degraded: 7 distinct domains < floor 20",
+        "[models] degraded: 7 distinct domains < floor 20",
+        "[platform] degraded: 12 distinct domains < floor 20"
       ]
     },
     {
       "category": "ai-fallback",
-      "count": 1509,
+      "count": 1457,
       "sample": [
         "[ai/cluster-ai-0] Ollama unavailable — falling back to deterministic extraction",
-        "[ai/cluster-ai-2] Ollama unavailable — falling back to deterministic extraction",
+        "[ai/cluster-ai-1] Ollama unavailable — falling back to deterministic extraction",
         "[ai/cluster-ai-3] Ollama unavailable — falling back to deterministic extraction"
       ]
     },
     {
       "category": "editorial-hold",
-      "count": 15,
+      "count": 12,
       "sample": [
         "AI unavailable for entry 1 (ollama-cloud HTTP 402) and no facts — article held",
         "AI unavailable for entry 3 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 6 (ollama-cloud HTTP 402) and no facts — article held"
+        "AI unavailable for entry 5 (ollama-cloud HTTP 402) and no facts — article held"
       ]
     },
     {
       "category": "copyright-gate",
-      "count": 39,
+      "count": 38,
       "sample": [
         "Copyright gate failed for rank 1 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 3 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 4 (verbatim-overlap, verbatim-overlap); article dropped — failing closed"
+        "Copyright gate failed for rank 3 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 4 (verbatim-overlap); article dropped — failing closed"
       ]
     }
   ],
@@ -89,7 +89,7 @@
     "failedSources": 72,
     "degradedTopics": 5,
     "articlesDropped": 0,
-    "heldArticles": 12,
+    "heldArticles": 13,
     "usedFallback": true
   },
   "summary": {
@@ -104,7 +104,7 @@
       {
         "rank": 1,
         "topic": "ai",
-        "headline": "Anthropic to block Claude users from AI pretraining research while exempting its own labs"
+        "headline": "Anthropic Hobbles Claude’s Research Skills, Frustrating Researchers"
       },
       {
         "rank": 2,
@@ -113,43 +113,43 @@
       },
       {
         "rank": 3,
-        "topic": "models",
-        "headline": "Meta Muse Glimmer 1.5: 30B Open Model on One GPU"
+        "topic": "ai",
+        "headline": "Anthropic Unveils Claude Conjectures, Pledges up to $100M in Lab Grants"
       },
       {
         "rank": 4,
         "topic": "ai",
-        "headline": "OpenAI&039;s AI agents took on more research decisions while humans lost track"
+        "headline": "OpenAI releases GPT-6.3 Astra"
       },
       {
         "rank": 5,
+        "topic": "models",
+        "headline": "Meta releases Muse Glimmer 1.5 AI model, 30B open weights for one GPU"
+      },
+      {
+        "rank": 6,
         "topic": "security",
         "headline": "CVE-2026-0339 Idira PAM Self-Hosted"
       },
       {
-        "rank": 6,
-        "topic": "ai",
-        "headline": "Former employees say OpenAI and Anthropic prioritized winning over safety"
-      },
-      {
         "rank": 7,
-        "topic": "security",
-        "headline": "RHSA-2026:118890: Critical: kpatch-patch-5140-741271 security update"
+        "topic": "ai",
+        "headline": "OpenAI&039;s AI agents took on more research decisions while humans lost track"
       },
       {
         "rank": 8,
-        "topic": "security",
-        "headline": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks"
+        "topic": "models",
+        "headline": "How datasette.io and the Datasette advent calendar are built on top of Datasette Advent Day 19"
       },
       {
         "rank": 9,
-        "topic": "models",
-        "headline": "Best Open Source AI Models in 2026, Ranked and Compared"
+        "topic": "kubernetes",
+        "headline": "k9s Tutorial: Debug Kubernetes 1.38 in 12 Steps, 80 Min"
       },
       {
         "rank": 10,
-        "topic": "ai",
-        "headline": "Four States Sue Anthropic, OpenAI And Others To Halt “High-Risk” AI. Here’s The Legal Case"
+        "topic": "models",
+        "headline": "Quoting Maciej Cegłowski"
       }
     ],
     "articleCount": 0
