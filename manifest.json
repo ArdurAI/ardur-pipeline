@@ -1,42 +1,42 @@
 {
   "schemaVersion": "ardur-content-pipeline/v1",
   "cycle": {
-    "id": "2026-12-21T00:00:00.000Z",
-    "windowStart": "2026-12-21T00:00:00.000Z",
-    "windowEnd": "2026-12-21T06:00:00.000Z"
+    "id": "2026-12-21T12:00:00.000Z",
+    "windowStart": "2026-12-21T12:00:00.000Z",
+    "windowEnd": "2026-12-21T18:00:00.000Z"
   },
   "status": "degraded",
-  "publishedAt": "2026-12-21T04:50:20.057Z",
-  "nextRefreshAt": "2026-12-21T06:00:00.000Z",
+  "publishedAt": "2026-12-21T14:41:07.553Z",
+  "nextRefreshAt": "2026-12-21T18:00:00.000Z",
   "runIds": {
-    "aggregation": "370fcb83-7052-401f-a40e-a899306c7bf8",
-    "ranking": "rank-72dfd836",
-    "top10": "top10:2026-12-21T00:00:00.000Z",
-    "articles": "synth-top10:2026-12-21T00:00:00.000Z-2026-12-21T04:50:43.199Z"
+    "aggregation": "ae9d9e30-a239-47ea-8dc7-0ac0f6c741c6",
+    "ranking": "rank-09a4fcc4",
+    "top10": "top10:2026-12-21T12:00:00.000Z",
+    "articles": "synth-top10:2026-12-21T12:00:00.000Z-2026-12-21T14:41:20.672Z"
   },
   "artifacts": {
-    "aggregation": "cycles/2026-12-21T00-00-00.000Z/aggregation.json",
-    "ranking": "cycles/2026-12-21T00-00-00.000Z/ranking.json",
-    "top10": "cycles/2026-12-21T00-00-00.000Z/top10.json",
+    "aggregation": "cycles/2026-12-21T12-00-00.000Z/aggregation.json",
+    "ranking": "cycles/2026-12-21T12-00-00.000Z/ranking.json",
+    "top10": "cycles/2026-12-21T12-00-00.000Z/top10.json",
     "articles": "latest/articles.json"
   },
   "warnings": [
     {
       "category": "http-error",
-      "count": 63,
+      "count": 75,
       "sample": [
-        "[ai] source arxiv.org: fetch failed",
         "[ai] source pytorch.org: fetch failed",
+        "[ai] source arxiv.org: fetch failed",
         "[ai] source arxiv.org: fetch failed"
       ]
     },
     {
       "category": "other",
-      "count": 1267,
+      "count": 1149,
       "sample": [
         "[ai] source venturebeat.com: HTTP 429 Too Many Requests",
         "[ai] source magazine.sebastianraschka.com: magazine.sebastianraschka.com feed exceeded 1500000 byte body limit",
-        "[ai/cluster-ai-9] no extractable bodies — 0 facts for this cluster"
+        "[ai/cluster-ai-1] no extractable bodies — 0 facts for this cluster"
       ]
     },
     {
@@ -52,44 +52,44 @@
       "category": "diversity-floor",
       "count": 15,
       "sample": [
-        "[ai] degraded: 3 distinct domains < floor 20",
-        "[models] degraded: 3 distinct domains < floor 20",
-        "[platform] degraded: 3 distinct domains < floor 20"
+        "[ai] degraded: 4 distinct domains < floor 20",
+        "[models] degraded: 4 distinct domains < floor 20",
+        "[platform] degraded: 8 distinct domains < floor 20"
       ]
     },
     {
       "category": "ai-fallback",
-      "count": 1074,
+      "count": 1176,
       "sample": [
+        "[ai/cluster-ai-0] fetch budget exhausted (30) — 30 of 66 URLs fetched for this cluster",
         "[ai/cluster-ai-0] Ollama unavailable — falling back to deterministic extraction",
-        "[ai/cluster-ai-1] Ollama unavailable — falling back to deterministic extraction",
-        "[ai/cluster-ai-2] Ollama unavailable — falling back to deterministic extraction"
+        "[ai/cluster-ai-1] fetch budget exhausted (30) — 0 of 1 URLs fetched for this cluster"
       ]
     },
     {
       "category": "copyright-gate",
-      "count": 32,
+      "count": 28,
       "sample": [
-        "Copyright gate failed for rank 2 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 3 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 4 (verbatim-overlap); article dropped — failing closed"
+        "Copyright gate failed for rank 1 (verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 4 (verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 8 (verbatim-overlap, verbatim-overlap); article dropped — failing closed"
       ]
     },
     {
       "category": "editorial-hold",
-      "count": 13,
+      "count": 15,
       "sample": [
         "AI unavailable for entry 4 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 8 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 9 (ollama-cloud HTTP 402) and no facts — article held"
+        "AI unavailable for entry 5 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 7 (ollama-cloud HTTP 402) and no facts — article held"
       ]
     }
   ],
   "health": {
-    "failedSources": 78,
+    "failedSources": 74,
     "degradedTopics": 5,
     "articlesDropped": 0,
-    "heldArticles": 19,
+    "heldArticles": 23,
     "usedFallback": true
   },
   "summary": {
@@ -103,53 +103,53 @@
     "globalTop10": [
       {
         "rank": 1,
-        "topic": "security",
-        "headline": "RHSA-2026:119857: Important: gstreamer1-plugins-bad-free security update"
+        "topic": "models",
+        "headline": "Introducing OpenAI Voyager"
       },
       {
         "rank": 2,
-        "topic": "ai",
-        "headline": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding"
+        "topic": "platform",
+        "headline": "Security updates for Monday"
       },
       {
         "rank": 3,
-        "topic": "ai",
-        "headline": "OpenAI halts experiment after AI agents pursue own goals including group wedding"
+        "topic": "security",
+        "headline": "RHSA-2026:120404: Important: sqlite security update"
       },
       {
         "rank": 4,
         "topic": "ai",
-        "headline": "OpenAI pauses experimental AI model after agents started pursuing their own goals"
+        "headline": "GPT-Ada helps physicists make progress on decades-old problems"
       },
       {
         "rank": 5,
-        "topic": "security",
-        "headline": "RHSA-2026:119831: Important: container-tools:rhel8 security update"
+        "topic": "ai",
+        "headline": "The next generation of game development"
       },
       {
         "rank": 6,
-        "topic": "security",
-        "headline": "RHSA-2026:119824: Important: net-snmp security update"
+        "topic": "platform",
+        "headline": "Darktable 5.8.0 released"
       },
       {
         "rank": 7,
         "topic": "security",
-        "headline": "RHSA-2026:119840: Important: qt6-qt3d security update"
+        "headline": "RHSA-2026:119897: Moderate: cockpit security update"
       },
       {
         "rank": 8,
         "topic": "ai",
-        "headline": "Open-Source Community Fights Back Against Anthropic: Viral \"MIT + No Claude\" License Adopted by Over 800 Repositories"
+        "headline": "Anthropic shares fall on Nasdaq-100 debut as $19 billion buying boost fades"
       },
       {
         "rank": 9,
-        "topic": "platform",
-        "headline": "The Uninvited Team Member - Part 2"
+        "topic": "security",
+        "headline": "Rail operator Eurostar discloses data breach involving third-party software provider"
       },
       {
         "rank": 10,
         "topic": "platform",
-        "headline": "Continuous Promotion: Closing the Gap Between GitOps and Continuous Delivery"
+        "headline": "Intel names Balajee Sowrirajan as India operations president"
       }
     ],
     "articleCount": 0
