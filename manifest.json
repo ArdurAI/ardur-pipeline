@@ -1,29 +1,29 @@
 {
   "schemaVersion": "ardur-content-pipeline/v1",
   "cycle": {
-    "id": "2026-12-21T12:00:00.000Z",
-    "windowStart": "2026-12-21T12:00:00.000Z",
-    "windowEnd": "2026-12-21T18:00:00.000Z"
+    "id": "2026-12-21T18:00:00.000Z",
+    "windowStart": "2026-12-21T18:00:00.000Z",
+    "windowEnd": "2026-12-22T00:00:00.000Z"
   },
   "status": "degraded",
-  "publishedAt": "2026-12-21T14:41:07.553Z",
-  "nextRefreshAt": "2026-12-21T18:00:00.000Z",
+  "publishedAt": "2026-12-21T22:54:40.633Z",
+  "nextRefreshAt": "2026-12-22T00:00:00.000Z",
   "runIds": {
-    "aggregation": "ae9d9e30-a239-47ea-8dc7-0ac0f6c741c6",
-    "ranking": "rank-09a4fcc4",
-    "top10": "top10:2026-12-21T12:00:00.000Z",
-    "articles": "synth-top10:2026-12-21T12:00:00.000Z-2026-12-21T14:41:20.672Z"
+    "aggregation": "e684f6cb-a059-45bb-bf51-becf53ab9cbc",
+    "ranking": "rank-db7cb01f",
+    "top10": "top10:2026-12-21T18:00:00.000Z",
+    "articles": "synth-top10:2026-12-21T18:00:00.000Z-2026-12-21T22:55:00.336Z"
   },
   "artifacts": {
-    "aggregation": "cycles/2026-12-21T12-00-00.000Z/aggregation.json",
-    "ranking": "cycles/2026-12-21T12-00-00.000Z/ranking.json",
-    "top10": "cycles/2026-12-21T12-00-00.000Z/top10.json",
+    "aggregation": "cycles/2026-12-21T18-00-00.000Z/aggregation.json",
+    "ranking": "cycles/2026-12-21T18-00-00.000Z/ranking.json",
+    "top10": "cycles/2026-12-21T18-00-00.000Z/top10.json",
     "articles": "latest/articles.json"
   },
   "warnings": [
     {
       "category": "http-error",
-      "count": 75,
+      "count": 78,
       "sample": [
         "[ai] source pytorch.org: fetch failed",
         "[ai] source arxiv.org: fetch failed",
@@ -32,11 +32,11 @@
     },
     {
       "category": "other",
-      "count": 1149,
+      "count": 1244,
       "sample": [
         "[ai] source venturebeat.com: HTTP 429 Too Many Requests",
         "[ai] source magazine.sebastianraschka.com: magazine.sebastianraschka.com feed exceeded 1500000 byte body limit",
-        "[ai/cluster-ai-1] no extractable bodies — 0 facts for this cluster"
+        "[ai/cluster-ai-6] google-news redirect — no extractable body: https://news.google.com/rss/articles/CBMiSEFVX3lxTE81T2pxOUxteFhfcmQ4M2dubjBweU5oVVhtRE5aN3VvbzFMcndGT2x2WVlEb0VDLXBoNGxxeU5BOUdFTUxXLXRUUg?oc=5"
       ]
     },
     {
@@ -52,44 +52,44 @@
       "category": "diversity-floor",
       "count": 15,
       "sample": [
-        "[ai] degraded: 4 distinct domains < floor 20",
-        "[models] degraded: 4 distinct domains < floor 20",
-        "[platform] degraded: 8 distinct domains < floor 20"
+        "[ai] degraded: 8 distinct domains < floor 20",
+        "[models] degraded: 8 distinct domains < floor 20",
+        "[platform] degraded: 14 distinct domains < floor 20"
       ]
     },
     {
       "category": "ai-fallback",
-      "count": 1176,
+      "count": 1460,
       "sample": [
-        "[ai/cluster-ai-0] fetch budget exhausted (30) — 30 of 66 URLs fetched for this cluster",
         "[ai/cluster-ai-0] Ollama unavailable — falling back to deterministic extraction",
-        "[ai/cluster-ai-1] fetch budget exhausted (30) — 0 of 1 URLs fetched for this cluster"
+        "[ai/cluster-ai-1] Ollama unavailable — falling back to deterministic extraction",
+        "[ai/cluster-ai-2] Ollama unavailable — falling back to deterministic extraction"
       ]
     },
     {
       "category": "copyright-gate",
-      "count": 28,
+      "count": 26,
       "sample": [
         "Copyright gate failed for rank 1 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 4 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 8 (verbatim-overlap, verbatim-overlap); article dropped — failing closed"
+        "Copyright gate failed for rank 2 (verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 3 (verbatim-overlap); article dropped — failing closed"
       ]
     },
     {
       "category": "editorial-hold",
-      "count": 15,
+      "count": 12,
       "sample": [
-        "AI unavailable for entry 4 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 5 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 7 (ollama-cloud HTTP 402) and no facts — article held"
+        "AI unavailable for entry 6 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 7 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 8 (ollama-cloud HTTP 402) and no facts — article held"
       ]
     }
   ],
   "health": {
-    "failedSources": 74,
+    "failedSources": 72,
     "degradedTopics": 5,
     "articlesDropped": 0,
-    "heldArticles": 23,
+    "heldArticles": 25,
     "usedFallback": true
   },
   "summary": {
@@ -108,48 +108,48 @@
       },
       {
         "rank": 2,
-        "topic": "platform",
-        "headline": "Security updates for Monday"
+        "topic": "ai",
+        "headline": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning"
       },
       {
         "rank": 3,
-        "topic": "security",
-        "headline": "RHSA-2026:120404: Important: sqlite security update"
+        "topic": "models",
+        "headline": "Learning Continually from Inference Compute"
       },
       {
         "rank": 4,
-        "topic": "ai",
-        "headline": "GPT-Ada helps physicists make progress on decades-old problems"
+        "topic": "security",
+        "headline": "RHSA-2026:120687: Important: evince security update"
       },
       {
         "rank": 5,
         "topic": "ai",
-        "headline": "The next generation of game development"
+        "headline": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation"
       },
       {
         "rank": 6,
-        "topic": "platform",
-        "headline": "Darktable 5.8.0 released"
+        "topic": "security",
+        "headline": "RHSA-2026:120605: Moderate: NetworkManager security update"
       },
       {
         "rank": 7,
-        "topic": "security",
-        "headline": "RHSA-2026:119897: Moderate: cockpit security update"
+        "topic": "ai",
+        "headline": "Cyber security LLM training and long-context inference at TrendAI"
       },
       {
         "rank": 8,
         "topic": "ai",
-        "headline": "Anthropic shares fall on Nasdaq-100 debut as $19 billion buying boost fades"
+        "headline": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak"
       },
       {
         "rank": 9,
-        "topic": "security",
-        "headline": "Rail operator Eurostar discloses data breach involving third-party software provider"
+        "topic": "platform",
+        "headline": "OpenWrt 25.12.7 fixes critical vulnerability"
       },
       {
         "rank": 10,
         "topic": "platform",
-        "headline": "Intel names Balajee Sowrirajan as India operations president"
+        "headline": "Intel Appoints Balajee Sowrirajan As President Of Intel India"
       }
     ],
     "articleCount": 0
