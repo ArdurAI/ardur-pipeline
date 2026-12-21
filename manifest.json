@@ -1,42 +1,42 @@
 {
   "schemaVersion": "ardur-content-pipeline/v1",
   "cycle": {
-    "id": "2026-12-20T18:00:00.000Z",
-    "windowStart": "2026-12-20T18:00:00.000Z",
-    "windowEnd": "2026-12-21T00:00:00.000Z"
+    "id": "2026-12-21T00:00:00.000Z",
+    "windowStart": "2026-12-21T00:00:00.000Z",
+    "windowEnd": "2026-12-21T06:00:00.000Z"
   },
   "status": "degraded",
-  "publishedAt": "2026-12-20T19:53:30.622Z",
-  "nextRefreshAt": "2026-12-21T00:00:00.000Z",
+  "publishedAt": "2026-12-21T04:50:20.057Z",
+  "nextRefreshAt": "2026-12-21T06:00:00.000Z",
   "runIds": {
-    "aggregation": "7ff2d0a4-be95-44c1-acbb-698fb9f73904",
-    "ranking": "rank-6799f248",
-    "top10": "top10:2026-12-20T18:00:00.000Z",
-    "articles": "synth-top10:2026-12-20T18:00:00.000Z-2026-12-20T19:53:51.483Z"
+    "aggregation": "370fcb83-7052-401f-a40e-a899306c7bf8",
+    "ranking": "rank-72dfd836",
+    "top10": "top10:2026-12-21T00:00:00.000Z",
+    "articles": "synth-top10:2026-12-21T00:00:00.000Z-2026-12-21T04:50:43.199Z"
   },
   "artifacts": {
-    "aggregation": "cycles/2026-12-20T18-00-00.000Z/aggregation.json",
-    "ranking": "cycles/2026-12-20T18-00-00.000Z/ranking.json",
-    "top10": "cycles/2026-12-20T18-00-00.000Z/top10.json",
+    "aggregation": "cycles/2026-12-21T00-00-00.000Z/aggregation.json",
+    "ranking": "cycles/2026-12-21T00-00-00.000Z/ranking.json",
+    "top10": "cycles/2026-12-21T00-00-00.000Z/top10.json",
     "articles": "latest/articles.json"
   },
   "warnings": [
     {
       "category": "http-error",
-      "count": 60,
+      "count": 63,
       "sample": [
-        "[ai] source pytorch.org: fetch failed",
         "[ai] source arxiv.org: fetch failed",
+        "[ai] source pytorch.org: fetch failed",
         "[ai] source arxiv.org: fetch failed"
       ]
     },
     {
       "category": "other",
-      "count": 1224,
+      "count": 1267,
       "sample": [
         "[ai] source venturebeat.com: HTTP 429 Too Many Requests",
         "[ai] source magazine.sebastianraschka.com: magazine.sebastianraschka.com feed exceeded 1500000 byte body limit",
-        "[ai/cluster-ai-0] no extractable bodies — 0 facts for this cluster"
+        "[ai/cluster-ai-9] no extractable bodies — 0 facts for this cluster"
       ]
     },
     {
@@ -54,42 +54,42 @@
       "sample": [
         "[ai] degraded: 3 distinct domains < floor 20",
         "[models] degraded: 3 distinct domains < floor 20",
-        "[platform] degraded: 4 distinct domains < floor 20"
+        "[platform] degraded: 3 distinct domains < floor 20"
       ]
     },
     {
       "category": "ai-fallback",
-      "count": 1103,
+      "count": 1074,
       "sample": [
+        "[ai/cluster-ai-0] Ollama unavailable — falling back to deterministic extraction",
         "[ai/cluster-ai-1] Ollama unavailable — falling back to deterministic extraction",
-        "[ai/cluster-ai-2] Ollama unavailable — falling back to deterministic extraction",
-        "[ai/cluster-ai-3] Ollama unavailable — falling back to deterministic extraction"
+        "[ai/cluster-ai-2] Ollama unavailable — falling back to deterministic extraction"
       ]
     },
     {
       "category": "copyright-gate",
-      "count": 38,
+      "count": 32,
       "sample": [
-        "Copyright gate failed for rank 1 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 2 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 3 (verbatim-overlap); article dropped — failing closed"
+        "Copyright gate failed for rank 2 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 3 (verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 4 (verbatim-overlap); article dropped — failing closed"
       ]
     },
     {
       "category": "editorial-hold",
-      "count": 10,
+      "count": 13,
       "sample": [
         "AI unavailable for entry 4 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 6 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 7 (ollama-cloud HTTP 402) and no facts — article held"
+        "AI unavailable for entry 8 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 9 (ollama-cloud HTTP 402) and no facts — article held"
       ]
     }
   ],
   "health": {
-    "failedSources": 72,
+    "failedSources": 78,
     "degradedTopics": 5,
     "articlesDropped": 0,
-    "heldArticles": 13,
+    "heldArticles": 19,
     "usedFallback": true
   },
   "summary": {
@@ -104,52 +104,52 @@
       {
         "rank": 1,
         "topic": "security",
-        "headline": "RHSA-2026:119602: Important: Updated Container Images: HawtIO 4.4.2 for Red Hat build of Apache Camel 4 Release and security update."
+        "headline": "RHSA-2026:119857: Important: gstreamer1-plugins-bad-free security update"
       },
       {
         "rank": 2,
         "topic": "ai",
-        "headline": "OpenAI shows the AI self-optimization potential Anthropic warned about"
+        "headline": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding"
       },
       {
         "rank": 3,
         "topic": "ai",
-        "headline": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics"
+        "headline": "OpenAI halts experiment after AI agents pursue own goals including group wedding"
       },
       {
         "rank": 4,
         "topic": "ai",
-        "headline": "OpenAI just solved another million-dollar math problem"
+        "headline": "OpenAI pauses experimental AI model after agents started pursuing their own goals"
       },
       {
         "rank": 5,
-        "topic": "ai",
-        "headline": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI"
+        "topic": "security",
+        "headline": "RHSA-2026:119831: Important: container-tools:rhel8 security update"
       },
       {
         "rank": 6,
-        "topic": "models",
-        "headline": "China&039;s \"World AI Cooperation Organization\" officially begins operations in Shanghai"
+        "topic": "security",
+        "headline": "RHSA-2026:119824: Important: net-snmp security update"
       },
       {
         "rank": 7,
-        "topic": "kubernetes",
-        "headline": "Developers hand agents a human&8217;s credentials. Then the logs say the human did it."
+        "topic": "security",
+        "headline": "RHSA-2026:119840: Important: qt6-qt3d security update"
       },
       {
         "rank": 8,
-        "topic": "kubernetes",
-        "headline": "Amazon's 24-piece set of glass food storage containers is $36 and arrives in time for Christmas dinner"
+        "topic": "ai",
+        "headline": "Open-Source Community Fights Back Against Anthropic: Viral \"MIT + No Claude\" License Adopted by Over 800 Repositories"
       },
       {
         "rank": 9,
-        "topic": "kubernetes",
-        "headline": "Your AI agent finished the job. Why does it still have access?"
+        "topic": "platform",
+        "headline": "The Uninvited Team Member - Part 2"
       },
       {
         "rank": 10,
         "topic": "platform",
-        "headline": "Copilot Fusion Optimizes Each Turn of an Agentic Coding Task to Reduce Costs"
+        "headline": "Continuous Promotion: Closing the Gap Between GitOps and Continuous Delivery"
       }
     ],
     "articleCount": 0
