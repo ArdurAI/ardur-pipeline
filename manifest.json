@@ -1,42 +1,42 @@
 {
   "schemaVersion": "ardur-content-pipeline/v1",
   "cycle": {
-    "id": "2026-12-22T12:00:00.000Z",
-    "windowStart": "2026-12-22T12:00:00.000Z",
-    "windowEnd": "2026-12-22T18:00:00.000Z"
+    "id": "2026-12-22T18:00:00.000Z",
+    "windowStart": "2026-12-22T18:00:00.000Z",
+    "windowEnd": "2026-12-23T00:00:00.000Z"
   },
   "status": "degraded",
-  "publishedAt": "2026-12-22T13:51:21.719Z",
-  "nextRefreshAt": "2026-12-22T18:00:00.000Z",
+  "publishedAt": "2026-12-22T21:18:52.456Z",
+  "nextRefreshAt": "2026-12-23T00:00:00.000Z",
   "runIds": {
-    "aggregation": "5cb545a1-2bc4-4599-910b-c7a9bc08800a",
-    "ranking": "rank-6d077c89",
-    "top10": "top10:2026-12-22T12:00:00.000Z",
-    "articles": "synth-top10:2026-12-22T12:00:00.000Z-2026-12-22T13:51:54.574Z"
+    "aggregation": "daa38ba8-0a77-45e8-ba35-9ad41e4df5a4",
+    "ranking": "rank-bd826173",
+    "top10": "top10:2026-12-22T18:00:00.000Z",
+    "articles": "synth-top10:2026-12-22T18:00:00.000Z-2026-12-22T21:19:41.410Z"
   },
   "artifacts": {
-    "aggregation": "cycles/2026-12-22T12-00-00.000Z/aggregation.json",
-    "ranking": "cycles/2026-12-22T12-00-00.000Z/ranking.json",
-    "top10": "cycles/2026-12-22T12-00-00.000Z/top10.json",
+    "aggregation": "cycles/2026-12-22T18-00-00.000Z/aggregation.json",
+    "ranking": "cycles/2026-12-22T18-00-00.000Z/ranking.json",
+    "top10": "cycles/2026-12-22T18-00-00.000Z/top10.json",
     "articles": "latest/articles.json"
   },
   "warnings": [
     {
       "category": "http-error",
-      "count": 69,
+      "count": 81,
       "sample": [
-        "[ai] source arxiv.org: fetch failed",
+        "[ai] source pytorch.org: fetch failed",
         "[ai] source arxiv.org: fetch failed",
         "[ai] source arxiv.org: fetch failed"
       ]
     },
     {
       "category": "other",
-      "count": 1305,
+      "count": 1546,
       "sample": [
         "[ai] source venturebeat.com: HTTP 429 Too Many Requests",
         "[ai] source magazine.sebastianraschka.com: magazine.sebastianraschka.com feed exceeded 1500000 byte body limit",
-        "[ai/cluster-ai-8] no extractable bodies — 0 facts for this cluster"
+        "[ai/cluster-ai-3] no extractable bodies — 0 facts for this cluster"
       ]
     },
     {
@@ -52,14 +52,14 @@
       "category": "diversity-floor",
       "count": 15,
       "sample": [
-        "[ai] degraded: 8 distinct domains < floor 20",
-        "[models] degraded: 8 distinct domains < floor 20",
-        "[platform] degraded: 11 distinct domains < floor 20"
+        "[ai] degraded: 9 distinct domains < floor 20",
+        "[models] degraded: 9 distinct domains < floor 20",
+        "[platform] degraded: 14 distinct domains < floor 20"
       ]
     },
     {
       "category": "ai-fallback",
-      "count": 1533,
+      "count": 1794,
       "sample": [
         "[ai/cluster-ai-0] Ollama unavailable — falling back to deterministic extraction",
         "[ai/cluster-ai-1] Ollama unavailable — falling back to deterministic extraction",
@@ -68,16 +68,16 @@
     },
     {
       "category": "copyright-gate",
-      "count": 33,
+      "count": 31,
       "sample": [
-        "Copyright gate failed for rank 1 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 3 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 4 (verbatim-overlap, verbatim-overlap); article dropped — failing closed"
+        "Copyright gate failed for rank 1 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 4 (verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 5 (verbatim-overlap); article dropped — failing closed"
       ]
     },
     {
       "category": "editorial-hold",
-      "count": 15,
+      "count": 13,
       "sample": [
         "AI unavailable for entry 4 (ollama-cloud HTTP 402) and no facts — article held",
         "AI unavailable for entry 5 (ollama-cloud HTTP 402) and no facts — article held",
@@ -89,7 +89,7 @@
     "failedSources": 72,
     "degradedTopics": 5,
     "articlesDropped": 0,
-    "heldArticles": 18,
+    "heldArticles": 20,
     "usedFallback": true
   },
   "summary": {
@@ -103,53 +103,53 @@
     "globalTop10": [
       {
         "rank": 1,
-        "topic": "models",
-        "headline": "Introducing OpenAI Voyager"
+        "topic": "ai",
+        "headline": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you"
       },
       {
         "rank": 2,
-        "topic": "security",
-        "headline": "RHSA-2026:121482: Important: libtalloc security update"
+        "topic": "platform",
+        "headline": "CI/CD security: The end of open CI/CD"
       },
       {
         "rank": 3,
-        "topic": "ai",
-        "headline": "How to prompt Claude Opus 5.6 according to Anthropic&039;s new guide"
+        "topic": "security",
+        "headline": "RHSA-2026:121816: Important: gstreamer security update"
       },
       {
         "rank": 4,
         "topic": "security",
-        "headline": "RHSA-2026:121513: Important: Red Hat Build of Apache Camel 4.22 for Quarkus 3.40 update is now available RHBQ 3.40.1.SP1"
+        "headline": "Cloud CISO Perspectives : 3 cloud security lessons from 2026"
       },
       {
         "rank": 5,
-        "topic": "security",
-        "headline": "Apple patches MobileBackup zero-day flaw exploited in attacks"
+        "topic": "ai",
+        "headline": "Opening an OpenAI Office in Canada"
       },
       {
         "rank": 6,
-        "topic": "security",
-        "headline": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack"
+        "topic": "ai",
+        "headline": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra"
       },
       {
         "rank": 7,
         "topic": "ai",
-        "headline": "AI agents organize “wedding,” write poetry in the latest instance of misbehavior"
+        "headline": "OpenAI agents wrote poetry and organized a ‘wedding’"
       },
       {
         "rank": 8,
-        "topic": "kubernetes",
-        "headline": "GitOps Maturity Model for the Autonomous SDLC"
+        "topic": "security",
+        "headline": "RHSA-2026:121517: Moderate: kbd security update"
       },
       {
         "rank": 9,
-        "topic": "models",
-        "headline": "Learning Continually from Inference Compute"
+        "topic": "kubernetes",
+        "headline": "v1.59.0-next.0"
       },
       {
         "rank": 10,
-        "topic": "kubernetes",
-        "headline": "Tosca unveils two reusable plastic containers for poultry supply chains"
+        "topic": "security",
+        "headline": "Apple patches MobileBackup zero-day flaw exploited in attacks"
       }
     ],
     "articleCount": 0
