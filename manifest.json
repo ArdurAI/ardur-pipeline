@@ -1,29 +1,29 @@
 {
   "schemaVersion": "ardur-content-pipeline/v1",
   "cycle": {
-    "id": "2026-12-23T06:00:00.000Z",
-    "windowStart": "2026-12-23T06:00:00.000Z",
-    "windowEnd": "2026-12-23T12:00:00.000Z"
+    "id": "2026-12-23T12:00:00.000Z",
+    "windowStart": "2026-12-23T12:00:00.000Z",
+    "windowEnd": "2026-12-23T18:00:00.000Z"
   },
   "status": "degraded",
-  "publishedAt": "2026-12-23T08:42:34.924Z",
-  "nextRefreshAt": "2026-12-23T12:00:00.000Z",
+  "publishedAt": "2026-12-23T13:33:22.874Z",
+  "nextRefreshAt": "2026-12-23T18:00:00.000Z",
   "runIds": {
-    "aggregation": "846fd328-482a-4efa-8ac4-dcbcb37fc03f",
-    "ranking": "rank-9abc2a61",
-    "top10": "top10:2026-12-23T06:00:00.000Z",
-    "articles": "synth-top10:2026-12-23T06:00:00.000Z-2026-12-23T08:43:04.055Z"
+    "aggregation": "497cc13c-299d-4cfe-a89f-9e16fc0e3395",
+    "ranking": "rank-4de2aff3",
+    "top10": "top10:2026-12-23T12:00:00.000Z",
+    "articles": "synth-top10:2026-12-23T12:00:00.000Z-2026-12-23T13:33:43.986Z"
   },
   "artifacts": {
-    "aggregation": "cycles/2026-12-23T06-00-00.000Z/aggregation.json",
-    "ranking": "cycles/2026-12-23T06-00-00.000Z/ranking.json",
-    "top10": "cycles/2026-12-23T06-00-00.000Z/top10.json",
+    "aggregation": "cycles/2026-12-23T12-00-00.000Z/aggregation.json",
+    "ranking": "cycles/2026-12-23T12-00-00.000Z/ranking.json",
+    "top10": "cycles/2026-12-23T12-00-00.000Z/top10.json",
     "articles": "latest/articles.json"
   },
   "warnings": [
     {
       "category": "http-error",
-      "count": 78,
+      "count": 72,
       "sample": [
         "[ai] source pytorch.org: fetch failed",
         "[ai] source arxiv.org: fetch failed",
@@ -32,11 +32,11 @@
     },
     {
       "category": "other",
-      "count": 1436,
+      "count": 1346,
       "sample": [
         "[ai] source venturebeat.com: HTTP 429 Too Many Requests",
         "[ai] source magazine.sebastianraschka.com: magazine.sebastianraschka.com feed exceeded 1500000 byte body limit",
-        "[ai/cluster-ai-1] no extractable bodies — 0 facts for this cluster"
+        "[ai/cluster-ai-4] no extractable bodies — 0 facts for this cluster"
       ]
     },
     {
@@ -52,27 +52,27 @@
       "category": "diversity-floor",
       "count": 15,
       "sample": [
-        "[ai] degraded: 8 distinct domains < floor 20",
-        "[models] degraded: 8 distinct domains < floor 20",
-        "[platform] degraded: 13 distinct domains < floor 20"
+        "[ai] degraded: 7 distinct domains < floor 20",
+        "[models] degraded: 7 distinct domains < floor 20",
+        "[platform] degraded: 11 distinct domains < floor 20"
       ]
     },
     {
       "category": "ai-fallback",
-      "count": 1668,
+      "count": 1602,
       "sample": [
         "[ai/cluster-ai-0] Ollama unavailable — falling back to deterministic extraction",
-        "[ai/cluster-ai-2] Ollama unavailable — falling back to deterministic extraction",
-        "[ai/cluster-ai-3] Ollama unavailable — falling back to deterministic extraction"
+        "[ai/cluster-ai-1] Ollama unavailable — falling back to deterministic extraction",
+        "[ai/cluster-ai-2] Ollama unavailable — falling back to deterministic extraction"
       ]
     },
     {
       "category": "copyright-gate",
-      "count": 27,
+      "count": 24,
       "sample": [
-        "Copyright gate failed for rank 1 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 1 (verbatim-overlap); article dropped — failing closed",
         "Copyright gate failed for rank 2 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 5 (verbatim-overlap); article dropped — failing closed"
+        "Copyright gate failed for rank 6 (verbatim-overlap); article dropped — failing closed"
       ]
     },
     {
@@ -80,8 +80,8 @@
       "count": 11,
       "sample": [
         "AI unavailable for entry 4 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 9 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 10 (ollama-cloud HTTP 402) and no facts — article held"
+        "AI unavailable for entry 5 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 6 (ollama-cloud HTTP 402) and no facts — article held"
       ]
     }
   ],
@@ -89,7 +89,7 @@
     "failedSources": 72,
     "degradedTopics": 5,
     "articlesDropped": 0,
-    "heldArticles": 24,
+    "heldArticles": 27,
     "usedFallback": true
   },
   "summary": {
@@ -104,12 +104,12 @@
       {
         "rank": 1,
         "topic": "ai",
-        "headline": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says"
+        "headline": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says"
       },
       {
         "rank": 2,
         "topic": "models",
-        "headline": "llm-anthropic 0.32"
+        "headline": "Anthropic&039;s AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not"
       },
       {
         "rank": 3,
@@ -118,38 +118,38 @@
       },
       {
         "rank": 4,
-        "topic": "security",
-        "headline": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks"
-      },
-      {
-        "rank": 5,
         "topic": "ai",
         "headline": "An update on OpenAI’s approach to safety cases"
       },
       {
+        "rank": 5,
+        "topic": "security",
+        "headline": "ServiceNow warns of AI Platform zero-day exploited in attacks"
+      },
+      {
         "rank": 6,
-        "topic": "kubernetes",
-        "headline": "containerd 2.4.4"
+        "topic": "security",
+        "headline": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day"
       },
       {
         "rank": 7,
-        "topic": "kubernetes",
-        "headline": "v1.19.3-rc.2"
+        "topic": "security",
+        "headline": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks"
       },
       {
         "rank": 8,
-        "topic": "kubernetes",
-        "headline": "v1.20.1-rc.2"
+        "topic": "ai",
+        "headline": "Bitcoin Rallies After Anthropic Research on Quantum Threat"
       },
       {
         "rank": 9,
         "topic": "ai",
-        "headline": "Opening an OpenAI Office in Canada"
+        "headline": "Anthropic Posts Quantum Notes on Bitcoin and Zcash"
       },
       {
         "rank": 10,
-        "topic": "ai",
-        "headline": "OpenAI Unveils New Model Enabling Robots to Unlock Doors and Retrieve Vases Autonomously"
+        "topic": "kubernetes",
+        "headline": "containerd 2.4.4"
       }
     ],
     "articleCount": 0
