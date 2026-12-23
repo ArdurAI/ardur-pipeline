@@ -1,42 +1,42 @@
 {
   "schemaVersion": "ardur-content-pipeline/v1",
   "cycle": {
-    "id": "2026-12-23T00:00:00.000Z",
-    "windowStart": "2026-12-23T00:00:00.000Z",
-    "windowEnd": "2026-12-23T06:00:00.000Z"
+    "id": "2026-12-23T06:00:00.000Z",
+    "windowStart": "2026-12-23T06:00:00.000Z",
+    "windowEnd": "2026-12-23T12:00:00.000Z"
   },
   "status": "degraded",
-  "publishedAt": "2026-12-23T02:01:07.266Z",
-  "nextRefreshAt": "2026-12-23T06:00:00.000Z",
+  "publishedAt": "2026-12-23T08:42:34.924Z",
+  "nextRefreshAt": "2026-12-23T12:00:00.000Z",
   "runIds": {
-    "aggregation": "213189be-4699-4999-9470-ef439bf7e16e",
-    "ranking": "rank-69c17ab3",
-    "top10": "top10:2026-12-23T00:00:00.000Z",
-    "articles": "synth-top10:2026-12-23T00:00:00.000Z-2026-12-23T02:01:54.468Z"
+    "aggregation": "846fd328-482a-4efa-8ac4-dcbcb37fc03f",
+    "ranking": "rank-9abc2a61",
+    "top10": "top10:2026-12-23T06:00:00.000Z",
+    "articles": "synth-top10:2026-12-23T06:00:00.000Z-2026-12-23T08:43:04.055Z"
   },
   "artifacts": {
-    "aggregation": "cycles/2026-12-23T00-00-00.000Z/aggregation.json",
-    "ranking": "cycles/2026-12-23T00-00-00.000Z/ranking.json",
-    "top10": "cycles/2026-12-23T00-00-00.000Z/top10.json",
+    "aggregation": "cycles/2026-12-23T06-00-00.000Z/aggregation.json",
+    "ranking": "cycles/2026-12-23T06-00-00.000Z/ranking.json",
+    "top10": "cycles/2026-12-23T06-00-00.000Z/top10.json",
     "articles": "latest/articles.json"
   },
   "warnings": [
     {
       "category": "http-error",
-      "count": 72,
+      "count": 78,
       "sample": [
-        "[ai] source arxiv.org: fetch failed",
         "[ai] source pytorch.org: fetch failed",
+        "[ai] source arxiv.org: fetch failed",
         "[ai] source arxiv.org: fetch failed"
       ]
     },
     {
       "category": "other",
-      "count": 1562,
+      "count": 1436,
       "sample": [
         "[ai] source venturebeat.com: HTTP 429 Too Many Requests",
         "[ai] source magazine.sebastianraschka.com: magazine.sebastianraschka.com feed exceeded 1500000 byte body limit",
-        "[ai] source news.google.com: HTTP 429 Too Many Requests"
+        "[ai/cluster-ai-1] no extractable bodies — 0 facts for this cluster"
       ]
     },
     {
@@ -52,27 +52,27 @@
       "category": "diversity-floor",
       "count": 15,
       "sample": [
-        "[ai] degraded: 9 distinct domains < floor 20",
-        "[models] degraded: 9 distinct domains < floor 20",
-        "[platform] degraded: 16 distinct domains < floor 20"
+        "[ai] degraded: 8 distinct domains < floor 20",
+        "[models] degraded: 8 distinct domains < floor 20",
+        "[platform] degraded: 13 distinct domains < floor 20"
       ]
     },
     {
       "category": "ai-fallback",
-      "count": 1713,
+      "count": 1668,
       "sample": [
         "[ai/cluster-ai-0] Ollama unavailable — falling back to deterministic extraction",
-        "[ai/cluster-ai-1] Ollama unavailable — falling back to deterministic extraction",
-        "[ai/cluster-ai-2] Ollama unavailable — falling back to deterministic extraction"
+        "[ai/cluster-ai-2] Ollama unavailable — falling back to deterministic extraction",
+        "[ai/cluster-ai-3] Ollama unavailable — falling back to deterministic extraction"
       ]
     },
     {
       "category": "copyright-gate",
-      "count": 23,
+      "count": 27,
       "sample": [
-        "Copyright gate failed for rank 1 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 4 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 9 (verbatim-overlap); article dropped — failing closed"
+        "Copyright gate failed for rank 1 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 2 (verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 5 (verbatim-overlap); article dropped — failing closed"
       ]
     },
     {
@@ -80,16 +80,16 @@
       "count": 11,
       "sample": [
         "AI unavailable for entry 4 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 6 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 7 (ollama-cloud HTTP 402) and no facts — article held"
+        "AI unavailable for entry 9 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 10 (ollama-cloud HTTP 402) and no facts — article held"
       ]
     }
   ],
   "health": {
-    "failedSources": 76,
+    "failedSources": 72,
     "degradedTopics": 5,
     "articlesDropped": 0,
-    "heldArticles": 28,
+    "heldArticles": 24,
     "usedFallback": true
   },
   "summary": {
@@ -103,53 +103,53 @@
     "globalTop10": [
       {
         "rank": 1,
+        "topic": "ai",
+        "headline": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says"
+      },
+      {
+        "rank": 2,
         "topic": "models",
         "headline": "llm-anthropic 0.32"
       },
       {
-        "rank": 2,
-        "topic": "security",
-        "headline": "RHSA-2026:121963: Important: nodejs:26 security, bug fix, and enhancement update"
-      },
-      {
         "rank": 3,
-        "topic": "platform",
-        "headline": "CI/CD security: The end of open CI/CD"
+        "topic": "security",
+        "headline": "RHSA-2026:122069: Important: kernel security update"
       },
       {
         "rank": 4,
-        "topic": "ai",
-        "headline": "Opening an OpenAI Office in Canada"
+        "topic": "security",
+        "headline": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks"
       },
       {
         "rank": 5,
-        "topic": "kubernetes",
-        "headline": "containerd 2.4.4"
-      },
-      {
-        "rank": 6,
-        "topic": "ai",
-        "headline": "asgi-gzip 0.4"
-      },
-      {
-        "rank": 7,
         "topic": "ai",
         "headline": "An update on OpenAI’s approach to safety cases"
       },
       {
+        "rank": 6,
+        "topic": "kubernetes",
+        "headline": "containerd 2.4.4"
+      },
+      {
+        "rank": 7,
+        "topic": "kubernetes",
+        "headline": "v1.19.3-rc.2"
+      },
+      {
         "rank": 8,
         "topic": "kubernetes",
-        "headline": "Kubernetes v1.38: Seccomp profiles from OCI registries alpha"
+        "headline": "v1.20.1-rc.2"
       },
       {
         "rank": 9,
         "topic": "ai",
-        "headline": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra"
+        "headline": "Opening an OpenAI Office in Canada"
       },
       {
         "rank": 10,
-        "topic": "security",
-        "headline": "RHSA-2026:121681: Important: Streams for Apache Kafka 3.2.2 release and security update console"
+        "topic": "ai",
+        "headline": "OpenAI Unveils New Model Enabling Robots to Unlock Doors and Retrieve Vases Autonomously"
       }
     ],
     "articleCount": 0
