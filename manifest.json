@@ -1,29 +1,29 @@
 {
   "schemaVersion": "ardur-content-pipeline/v1",
   "cycle": {
-    "id": "2026-12-23T12:00:00.000Z",
-    "windowStart": "2026-12-23T12:00:00.000Z",
-    "windowEnd": "2026-12-23T18:00:00.000Z"
+    "id": "2026-12-23T18:00:00.000Z",
+    "windowStart": "2026-12-23T18:00:00.000Z",
+    "windowEnd": "2026-12-24T00:00:00.000Z"
   },
   "status": "degraded",
-  "publishedAt": "2026-12-23T13:33:22.874Z",
-  "nextRefreshAt": "2026-12-23T18:00:00.000Z",
+  "publishedAt": "2026-12-23T22:43:32.548Z",
+  "nextRefreshAt": "2026-12-24T00:00:00.000Z",
   "runIds": {
-    "aggregation": "497cc13c-299d-4cfe-a89f-9e16fc0e3395",
-    "ranking": "rank-4de2aff3",
-    "top10": "top10:2026-12-23T12:00:00.000Z",
-    "articles": "synth-top10:2026-12-23T12:00:00.000Z-2026-12-23T13:33:43.986Z"
+    "aggregation": "078af3c9-06b6-4d6f-a878-50f1ca059a92",
+    "ranking": "rank-a18de062",
+    "top10": "top10:2026-12-23T18:00:00.000Z",
+    "articles": "synth-top10:2026-12-23T18:00:00.000Z-2026-12-23T22:43:45.265Z"
   },
   "artifacts": {
-    "aggregation": "cycles/2026-12-23T12-00-00.000Z/aggregation.json",
-    "ranking": "cycles/2026-12-23T12-00-00.000Z/ranking.json",
-    "top10": "cycles/2026-12-23T12-00-00.000Z/top10.json",
+    "aggregation": "cycles/2026-12-23T18-00-00.000Z/aggregation.json",
+    "ranking": "cycles/2026-12-23T18-00-00.000Z/ranking.json",
+    "top10": "cycles/2026-12-23T18-00-00.000Z/top10.json",
     "articles": "latest/articles.json"
   },
   "warnings": [
     {
       "category": "http-error",
-      "count": 72,
+      "count": 78,
       "sample": [
         "[ai] source pytorch.org: fetch failed",
         "[ai] source arxiv.org: fetch failed",
@@ -32,11 +32,11 @@
     },
     {
       "category": "other",
-      "count": 1346,
+      "count": 1441,
       "sample": [
         "[ai] source venturebeat.com: HTTP 429 Too Many Requests",
         "[ai] source magazine.sebastianraschka.com: magazine.sebastianraschka.com feed exceeded 1500000 byte body limit",
-        "[ai/cluster-ai-4] no extractable bodies — 0 facts for this cluster"
+        "[ai/cluster-ai-2] no extractable bodies — 0 facts for this cluster"
       ]
     },
     {
@@ -54,34 +54,34 @@
       "sample": [
         "[ai] degraded: 7 distinct domains < floor 20",
         "[models] degraded: 7 distinct domains < floor 20",
-        "[platform] degraded: 11 distinct domains < floor 20"
+        "[platform] degraded: 12 distinct domains < floor 20"
       ]
     },
     {
       "category": "ai-fallback",
-      "count": 1602,
+      "count": 1680,
       "sample": [
         "[ai/cluster-ai-0] Ollama unavailable — falling back to deterministic extraction",
         "[ai/cluster-ai-1] Ollama unavailable — falling back to deterministic extraction",
-        "[ai/cluster-ai-2] Ollama unavailable — falling back to deterministic extraction"
+        "[ai/cluster-ai-3] Ollama unavailable — falling back to deterministic extraction"
       ]
     },
     {
       "category": "copyright-gate",
-      "count": 24,
+      "count": 36,
       "sample": [
-        "Copyright gate failed for rank 1 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 2 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 6 (verbatim-overlap); article dropped — failing closed"
+        "Copyright gate failed for rank 1 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 2 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 3 (verbatim-overlap); article dropped — failing closed"
       ]
     },
     {
       "category": "editorial-hold",
-      "count": 11,
+      "count": 13,
       "sample": [
-        "AI unavailable for entry 4 (ollama-cloud HTTP 402) and no facts — article held",
         "AI unavailable for entry 5 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 6 (ollama-cloud HTTP 402) and no facts — article held"
+        "AI unavailable for entry 9 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 10 (ollama-cloud HTTP 402) and no facts — article held"
       ]
     }
   ],
@@ -89,7 +89,7 @@
     "failedSources": 72,
     "degradedTopics": 5,
     "articlesDropped": 0,
-    "heldArticles": 27,
+    "heldArticles": 15,
     "usedFallback": true
   },
   "summary": {
@@ -104,52 +104,52 @@
       {
         "rank": 1,
         "topic": "ai",
-        "headline": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says"
+        "headline": "Anthropic&039;s \"shadow company\" of AI agents shows just how weird the future of work could get"
       },
       {
         "rank": 2,
-        "topic": "models",
-        "headline": "Anthropic&039;s AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not"
+        "topic": "platform",
+        "headline": "CI/CD security: The end of open CI/CD"
       },
       {
         "rank": 3,
         "topic": "security",
-        "headline": "RHSA-2026:122069: Important: kernel security update"
+        "headline": "RHSA-2026:122503: Important: Release of OpenShift Serverless Logic 1.37.3 security update & enhancements"
       },
       {
         "rank": 4,
-        "topic": "ai",
-        "headline": "An update on OpenAI’s approach to safety cases"
+        "topic": "platform",
+        "headline": "QCon AI NY 2026: From One Agent to a Software Factory: Scaling AI Coding Agents Across Your Org"
       },
       {
         "rank": 5,
         "topic": "security",
-        "headline": "ServiceNow warns of AI Platform zero-day exploited in attacks"
+        "headline": "RHSA-2026:122207: Important: kpatch-patch-5140-741271 security update"
       },
       {
         "rank": 6,
-        "topic": "security",
-        "headline": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day"
+        "topic": "ai",
+        "headline": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio"
       },
       {
         "rank": 7,
-        "topic": "security",
-        "headline": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks"
+        "topic": "platform",
+        "headline": "Node.js 27.0.0-alpha.0.5.0 Alpha"
       },
       {
         "rank": 8,
-        "topic": "ai",
-        "headline": "Bitcoin Rallies After Anthropic Research on Quantum Threat"
+        "topic": "kubernetes",
+        "headline": "Fighting maintainer fatigue in Kyverno: Automation first, AI second, and an OpenShell sandbox around it all"
       },
       {
         "rank": 9,
-        "topic": "ai",
-        "headline": "Anthropic Posts Quantum Notes on Bitcoin and Zcash"
+        "topic": "security",
+        "headline": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner"
       },
       {
         "rank": 10,
-        "topic": "kubernetes",
-        "headline": "containerd 2.4.4"
+        "topic": "security",
+        "headline": "ServiceNow warns of AI Platform zero-day exploited in attacks"
       }
     ],
     "articleCount": 0
