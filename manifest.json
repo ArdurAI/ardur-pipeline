@@ -1,42 +1,42 @@
 {
   "schemaVersion": "ardur-content-pipeline/v1",
   "cycle": {
-    "id": "2026-12-22T18:00:00.000Z",
-    "windowStart": "2026-12-22T18:00:00.000Z",
-    "windowEnd": "2026-12-23T00:00:00.000Z"
+    "id": "2026-12-23T00:00:00.000Z",
+    "windowStart": "2026-12-23T00:00:00.000Z",
+    "windowEnd": "2026-12-23T06:00:00.000Z"
   },
   "status": "degraded",
-  "publishedAt": "2026-12-22T21:18:52.456Z",
-  "nextRefreshAt": "2026-12-23T00:00:00.000Z",
+  "publishedAt": "2026-12-23T02:01:07.266Z",
+  "nextRefreshAt": "2026-12-23T06:00:00.000Z",
   "runIds": {
-    "aggregation": "daa38ba8-0a77-45e8-ba35-9ad41e4df5a4",
-    "ranking": "rank-bd826173",
-    "top10": "top10:2026-12-22T18:00:00.000Z",
-    "articles": "synth-top10:2026-12-22T18:00:00.000Z-2026-12-22T21:19:41.410Z"
+    "aggregation": "213189be-4699-4999-9470-ef439bf7e16e",
+    "ranking": "rank-69c17ab3",
+    "top10": "top10:2026-12-23T00:00:00.000Z",
+    "articles": "synth-top10:2026-12-23T00:00:00.000Z-2026-12-23T02:01:54.468Z"
   },
   "artifacts": {
-    "aggregation": "cycles/2026-12-22T18-00-00.000Z/aggregation.json",
-    "ranking": "cycles/2026-12-22T18-00-00.000Z/ranking.json",
-    "top10": "cycles/2026-12-22T18-00-00.000Z/top10.json",
+    "aggregation": "cycles/2026-12-23T00-00-00.000Z/aggregation.json",
+    "ranking": "cycles/2026-12-23T00-00-00.000Z/ranking.json",
+    "top10": "cycles/2026-12-23T00-00-00.000Z/top10.json",
     "articles": "latest/articles.json"
   },
   "warnings": [
     {
       "category": "http-error",
-      "count": 81,
+      "count": 72,
       "sample": [
-        "[ai] source pytorch.org: fetch failed",
         "[ai] source arxiv.org: fetch failed",
+        "[ai] source pytorch.org: fetch failed",
         "[ai] source arxiv.org: fetch failed"
       ]
     },
     {
       "category": "other",
-      "count": 1546,
+      "count": 1562,
       "sample": [
         "[ai] source venturebeat.com: HTTP 429 Too Many Requests",
         "[ai] source magazine.sebastianraschka.com: magazine.sebastianraschka.com feed exceeded 1500000 byte body limit",
-        "[ai/cluster-ai-3] no extractable bodies — 0 facts for this cluster"
+        "[ai] source news.google.com: HTTP 429 Too Many Requests"
       ]
     },
     {
@@ -54,12 +54,12 @@
       "sample": [
         "[ai] degraded: 9 distinct domains < floor 20",
         "[models] degraded: 9 distinct domains < floor 20",
-        "[platform] degraded: 14 distinct domains < floor 20"
+        "[platform] degraded: 16 distinct domains < floor 20"
       ]
     },
     {
       "category": "ai-fallback",
-      "count": 1794,
+      "count": 1713,
       "sample": [
         "[ai/cluster-ai-0] Ollama unavailable — falling back to deterministic extraction",
         "[ai/cluster-ai-1] Ollama unavailable — falling back to deterministic extraction",
@@ -68,28 +68,28 @@
     },
     {
       "category": "copyright-gate",
-      "count": 31,
+      "count": 23,
       "sample": [
-        "Copyright gate failed for rank 1 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 1 (verbatim-overlap); article dropped — failing closed",
         "Copyright gate failed for rank 4 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 5 (verbatim-overlap); article dropped — failing closed"
+        "Copyright gate failed for rank 9 (verbatim-overlap); article dropped — failing closed"
       ]
     },
     {
       "category": "editorial-hold",
-      "count": 13,
+      "count": 11,
       "sample": [
         "AI unavailable for entry 4 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 5 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 6 (ollama-cloud HTTP 402) and no facts — article held"
+        "AI unavailable for entry 6 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 7 (ollama-cloud HTTP 402) and no facts — article held"
       ]
     }
   ],
   "health": {
-    "failedSources": 72,
+    "failedSources": 76,
     "degradedTopics": 5,
     "articlesDropped": 0,
-    "heldArticles": 20,
+    "heldArticles": 28,
     "usedFallback": true
   },
   "summary": {
@@ -103,53 +103,53 @@
     "globalTop10": [
       {
         "rank": 1,
-        "topic": "ai",
-        "headline": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you"
+        "topic": "models",
+        "headline": "llm-anthropic 0.32"
       },
       {
         "rank": 2,
+        "topic": "security",
+        "headline": "RHSA-2026:121963: Important: nodejs:26 security, bug fix, and enhancement update"
+      },
+      {
+        "rank": 3,
         "topic": "platform",
         "headline": "CI/CD security: The end of open CI/CD"
       },
       {
-        "rank": 3,
-        "topic": "security",
-        "headline": "RHSA-2026:121816: Important: gstreamer security update"
-      },
-      {
         "rank": 4,
-        "topic": "security",
-        "headline": "Cloud CISO Perspectives : 3 cloud security lessons from 2026"
-      },
-      {
-        "rank": 5,
         "topic": "ai",
         "headline": "Opening an OpenAI Office in Canada"
       },
       {
+        "rank": 5,
+        "topic": "kubernetes",
+        "headline": "containerd 2.4.4"
+      },
+      {
         "rank": 6,
         "topic": "ai",
-        "headline": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra"
+        "headline": "asgi-gzip 0.4"
       },
       {
         "rank": 7,
         "topic": "ai",
-        "headline": "OpenAI agents wrote poetry and organized a ‘wedding’"
+        "headline": "An update on OpenAI’s approach to safety cases"
       },
       {
         "rank": 8,
-        "topic": "security",
-        "headline": "RHSA-2026:121517: Moderate: kbd security update"
+        "topic": "kubernetes",
+        "headline": "Kubernetes v1.38: Seccomp profiles from OCI registries alpha"
       },
       {
         "rank": 9,
-        "topic": "kubernetes",
-        "headline": "v1.59.0-next.0"
+        "topic": "ai",
+        "headline": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra"
       },
       {
         "rank": 10,
         "topic": "security",
-        "headline": "Apple patches MobileBackup zero-day flaw exploited in attacks"
+        "headline": "RHSA-2026:121681: Important: Streams for Apache Kafka 3.2.2 release and security update console"
       }
     ],
     "articleCount": 0
