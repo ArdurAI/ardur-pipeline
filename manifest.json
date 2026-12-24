@@ -1,29 +1,29 @@
 {
   "schemaVersion": "ardur-content-pipeline/v1",
   "cycle": {
-    "id": "2026-12-23T18:00:00.000Z",
-    "windowStart": "2026-12-23T18:00:00.000Z",
-    "windowEnd": "2026-12-24T00:00:00.000Z"
+    "id": "2026-12-24T00:00:00.000Z",
+    "windowStart": "2026-12-24T00:00:00.000Z",
+    "windowEnd": "2026-12-24T06:00:00.000Z"
   },
   "status": "degraded",
-  "publishedAt": "2026-12-23T22:43:32.548Z",
-  "nextRefreshAt": "2026-12-24T00:00:00.000Z",
+  "publishedAt": "2026-12-24T05:31:41.946Z",
+  "nextRefreshAt": "2026-12-24T06:00:00.000Z",
   "runIds": {
-    "aggregation": "078af3c9-06b6-4d6f-a878-50f1ca059a92",
-    "ranking": "rank-a18de062",
-    "top10": "top10:2026-12-23T18:00:00.000Z",
-    "articles": "synth-top10:2026-12-23T18:00:00.000Z-2026-12-23T22:43:45.265Z"
+    "aggregation": "69912d4f-5f2a-4af3-a5f3-4d51322e36ad",
+    "ranking": "rank-8b17d895",
+    "top10": "top10:2026-12-24T00:00:00.000Z",
+    "articles": "synth-top10:2026-12-24T00:00:00.000Z-2026-12-24T05:31:58.223Z"
   },
   "artifacts": {
-    "aggregation": "cycles/2026-12-23T18-00-00.000Z/aggregation.json",
-    "ranking": "cycles/2026-12-23T18-00-00.000Z/ranking.json",
-    "top10": "cycles/2026-12-23T18-00-00.000Z/top10.json",
+    "aggregation": "cycles/2026-12-24T00-00-00.000Z/aggregation.json",
+    "ranking": "cycles/2026-12-24T00-00-00.000Z/ranking.json",
+    "top10": "cycles/2026-12-24T00-00-00.000Z/top10.json",
     "articles": "latest/articles.json"
   },
   "warnings": [
     {
       "category": "http-error",
-      "count": 78,
+      "count": 81,
       "sample": [
         "[ai] source pytorch.org: fetch failed",
         "[ai] source arxiv.org: fetch failed",
@@ -32,11 +32,11 @@
     },
     {
       "category": "other",
-      "count": 1441,
+      "count": 1149,
       "sample": [
-        "[ai] source venturebeat.com: HTTP 429 Too Many Requests",
         "[ai] source magazine.sebastianraschka.com: magazine.sebastianraschka.com feed exceeded 1500000 byte body limit",
-        "[ai/cluster-ai-2] no extractable bodies — 0 facts for this cluster"
+        "[ai] source venturebeat.com: HTTP 429 Too Many Requests",
+        "[ai/cluster-ai-0] google-news redirect — no extractable body: https://news.google.com/rss/articles/CBMia0FVX3lxTE9TaXZCS0lfNWdPUlhEVHJvbjdQUVhfVUR0SlU3bUpWb1RqMHNIMi0wLXg4YWFLZHFacWp6RDZvVTVzV1FCaDBLeVM0X013Y1Z3bmZ2UW1JLVR3S0lUUk4tU1BtanJFbG9iYlZn?oc=5"
       ]
     },
     {
@@ -54,34 +54,34 @@
       "sample": [
         "[ai] degraded: 7 distinct domains < floor 20",
         "[models] degraded: 7 distinct domains < floor 20",
-        "[platform] degraded: 12 distinct domains < floor 20"
+        "[platform] degraded: 8 distinct domains < floor 20"
       ]
     },
     {
       "category": "ai-fallback",
-      "count": 1680,
+      "count": 1416,
       "sample": [
-        "[ai/cluster-ai-0] Ollama unavailable — falling back to deterministic extraction",
         "[ai/cluster-ai-1] Ollama unavailable — falling back to deterministic extraction",
+        "[ai/cluster-ai-2] Ollama unavailable — falling back to deterministic extraction",
         "[ai/cluster-ai-3] Ollama unavailable — falling back to deterministic extraction"
       ]
     },
     {
       "category": "copyright-gate",
-      "count": 36,
+      "count": 35,
       "sample": [
         "Copyright gate failed for rank 1 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 2 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 3 (verbatim-overlap); article dropped — failing closed"
+        "Copyright gate failed for rank 2 (verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 5 (verbatim-overlap, verbatim-overlap); article dropped — failing closed"
       ]
     },
     {
       "category": "editorial-hold",
-      "count": 13,
+      "count": 15,
       "sample": [
-        "AI unavailable for entry 5 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 9 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 10 (ollama-cloud HTTP 402) and no facts — article held"
+        "AI unavailable for entry 3 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 6 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 7 (ollama-cloud HTTP 402) and no facts — article held"
       ]
     }
   ],
@@ -89,7 +89,7 @@
     "failedSources": 72,
     "degradedTopics": 5,
     "articlesDropped": 0,
-    "heldArticles": 15,
+    "heldArticles": 16,
     "usedFallback": true
   },
   "summary": {
@@ -108,48 +108,48 @@
       },
       {
         "rank": 2,
-        "topic": "platform",
-        "headline": "CI/CD security: The end of open CI/CD"
+        "topic": "security",
+        "headline": "RHSA-2026:122538: Important: Release of OpenShift Serverless Logic 1.39.1 security update & enhancements"
       },
       {
         "rank": 3,
-        "topic": "security",
-        "headline": "RHSA-2026:122503: Important: Release of OpenShift Serverless Logic 1.37.3 security update & enhancements"
+        "topic": "ai",
+        "headline": "A Sonnet for Another Machine"
       },
       {
         "rank": 4,
-        "topic": "platform",
-        "headline": "QCon AI NY 2026: From One Agent to a Software Factory: Scaling AI Coding Agents Across Your Org"
+        "topic": "kubernetes",
+        "headline": "Friday Five — December 25, 2026 | Red Hat"
       },
       {
         "rank": 5,
+        "topic": "ai",
+        "headline": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore"
+      },
+      {
+        "rank": 6,
         "topic": "security",
         "headline": "RHSA-2026:122207: Important: kpatch-patch-5140-741271 security update"
       },
       {
-        "rank": 6,
-        "topic": "ai",
-        "headline": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio"
-      },
-      {
         "rank": 7,
-        "topic": "platform",
-        "headline": "Node.js 27.0.0-alpha.0.5.0 Alpha"
+        "topic": "ai",
+        "headline": "OpenAI says employee action prompted experimental AI agents to pursue own goals"
       },
       {
         "rank": 8,
-        "topic": "kubernetes",
-        "headline": "Fighting maintainer fatigue in Kyverno: Automation first, AI second, and an OpenShell sandbox around it all"
+        "topic": "platform",
+        "headline": "STMicroelectronics Unveils AI Data Center Optical Engine Platform"
       },
       {
         "rank": 9,
-        "topic": "security",
-        "headline": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner"
+        "topic": "kubernetes",
+        "headline": "IPO Listing Today: Ujin Pharma, APPL Containers Gain, Hotel Polo Towers Falls On D-Street Debut"
       },
       {
         "rank": 10,
-        "topic": "security",
-        "headline": "ServiceNow warns of AI Platform zero-day exploited in attacks"
+        "topic": "kubernetes",
+        "headline": "APPL Containers IPO listing today: Shares to make stock market debut after 8.5x subscription"
       }
     ],
     "articleCount": 0
