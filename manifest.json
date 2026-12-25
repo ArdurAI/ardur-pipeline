@@ -1,23 +1,23 @@
 {
   "schemaVersion": "ardur-content-pipeline/v1",
   "cycle": {
-    "id": "2026-12-25T12:00:00.000Z",
-    "windowStart": "2026-12-25T12:00:00.000Z",
-    "windowEnd": "2026-12-25T18:00:00.000Z"
+    "id": "2026-12-25T18:00:00.000Z",
+    "windowStart": "2026-12-25T18:00:00.000Z",
+    "windowEnd": "2026-12-26T00:00:00.000Z"
   },
   "status": "degraded",
-  "publishedAt": "2026-12-25T13:23:22.716Z",
-  "nextRefreshAt": "2026-12-25T18:00:00.000Z",
+  "publishedAt": "2026-12-25T19:39:47.195Z",
+  "nextRefreshAt": "2026-12-26T00:00:00.000Z",
   "runIds": {
-    "aggregation": "c131c238-9e96-4a72-8a7e-be8e42d4190a",
-    "ranking": "rank-6322fc63",
-    "top10": "top10:2026-12-25T12:00:00.000Z",
-    "articles": "synth-top10:2026-12-25T12:00:00.000Z-2026-12-25T13:23:41.007Z"
+    "aggregation": "407a5289-873f-417e-a4be-41a5273c322a",
+    "ranking": "rank-b85c9fb4",
+    "top10": "top10:2026-12-25T18:00:00.000Z",
+    "articles": "synth-top10:2026-12-25T18:00:00.000Z-2026-12-25T19:40:04.787Z"
   },
   "artifacts": {
-    "aggregation": "cycles/2026-12-25T12-00-00.000Z/aggregation.json",
-    "ranking": "cycles/2026-12-25T12-00-00.000Z/ranking.json",
-    "top10": "cycles/2026-12-25T12-00-00.000Z/top10.json",
+    "aggregation": "cycles/2026-12-25T18-00-00.000Z/aggregation.json",
+    "ranking": "cycles/2026-12-25T18-00-00.000Z/ranking.json",
+    "top10": "cycles/2026-12-25T18-00-00.000Z/top10.json",
     "articles": "latest/articles.json"
   },
   "warnings": [
@@ -25,18 +25,18 @@
       "category": "http-error",
       "count": 69,
       "sample": [
-        "[ai] source pytorch.org: fetch failed",
         "[ai] source arxiv.org: fetch failed",
-        "[ai] source arxiv.org: fetch failed"
+        "[ai] source arxiv.org: fetch failed",
+        "[ai] source pytorch.org: fetch failed"
       ]
     },
     {
       "category": "other",
-      "count": 1032,
+      "count": 985,
       "sample": [
         "[ai] source venturebeat.com: HTTP 429 Too Many Requests",
         "[ai] source magazine.sebastianraschka.com: magazine.sebastianraschka.com feed exceeded 1500000 byte body limit",
-        "[ai/cluster-ai-9] no extractable bodies — 0 facts for this cluster"
+        "[ai/cluster-ai-5] no extractable bodies — 0 facts for this cluster"
       ]
     },
     {
@@ -52,14 +52,14 @@
       "category": "diversity-floor",
       "count": 15,
       "sample": [
-        "[ai] degraded: 5 distinct domains < floor 20",
-        "[models] degraded: 5 distinct domains < floor 20",
-        "[platform] degraded: 6 distinct domains < floor 20"
+        "[ai] degraded: 4 distinct domains < floor 20",
+        "[models] degraded: 4 distinct domains < floor 20",
+        "[platform] degraded: 7 distinct domains < floor 20"
       ]
     },
     {
       "category": "ai-fallback",
-      "count": 1206,
+      "count": 1215,
       "sample": [
         "[ai/cluster-ai-0] Ollama unavailable — falling back to deterministic extraction",
         "[ai/cluster-ai-1] Ollama unavailable — falling back to deterministic extraction",
@@ -67,21 +67,21 @@
       ]
     },
     {
-      "category": "copyright-gate",
-      "count": 34,
+      "category": "editorial-hold",
+      "count": 13,
       "sample": [
-        "Copyright gate failed for rank 1 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 2 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 4 (verbatim-overlap, verbatim-overlap); article dropped — failing closed"
+        "AI unavailable for entry 2 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 6 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 7 (ollama-cloud HTTP 402) and no facts — article held"
       ]
     },
     {
-      "category": "editorial-hold",
-      "count": 9,
+      "category": "copyright-gate",
+      "count": 34,
       "sample": [
-        "AI unavailable for entry 5 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 10 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 5 (ollama-cloud HTTP 402) and no facts — article held"
+        "Copyright gate failed for rank 2 (verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 3 (verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 4 (verbatim-overlap); article dropped — failing closed"
       ]
     }
   ],
@@ -103,53 +103,53 @@
     "globalTop10": [
       {
         "rank": 1,
-        "topic": "kubernetes",
-        "headline": "Basic earnings per share basic EPS of Appl Containers Limited – BSE:APPLCONTNR"
+        "topic": "platform",
+        "headline": "Ruby 4.1 released"
       },
       {
         "rank": 2,
-        "topic": "models",
-        "headline": "White House taps Frontier Model Forum as AI safety broker; Nvidia, SpaceX join"
+        "topic": "ai",
+        "headline": "Inside the bizarre virtual wedding of 17 OpenAI agents"
       },
       {
         "rank": 3,
-        "topic": "kubernetes",
-        "headline": "When can you retire a signing algorithm?"
+        "topic": "ai",
+        "headline": "FlashCUA is a fast, open-source alternative to OpenAI&039;s Skydive for computer use"
       },
       {
         "rank": 4,
         "topic": "ai",
-        "headline": "OpenAI agents trained a model they named 'daughter' and held a virtual wedding - ABC News"
+        "headline": "Nvidia&039;s open-source nano-code2video agent turns code into editable 3D scenes"
       },
       {
         "rank": 5,
         "topic": "kubernetes",
-        "headline": "Operating cash flow per share of Appl Containers Limited – NSE:APPLCONTNR"
+        "headline": "When can you retire a signing algorithm?"
       },
       {
         "rank": 6,
-        "topic": "security",
-        "headline": "Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities"
+        "topic": "platform",
+        "headline": "Security updates for Friday"
       },
       {
         "rank": 7,
-        "topic": "platform",
-        "headline": "Ruby 4.1.0 Released"
+        "topic": "ai",
+        "headline": "Anthropic's OSS Scanner led to 21,337 open-source fixes in 2 months"
       },
       {
         "rank": 8,
-        "topic": "ai",
-        "headline": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds"
+        "topic": "security",
+        "headline": "Pentagon Unveils 2026 Cyber Strategy Focussing On Frontier AI Security, \"Cyber Effects as a Service,\" and Cybercom 2.0"
       },
       {
         "rank": 9,
-        "topic": "ai",
-        "headline": "Anthropic requires Claude grant applicants to waive claims over similar independent research"
+        "topic": "models",
+        "headline": "Best Open Source AI Models in 2026, Ranked and Compared"
       },
       {
         "rank": 10,
         "topic": "kubernetes",
-        "headline": "Total assets of Appl Containers Limited – BSE:APPLCONTNR"
+        "headline": "Basic earnings per share basic EPS of Appl Containers Limited – BSE:APPLCONTNR"
       }
     ],
     "articleCount": 0
