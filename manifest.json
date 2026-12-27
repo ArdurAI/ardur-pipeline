@@ -1,29 +1,29 @@
 {
   "schemaVersion": "ardur-content-pipeline/v1",
   "cycle": {
-    "id": "2026-12-26T18:00:00.000Z",
-    "windowStart": "2026-12-26T18:00:00.000Z",
-    "windowEnd": "2026-12-27T00:00:00.000Z"
+    "id": "2026-12-27T00:00:00.000Z",
+    "windowStart": "2026-12-27T00:00:00.000Z",
+    "windowEnd": "2026-12-27T06:00:00.000Z"
   },
   "status": "degraded",
-  "publishedAt": "2026-12-26T18:43:12.049Z",
-  "nextRefreshAt": "2026-12-27T00:00:00.000Z",
+  "publishedAt": "2026-12-27T05:00:51.794Z",
+  "nextRefreshAt": "2026-12-27T06:00:00.000Z",
   "runIds": {
-    "aggregation": "f8dc8d16-9a0d-4279-ad66-dc542e37c599",
-    "ranking": "rank-878ec214",
-    "top10": "top10:2026-12-26T18:00:00.000Z",
-    "articles": "synth-top10:2026-12-26T18:00:00.000Z-2026-12-26T18:43:51.765Z"
+    "aggregation": "08284d93-f70e-4a0a-8f4d-4e89f401bde5",
+    "ranking": "rank-13d844b3",
+    "top10": "top10:2026-12-27T00:00:00.000Z",
+    "articles": "synth-top10:2026-12-27T00:00:00.000Z-2026-12-27T05:01:04.844Z"
   },
   "artifacts": {
-    "aggregation": "cycles/2026-12-26T18-00-00.000Z/aggregation.json",
-    "ranking": "cycles/2026-12-26T18-00-00.000Z/ranking.json",
-    "top10": "cycles/2026-12-26T18-00-00.000Z/top10.json",
+    "aggregation": "cycles/2026-12-27T00-00-00.000Z/aggregation.json",
+    "ranking": "cycles/2026-12-27T00-00-00.000Z/ranking.json",
+    "top10": "cycles/2026-12-27T00-00-00.000Z/top10.json",
     "articles": "latest/articles.json"
   },
   "warnings": [
     {
       "category": "http-error",
-      "count": 72,
+      "count": 63,
       "sample": [
         "[ai] source pytorch.org: fetch failed",
         "[ai] source arxiv.org: fetch failed",
@@ -32,25 +32,34 @@
     },
     {
       "category": "other",
-      "count": 1017,
+      "count": 1111,
       "sample": [
         "[ai] source venturebeat.com: HTTP 429 Too Many Requests",
         "[ai] source magazine.sebastianraschka.com: magazine.sebastianraschka.com feed exceeded 1500000 byte body limit",
-        "[ai/cluster-ai-3] no extractable bodies — 0 facts for this cluster"
+        "[ai/cluster-ai-10] no extractable bodies — 0 facts for this cluster"
+      ]
+    },
+    {
+      "category": "blocked-fetch",
+      "count": 6,
+      "sample": [
+        "[ai] source importai.substack.com: HTTP 403 Forbidden",
+        "[models] source importai.substack.com: HTTP 403 Forbidden",
+        "[ai] source importai.substack.com: HTTP 403 Forbidden"
       ]
     },
     {
       "category": "diversity-floor",
       "count": 15,
       "sample": [
-        "[ai] degraded: 3 distinct domains < floor 20",
-        "[models] degraded: 3 distinct domains < floor 20",
-        "[platform] degraded: 6 distinct domains < floor 20"
+        "[ai] degraded: 4 distinct domains < floor 20",
+        "[models] degraded: 4 distinct domains < floor 20",
+        "[platform] degraded: 5 distinct domains < floor 20"
       ]
     },
     {
       "category": "ai-fallback",
-      "count": 1017,
+      "count": 999,
       "sample": [
         "[ai/cluster-ai-0] Ollama unavailable — falling back to deterministic extraction",
         "[ai/cluster-ai-1] Ollama unavailable — falling back to deterministic extraction",
@@ -58,29 +67,29 @@
       ]
     },
     {
-      "category": "editorial-hold",
-      "count": 15,
-      "sample": [
-        "AI unavailable for entry 1 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 4 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 5 (ollama-cloud HTTP 402) and no facts — article held"
-      ]
-    },
-    {
       "category": "copyright-gate",
-      "count": 35,
+      "count": 38,
       "sample": [
         "Copyright gate failed for rank 1 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
         "Copyright gate failed for rank 2 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 4 (verbatim-overlap); article dropped — failing closed"
+        "Copyright gate failed for rank 3 (verbatim-overlap); article dropped — failing closed"
+      ]
+    },
+    {
+      "category": "editorial-hold",
+      "count": 13,
+      "sample": [
+        "AI unavailable for entry 2 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 5 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 9 (ollama-cloud HTTP 402) and no facts — article held"
       ]
     }
   ],
   "health": {
-    "failedSources": 74,
+    "failedSources": 72,
     "degradedTopics": 5,
     "articlesDropped": 0,
-    "heldArticles": 16,
+    "heldArticles": 13,
     "usedFallback": true
   },
   "summary": {
@@ -95,7 +104,7 @@
       {
         "rank": 1,
         "topic": "ai",
-        "headline": "OpenAI’s Agents Held a ‘Wedding,’ and the Screenshots Are as Weird as You’d Expect"
+        "headline": "Here's What $500 Invested in Anthropic Stock Could Be Worth by the End of 2027"
       },
       {
         "rank": 2,
@@ -104,43 +113,43 @@
       },
       {
         "rank": 3,
-        "topic": "security",
-        "headline": "Kali Linux 2026.4 released with 5 new tools, GNOME 51"
+        "topic": "ai",
+        "headline": "FlashCUA is a fast, open-source alternative to OpenAI&039;s Skydive for computer use"
       },
       {
         "rank": 4,
-        "topic": "security",
-        "headline": "Top Prisma Cloud Alternatives for Cloud Security"
-      },
-      {
-        "rank": 5,
-        "topic": "ai",
-        "headline": "Freefall: Free Open-Source OpenAI Skydive Alternative"
-      },
-      {
-        "rank": 6,
-        "topic": "platform",
-        "headline": "Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization"
-      },
-      {
-        "rank": 7,
         "topic": "ai",
         "headline": "Researchers test AI agents on cloning popular open-source software without source code"
       },
       {
-        "rank": 8,
-        "topic": "kubernetes",
-        "headline": "NICE's 2027 Outlook: Cloud-Native Subscriptions Solidify Market Leadership as Shares Sport an Attractive Valuation"
-      },
-      {
-        "rank": 9,
+        "rank": 5,
         "topic": "security",
         "headline": "VIRTUAL EVENT Know Your Attack Surface: Getting Ahead of Cyber Threats"
       },
       {
+        "rank": 6,
+        "topic": "platform",
+        "headline": "Evil Martians Study Finds Static Types Do Not Help Agents Solve More Coding Problems"
+      },
+      {
+        "rank": 7,
+        "topic": "security",
+        "headline": "Kali Linux 2026.4 released with 5 new tools, GNOME 51"
+      },
+      {
+        "rank": 8,
+        "topic": "platform",
+        "headline": "Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization"
+      },
+      {
+        "rank": 9,
+        "topic": "security",
+        "headline": "Rapid7 Adds Nvidia AI Security Testing To Metasploit"
+      },
+      {
         "rank": 10,
-        "topic": "kubernetes",
-        "headline": "Perplexity’s AI agents audit its code every morning — session switching is now 37% faster"
+        "topic": "platform",
+        "headline": "Netflix at QCon AI NY 2026: One Infrastructure, Every Model"
       }
     ],
     "articleCount": 0
