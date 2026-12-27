@@ -1,38 +1,38 @@
 {
   "schemaVersion": "ardur-content-pipeline/v1",
   "cycle": {
-    "id": "2026-12-27T12:00:00.000Z",
-    "windowStart": "2026-12-27T12:00:00.000Z",
-    "windowEnd": "2026-12-27T18:00:00.000Z"
+    "id": "2026-12-27T18:00:00.000Z",
+    "windowStart": "2026-12-27T18:00:00.000Z",
+    "windowEnd": "2026-12-28T00:00:00.000Z"
   },
   "status": "degraded",
-  "publishedAt": "2026-12-27T12:54:47.172Z",
-  "nextRefreshAt": "2026-12-27T18:00:00.000Z",
+  "publishedAt": "2026-12-27T18:46:34.640Z",
+  "nextRefreshAt": "2026-12-28T00:00:00.000Z",
   "runIds": {
-    "aggregation": "04c7024b-2a34-4619-8d12-19290407c369",
-    "ranking": "rank-5ef04385",
-    "top10": "top10:2026-12-27T12:00:00.000Z",
-    "articles": "synth-top10:2026-12-27T12:00:00.000Z-2026-12-27T12:55:25.886Z"
+    "aggregation": "3bd161df-39d4-46f1-aba0-e9bf7486b451",
+    "ranking": "rank-98f45a76",
+    "top10": "top10:2026-12-27T18:00:00.000Z",
+    "articles": "synth-top10:2026-12-27T18:00:00.000Z-2026-12-27T18:46:51.837Z"
   },
   "artifacts": {
-    "aggregation": "cycles/2026-12-27T12-00-00.000Z/aggregation.json",
-    "ranking": "cycles/2026-12-27T12-00-00.000Z/ranking.json",
-    "top10": "cycles/2026-12-27T12-00-00.000Z/top10.json",
+    "aggregation": "cycles/2026-12-27T18-00-00.000Z/aggregation.json",
+    "ranking": "cycles/2026-12-27T18-00-00.000Z/ranking.json",
+    "top10": "cycles/2026-12-27T18-00-00.000Z/top10.json",
     "articles": "latest/articles.json"
   },
   "warnings": [
     {
       "category": "http-error",
-      "count": 72,
+      "count": 63,
       "sample": [
-        "[ai] source arxiv.org: fetch failed",
         "[ai] source pytorch.org: fetch failed",
+        "[ai] source arxiv.org: fetch failed",
         "[ai] source arxiv.org: fetch failed"
       ]
     },
     {
       "category": "other",
-      "count": 1217,
+      "count": 1154,
       "sample": [
         "[ai] source venturebeat.com: HTTP 429 Too Many Requests",
         "[ai] source magazine.sebastianraschka.com: magazine.sebastianraschka.com feed exceeded 1500000 byte body limit",
@@ -40,47 +40,56 @@
       ]
     },
     {
+      "category": "blocked-fetch",
+      "count": 6,
+      "sample": [
+        "[ai] source importai.substack.com: HTTP 403 Forbidden",
+        "[models] source importai.substack.com: HTTP 403 Forbidden",
+        "[ai] source importai.substack.com: HTTP 403 Forbidden"
+      ]
+    },
+    {
       "category": "diversity-floor",
       "count": 15,
       "sample": [
-        "[ai] degraded: 2 distinct domains < floor 20",
-        "[models] degraded: 2 distinct domains < floor 20",
-        "[platform] degraded: 3 distinct domains < floor 20"
+        "[ai] degraded: 3 distinct domains < floor 20",
+        "[models] degraded: 3 distinct domains < floor 20",
+        "[platform] degraded: 4 distinct domains < floor 20"
       ]
     },
     {
       "category": "ai-fallback",
-      "count": 915,
+      "count": 999,
       "sample": [
         "[ai/cluster-ai-0] Ollama unavailable — falling back to deterministic extraction",
         "[ai/cluster-ai-2] Ollama unavailable — falling back to deterministic extraction",
-        "[ai/cluster-ai-4] Ollama unavailable — falling back to deterministic extraction"
+        "[ai/cluster-ai-3] Ollama unavailable — falling back to deterministic extraction"
+      ]
+    },
+    {
+      "category": "copyright-gate",
+      "count": 40,
+      "sample": [
+        "Copyright gate failed for rank 1 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 3 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 4 (verbatim-overlap, verbatim-overlap); article dropped — failing closed"
       ]
     },
     {
       "category": "editorial-hold",
       "count": 11,
       "sample": [
-        "AI unavailable for entry 2 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 3 (ollama-cloud HTTP 402) and no facts — article held",
         "AI unavailable for entry 5 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 9 (ollama-cloud HTTP 402) and no facts — article held"
-      ]
-    },
-    {
-      "category": "copyright-gate",
-      "count": 34,
-      "sample": [
-        "Copyright gate failed for rank 2 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 5 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 6 (verbatim-overlap, verbatim-overlap); article dropped — failing closed"
+        "AI unavailable for entry 7 (ollama-cloud HTTP 402) and no facts — article held"
       ]
     }
   ],
   "health": {
-    "failedSources": 74,
+    "failedSources": 72,
     "degradedTopics": 5,
     "articlesDropped": 0,
-    "heldArticles": 17,
+    "heldArticles": 11,
     "usedFallback": true
   },
   "summary": {
@@ -94,53 +103,53 @@
     "globalTop10": [
       {
         "rank": 1,
+        "topic": "ai",
+        "headline": "Will Anthropic Stock Be Worth More Than Amazon?"
+      },
+      {
+        "rank": 2,
         "topic": "security",
         "headline": "Wireshark 5.0.1 Released, Sun, Dec 27th"
       },
       {
-        "rank": 2,
-        "topic": "ai",
-        "headline": "Vitalik Buterin says frontier AI labs should slow down and keep defensive tools open source"
-      },
-      {
         "rank": 3,
         "topic": "ai",
-        "headline": "Publishing Git repos with a static site generator"
+        "headline": "Jensen Huang: Nvidia Is Going to Be a “Frontier AI Model Company.” Its Reported Biggest Customer, SpaceX, Becomes a Rival"
       },
       {
         "rank": 4,
         "topic": "ai",
-        "headline": "Endings and Beginnings"
+        "headline": "Nvidia, Anthropic, MSTR, Coinbase, Generac, and More Stocks That Explain Today’s Market"
       },
       {
         "rank": 5,
         "topic": "ai",
-        "headline": "How Anthropic CEO Dario Amodei Uses Claude to Make Company Decisions"
+        "headline": "'Poisonless Poisoning' Plants LLM Backdoors by Prepending Innocuous 'Hey' to Fine-Tuning Prompts"
       },
       {
         "rank": 6,
-        "topic": "models",
-        "headline": "You Can't Force People to Fix Things: An Interview with Colin Percival"
+        "topic": "kubernetes",
+        "headline": "These $19 Containers Turn Holiday Leftovers Into Future Feasts: Keeping Stocks and Gravies Without the Clutter"
       },
       {
         "rank": 7,
-        "topic": "kubernetes",
-        "headline": "Kiri Runtime on Windows 10: Docker-Compatible Containers Work, but Performance Advantage Unproven"
-      },
-      {
-        "rank": 8,
-        "topic": "platform",
-        "headline": "Bend 2: A New Fast Language for LLMs With Lean-Like Proofs That Compiles Seamlessly to CPUs and GPUs"
-      },
-      {
-        "rank": 9,
         "topic": "security",
         "headline": "VIRTUAL EVENT Know Your Attack Surface: Getting Ahead of Cyber Threats"
       },
       {
+        "rank": 8,
+        "topic": "models",
+        "headline": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption"
+      },
+      {
+        "rank": 9,
+        "topic": "models",
+        "headline": "Publishing Git repos with a static site generator"
+      },
+      {
         "rank": 10,
-        "topic": "kubernetes",
-        "headline": "Windows 11 Execution Containers Isolate AI Agents, but Protection Depends on Backend and Permissions"
+        "topic": "security",
+        "headline": "Your vendor passed the security questionnaire. What’s in the code?"
       }
     ],
     "articleCount": 0
