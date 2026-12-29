@@ -1,42 +1,42 @@
 {
   "schemaVersion": "ardur-content-pipeline/v1",
   "cycle": {
-    "id": "2026-12-28T12:00:00.000Z",
-    "windowStart": "2026-12-28T12:00:00.000Z",
-    "windowEnd": "2026-12-28T18:00:00.000Z"
+    "id": "2026-12-29T00:00:00.000Z",
+    "windowStart": "2026-12-29T00:00:00.000Z",
+    "windowEnd": "2026-12-29T06:00:00.000Z"
   },
   "status": "degraded",
-  "publishedAt": "2026-12-28T15:58:32.806Z",
-  "nextRefreshAt": "2026-12-28T18:00:00.000Z",
+  "publishedAt": "2026-12-29T00:35:38.516Z",
+  "nextRefreshAt": "2026-12-29T06:00:00.000Z",
   "runIds": {
-    "aggregation": "7efad385-eec1-4b51-812f-e6cc075d595f",
-    "ranking": "rank-0643cffa",
-    "top10": "top10:2026-12-28T12:00:00.000Z",
-    "articles": "synth-top10:2026-12-28T12:00:00.000Z-2026-12-28T15:58:50.971Z"
+    "aggregation": "85e514bc-3715-4508-af4f-07616ef0f05d",
+    "ranking": "rank-ffd19a24",
+    "top10": "top10:2026-12-29T00:00:00.000Z",
+    "articles": "synth-top10:2026-12-29T00:00:00.000Z-2026-12-29T00:35:58.860Z"
   },
   "artifacts": {
-    "aggregation": "cycles/2026-12-28T12-00-00.000Z/aggregation.json",
-    "ranking": "cycles/2026-12-28T12-00-00.000Z/ranking.json",
-    "top10": "cycles/2026-12-28T12-00-00.000Z/top10.json",
+    "aggregation": "cycles/2026-12-29T00-00-00.000Z/aggregation.json",
+    "ranking": "cycles/2026-12-29T00-00-00.000Z/ranking.json",
+    "top10": "cycles/2026-12-29T00-00-00.000Z/top10.json",
     "articles": "latest/articles.json"
   },
   "warnings": [
     {
       "category": "http-error",
-      "count": 63,
+      "count": 66,
       "sample": [
-        "[ai] source pytorch.org: fetch failed",
         "[ai] source arxiv.org: fetch failed",
-        "[ai] source arxiv.org: fetch failed"
+        "[ai] source arxiv.org: fetch failed",
+        "[ai] source pytorch.org: fetch failed"
       ]
     },
     {
       "category": "other",
-      "count": 987,
+      "count": 1014,
       "sample": [
         "[ai] source venturebeat.com: HTTP 429 Too Many Requests",
         "[ai] source magazine.sebastianraschka.com: magazine.sebastianraschka.com feed exceeded 1500000 byte body limit",
-        "[ai/cluster-ai-1] no extractable bodies — 0 facts for this cluster"
+        "[ai/cluster-ai-3] no extractable bodies — 0 facts for this cluster"
       ]
     },
     {
@@ -54,34 +54,34 @@
       "sample": [
         "[ai] degraded: 3 distinct domains < floor 20",
         "[models] degraded: 3 distinct domains < floor 20",
-        "[platform] degraded: 5 distinct domains < floor 20"
+        "[platform] degraded: 7 distinct domains < floor 20"
       ]
     },
     {
       "category": "ai-fallback",
-      "count": 1055,
+      "count": 1187,
       "sample": [
         "[ai/cluster-ai-0] Ollama unavailable — falling back to deterministic extraction",
-        "[ai/cluster-ai-2] Ollama unavailable — falling back to deterministic extraction",
-        "[ai/cluster-ai-3] Ollama unavailable — falling back to deterministic extraction"
+        "[ai/cluster-ai-1] Ollama unavailable — falling back to deterministic extraction",
+        "[ai/cluster-ai-2] Ollama unavailable — falling back to deterministic extraction"
       ]
     },
     {
       "category": "copyright-gate",
-      "count": 35,
+      "count": 29,
       "sample": [
-        "Copyright gate failed for rank 1 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 4 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 6 (verbatim-overlap, verbatim-overlap); article dropped — failing closed"
+        "Copyright gate failed for rank 2 (verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 7 (verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 9 (verbatim-overlap); article dropped — failing closed"
       ]
     },
     {
       "category": "editorial-hold",
       "count": 10,
       "sample": [
+        "AI unavailable for entry 6 (ollama-cloud HTTP 402) and no facts — article held",
         "AI unavailable for entry 7 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 5 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 6 (ollama-cloud HTTP 402) and no facts — article held"
+        "AI unavailable for entry 8 (ollama-cloud HTTP 402) and no facts — article held"
       ]
     }
   ],
@@ -89,7 +89,7 @@
     "failedSources": 72,
     "degradedTopics": 5,
     "articlesDropped": 0,
-    "heldArticles": 16,
+    "heldArticles": 22,
     "usedFallback": true
   },
   "summary": {
@@ -103,53 +103,53 @@
     "globalTop10": [
       {
         "rank": 1,
-        "topic": "platform",
-        "headline": "The biggest barrier to agentic AI will be security data, not intelligence"
+        "topic": "security",
+        "headline": "HaloPSA urges self-hosted users to go offline amid zero-day attacks"
       },
       {
         "rank": 2,
-        "topic": "platform",
-        "headline": "OpenSSH 10.7 released"
+        "topic": "ai",
+        "headline": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test"
       },
       {
         "rank": 3,
-        "topic": "security",
-        "headline": "Mistral AI discloses breach, asks users to rotate credentials"
+        "topic": "kubernetes",
+        "headline": "v1.9.6 LTS"
       },
       {
         "rank": 4,
         "topic": "ai",
-        "headline": "CRWV, NBIS, ORCL: OpenAI Suppliers Plunge Premarket As AI Lab Reportedly Misses Internal Q4 Target"
+        "headline": "Anthropic faces criticism over hidden data collection in Claude apps"
       },
       {
         "rank": 5,
         "topic": "ai",
-        "headline": "Anthropic faces criticism over hidden data collection in Claude apps"
+        "headline": "Introducing Amazon Bedrock Managed Agents for OpenAI preview"
       },
       {
         "rank": 6,
-        "topic": "ai",
-        "headline": "Users could be liable for what AI agents do, even when they have little control over them"
+        "topic": "security",
+        "headline": "RHSA-2026:123141: Moderate: ruby security update"
       },
       {
         "rank": 7,
         "topic": "ai",
-        "headline": "5 Open-Source Tools to Debug and Monitor AI Agents"
+        "headline": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock"
       },
       {
         "rank": 8,
-        "topic": "security",
-        "headline": "Abuse with RMMs: The Needle in a Haystack"
+        "topic": "kubernetes",
+        "headline": "v1.13.14"
       },
       {
         "rank": 9,
-        "topic": "kubernetes",
-        "headline": "Policy as code for multi-tenant AI inference with Kyverno and the Gateway API"
+        "topic": "platform",
+        "headline": "Java News Roundup: TomEE 11, GlassFish, Hardwood, Multik, Jakarta Agentic AI, jHive, Jersey"
       },
       {
         "rank": 10,
-        "topic": "security",
-        "headline": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups"
+        "topic": "kubernetes",
+        "headline": "v1.12.16"
       }
     ],
     "articleCount": 0
