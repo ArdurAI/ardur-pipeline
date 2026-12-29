@@ -1,23 +1,23 @@
 {
   "schemaVersion": "ardur-content-pipeline/v1",
   "cycle": {
-    "id": "2026-12-29T12:00:00.000Z",
-    "windowStart": "2026-12-29T12:00:00.000Z",
-    "windowEnd": "2026-12-29T18:00:00.000Z"
+    "id": "2026-12-29T18:00:00.000Z",
+    "windowStart": "2026-12-29T18:00:00.000Z",
+    "windowEnd": "2026-12-30T00:00:00.000Z"
   },
   "status": "degraded",
-  "publishedAt": "2026-12-29T14:53:06.054Z",
-  "nextRefreshAt": "2026-12-29T18:00:00.000Z",
+  "publishedAt": "2026-12-29T23:18:12.792Z",
+  "nextRefreshAt": "2026-12-30T00:00:00.000Z",
   "runIds": {
-    "aggregation": "551ce76f-7500-4a72-8278-cea8a6cebb9c",
-    "ranking": "rank-a880c2db",
-    "top10": "top10:2026-12-29T12:00:00.000Z",
-    "articles": "synth-top10:2026-12-29T12:00:00.000Z-2026-12-29T14:53:22.982Z"
+    "aggregation": "0ec23a86-bed8-47cc-8801-58990be2a09c",
+    "ranking": "rank-763e2ed6",
+    "top10": "top10:2026-12-29T18:00:00.000Z",
+    "articles": "synth-top10:2026-12-29T18:00:00.000Z-2026-12-29T23:18:33.105Z"
   },
   "artifacts": {
-    "aggregation": "cycles/2026-12-29T12-00-00.000Z/aggregation.json",
-    "ranking": "cycles/2026-12-29T12-00-00.000Z/ranking.json",
-    "top10": "cycles/2026-12-29T12-00-00.000Z/top10.json",
+    "aggregation": "cycles/2026-12-29T18-00-00.000Z/aggregation.json",
+    "ranking": "cycles/2026-12-29T18-00-00.000Z/ranking.json",
+    "top10": "cycles/2026-12-29T18-00-00.000Z/top10.json",
     "articles": "latest/articles.json"
   },
   "warnings": [
@@ -25,18 +25,18 @@
       "category": "http-error",
       "count": 75,
       "sample": [
-        "[ai] source pytorch.org: fetch failed",
+        "[ai] source arxiv.org: fetch failed",
         "[ai] source arxiv.org: fetch failed",
         "[ai] source arxiv.org: fetch failed"
       ]
     },
     {
       "category": "other",
-      "count": 1127,
+      "count": 1090,
       "sample": [
         "[ai] source venturebeat.com: HTTP 429 Too Many Requests",
         "[ai] source magazine.sebastianraschka.com: magazine.sebastianraschka.com feed exceeded 1500000 byte body limit",
-        "[ai] source news.google.com: HTTP 429 Too Many Requests"
+        "[ai/cluster-ai-3] no extractable bodies — 0 facts for this cluster"
       ]
     },
     {
@@ -52,14 +52,14 @@
       "category": "diversity-floor",
       "count": 15,
       "sample": [
-        "[ai] degraded: 3 distinct domains < floor 20",
-        "[models] degraded: 3 distinct domains < floor 20",
-        "[platform] degraded: 7 distinct domains < floor 20"
+        "[ai] degraded: 4 distinct domains < floor 20",
+        "[models] degraded: 4 distinct domains < floor 20",
+        "[platform] degraded: 9 distinct domains < floor 20"
       ]
     },
     {
       "category": "ai-fallback",
-      "count": 1235,
+      "count": 1307,
       "sample": [
         "[ai/cluster-ai-0] Ollama unavailable — falling back to deterministic extraction",
         "[ai/cluster-ai-1] Ollama unavailable — falling back to deterministic extraction",
@@ -71,22 +71,22 @@
       "count": 36,
       "sample": [
         "Copyright gate failed for rank 1 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 3 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 4 (verbatim-overlap); article dropped — failing closed"
+        "Copyright gate failed for rank 4 (verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 6 (verbatim-overlap); article dropped — failing closed"
       ]
     },
     {
       "category": "editorial-hold",
-      "count": 12,
+      "count": 8,
       "sample": [
-        "AI unavailable for entry 7 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 6 (ollama-cloud HTTP 402) and no facts — article held",
         "AI unavailable for entry 8 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 10 (ollama-cloud HTTP 402) and no facts — article held"
+        "AI unavailable for entry 4 (ollama-cloud HTTP 402) and no facts — article held"
       ]
     }
   ],
   "health": {
-    "failedSources": 74,
+    "failedSources": 72,
     "degradedTopics": 5,
     "articlesDropped": 0,
     "heldArticles": 15,
@@ -103,53 +103,53 @@
     "globalTop10": [
       {
         "rank": 1,
-        "topic": "platform",
-        "headline": "Security updates for Tuesday"
+        "topic": "ai",
+        "headline": "Hacker steals code from two of Google&039;s Gemini AI models"
       },
       {
         "rank": 2,
-        "topic": "ai",
-        "headline": "Anthropic faces criticism over hidden data collection in Claude apps"
+        "topic": "security",
+        "headline": "PaperCut patches seven flaws exploited in zero-day attacks"
       },
       {
         "rank": 3,
         "topic": "security",
-        "headline": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules"
+        "headline": "Hackers exploit critical RCE flaw in ByteDance AI agent"
       },
       {
         "rank": 4,
         "topic": "security",
-        "headline": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code"
+        "headline": "Backdoor in Debian Linux"
       },
       {
         "rank": 5,
-        "topic": "security",
-        "headline": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure"
+        "topic": "kubernetes",
+        "headline": "v1.59.0-next.1"
       },
       {
         "rank": 6,
         "topic": "ai",
-        "headline": "Anthropic apologizes for secretly collecting Claude users&039; device data and says it&039;s deleting it"
+        "headline": "Anthropic ends Claude data collection test from desktops after privacy backlash"
       },
       {
         "rank": 7,
-        "topic": "security",
-        "headline": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages"
+        "topic": "platform",
+        "headline": "Security updates for Tuesday"
       },
       {
         "rank": 8,
         "topic": "ai",
-        "headline": "Anthropic Removes Claude Desktop’s Undisclosed Device Scanner - WeRSM"
+        "headline": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show"
       },
       {
         "rank": 9,
-        "topic": "ai",
-        "headline": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO"
+        "topic": "kubernetes",
+        "headline": "A single chat request stalled a Node.js health check for 8 seconds — before the AI model was even called"
       },
       {
         "rank": 10,
-        "topic": "models",
-        "headline": "Chinese GPU maker Moore Threads unveils AI inference chip"
+        "topic": "security",
+        "headline": "Google Working to Identify Hacker Who Stole Gemini AI Code"
       }
     ],
     "articleCount": 0
