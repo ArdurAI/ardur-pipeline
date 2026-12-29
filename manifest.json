@@ -1,23 +1,23 @@
 {
   "schemaVersion": "ardur-content-pipeline/v1",
   "cycle": {
-    "id": "2026-12-29T00:00:00.000Z",
-    "windowStart": "2026-12-29T00:00:00.000Z",
-    "windowEnd": "2026-12-29T06:00:00.000Z"
+    "id": "2026-12-29T06:00:00.000Z",
+    "windowStart": "2026-12-29T06:00:00.000Z",
+    "windowEnd": "2026-12-29T12:00:00.000Z"
   },
   "status": "degraded",
-  "publishedAt": "2026-12-29T00:35:38.516Z",
-  "nextRefreshAt": "2026-12-29T06:00:00.000Z",
+  "publishedAt": "2026-12-29T09:17:55.535Z",
+  "nextRefreshAt": "2026-12-29T12:00:00.000Z",
   "runIds": {
-    "aggregation": "85e514bc-3715-4508-af4f-07616ef0f05d",
-    "ranking": "rank-ffd19a24",
-    "top10": "top10:2026-12-29T00:00:00.000Z",
-    "articles": "synth-top10:2026-12-29T00:00:00.000Z-2026-12-29T00:35:58.860Z"
+    "aggregation": "52917430-4400-472f-bbba-a47394a64b8c",
+    "ranking": "rank-20240b41",
+    "top10": "top10:2026-12-29T06:00:00.000Z",
+    "articles": "synth-top10:2026-12-29T06:00:00.000Z-2026-12-29T09:18:15.533Z"
   },
   "artifacts": {
-    "aggregation": "cycles/2026-12-29T00-00-00.000Z/aggregation.json",
-    "ranking": "cycles/2026-12-29T00-00-00.000Z/ranking.json",
-    "top10": "cycles/2026-12-29T00-00-00.000Z/top10.json",
+    "aggregation": "cycles/2026-12-29T06-00-00.000Z/aggregation.json",
+    "ranking": "cycles/2026-12-29T06-00-00.000Z/ranking.json",
+    "top10": "cycles/2026-12-29T06-00-00.000Z/top10.json",
     "articles": "latest/articles.json"
   },
   "warnings": [
@@ -25,18 +25,18 @@
       "category": "http-error",
       "count": 66,
       "sample": [
+        "[ai] source pytorch.org: fetch failed",
         "[ai] source arxiv.org: fetch failed",
-        "[ai] source arxiv.org: fetch failed",
-        "[ai] source pytorch.org: fetch failed"
+        "[ai] source arxiv.org: fetch failed"
       ]
     },
     {
       "category": "other",
-      "count": 1014,
+      "count": 840,
       "sample": [
         "[ai] source venturebeat.com: HTTP 429 Too Many Requests",
         "[ai] source magazine.sebastianraschka.com: magazine.sebastianraschka.com feed exceeded 1500000 byte body limit",
-        "[ai/cluster-ai-3] no extractable bodies — 0 facts for this cluster"
+        "[ai/cluster-ai-9] no extractable bodies — 0 facts for this cluster"
       ]
     },
     {
@@ -54,12 +54,12 @@
       "sample": [
         "[ai] degraded: 3 distinct domains < floor 20",
         "[models] degraded: 3 distinct domains < floor 20",
-        "[platform] degraded: 7 distinct domains < floor 20"
+        "[platform] degraded: 8 distinct domains < floor 20"
       ]
     },
     {
       "category": "ai-fallback",
-      "count": 1187,
+      "count": 1014,
       "sample": [
         "[ai/cluster-ai-0] Ollama unavailable — falling back to deterministic extraction",
         "[ai/cluster-ai-1] Ollama unavailable — falling back to deterministic extraction",
@@ -68,20 +68,20 @@
     },
     {
       "category": "copyright-gate",
-      "count": 29,
+      "count": 31,
       "sample": [
+        "Copyright gate failed for rank 1 (verbatim-overlap); article dropped — failing closed",
         "Copyright gate failed for rank 2 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 7 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 9 (verbatim-overlap); article dropped — failing closed"
+        "Copyright gate failed for rank 3 (verbatim-overlap, verbatim-overlap); article dropped — failing closed"
       ]
     },
     {
       "category": "editorial-hold",
-      "count": 10,
+      "count": 15,
       "sample": [
-        "AI unavailable for entry 6 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 7 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 8 (ollama-cloud HTTP 402) and no facts — article held"
+        "AI unavailable for entry 2 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 3 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 4 (ollama-cloud HTTP 402) and no facts — article held"
       ]
     }
   ],
@@ -89,7 +89,7 @@
     "failedSources": 72,
     "degradedTopics": 5,
     "articlesDropped": 0,
-    "heldArticles": 22,
+    "heldArticles": 20,
     "usedFallback": true
   },
   "summary": {
@@ -104,52 +104,52 @@
       {
         "rank": 1,
         "topic": "security",
-        "headline": "HaloPSA urges self-hosted users to go offline amid zero-day attacks"
+        "headline": "Backdoor in Debian Linux"
       },
       {
         "rank": 2,
-        "topic": "ai",
-        "headline": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test"
+        "topic": "security",
+        "headline": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages"
       },
       {
         "rank": 3,
-        "topic": "kubernetes",
-        "headline": "v1.9.6 LTS"
+        "topic": "ai",
+        "headline": "Anthropic's Claude Desktop Quietly Scanned Users' PCs for Hardware and Security Details"
       },
       {
         "rank": 4,
-        "topic": "ai",
-        "headline": "Anthropic faces criticism over hidden data collection in Claude apps"
+        "topic": "security",
+        "headline": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution"
       },
       {
         "rank": 5,
-        "topic": "ai",
-        "headline": "Introducing Amazon Bedrock Managed Agents for OpenAI preview"
+        "topic": "models",
+        "headline": "Chinese GPU maker Moore Threads unveils AI inference chip"
       },
       {
         "rank": 6,
         "topic": "security",
-        "headline": "RHSA-2026:123141: Moderate: ruby security update"
+        "headline": "PaperCut Rolls Out Patches for Exploited Zero-Days"
       },
       {
         "rank": 7,
         "topic": "ai",
-        "headline": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock"
+        "headline": "Daniel Newman Says Open Source Will Not Rule AI Economics - Anthropic NASDAQ:ANT"
       },
       {
         "rank": 8,
-        "topic": "kubernetes",
-        "headline": "v1.13.14"
+        "topic": "ai",
+        "headline": "China's Moore Threads unveil new chips for AI model training"
       },
       {
         "rank": 9,
-        "topic": "platform",
-        "headline": "Java News Roundup: TomEE 11, GlassFish, Hardwood, Multik, Jakarta Agentic AI, jHive, Jersey"
+        "topic": "ai",
+        "headline": "Anthropic faces criticism over hidden data collection in Claude apps"
       },
       {
         "rank": 10,
         "topic": "kubernetes",
-        "headline": "v1.12.16"
+        "headline": "v1.9.6 LTS"
       }
     ],
     "articleCount": 0
