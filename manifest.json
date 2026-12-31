@@ -1,42 +1,51 @@
 {
   "schemaVersion": "ardur-content-pipeline/v1",
   "cycle": {
-    "id": "2026-12-30T18:00:00.000Z",
-    "windowStart": "2026-12-30T18:00:00.000Z",
-    "windowEnd": "2026-12-31T00:00:00.000Z"
+    "id": "2026-12-31T00:00:00.000Z",
+    "windowStart": "2026-12-31T00:00:00.000Z",
+    "windowEnd": "2026-12-31T06:00:00.000Z"
   },
   "status": "degraded",
-  "publishedAt": "2026-12-30T20:38:15.506Z",
-  "nextRefreshAt": "2026-12-31T00:00:00.000Z",
+  "publishedAt": "2026-12-31T02:20:29.271Z",
+  "nextRefreshAt": "2026-12-31T06:00:00.000Z",
   "runIds": {
-    "aggregation": "1191c048-a17f-4f3c-aff0-7f1e55e39918",
-    "ranking": "rank-d5a465d1",
-    "top10": "top10:2026-12-30T18:00:00.000Z",
-    "articles": "synth-top10:2026-12-30T18:00:00.000Z-2026-12-30T20:38:32.430Z"
+    "aggregation": "ab4c48c6-cc98-4130-8ffd-f4f7e7dfd0b2",
+    "ranking": "rank-ed695ab9",
+    "top10": "top10:2026-12-31T00:00:00.000Z",
+    "articles": "synth-top10:2026-12-31T00:00:00.000Z-2026-12-31T02:20:44.827Z"
   },
   "artifacts": {
-    "aggregation": "cycles/2026-12-30T18-00-00.000Z/aggregation.json",
-    "ranking": "cycles/2026-12-30T18-00-00.000Z/ranking.json",
-    "top10": "cycles/2026-12-30T18-00-00.000Z/top10.json",
+    "aggregation": "cycles/2026-12-31T00-00-00.000Z/aggregation.json",
+    "ranking": "cycles/2026-12-31T00-00-00.000Z/ranking.json",
+    "top10": "cycles/2026-12-31T00-00-00.000Z/top10.json",
     "articles": "latest/articles.json"
   },
   "warnings": [
     {
       "category": "http-error",
-      "count": 69,
+      "count": 66,
       "sample": [
         "[ai] source arxiv.org: fetch failed",
-        "[ai] source pytorch.org: fetch failed",
+        "[ai] source arxiv.org: fetch failed",
         "[ai] source arxiv.org: fetch failed"
       ]
     },
     {
       "category": "other",
-      "count": 1134,
+      "count": 1074,
       "sample": [
         "[ai] source venturebeat.com: HTTP 429 Too Many Requests",
         "[ai] source magazine.sebastianraschka.com: magazine.sebastianraschka.com feed exceeded 1500000 byte body limit",
         "[ai/cluster-ai-1] no extractable bodies — 0 facts for this cluster"
+      ]
+    },
+    {
+      "category": "blocked-fetch",
+      "count": 6,
+      "sample": [
+        "[ai] source importai.substack.com: HTTP 403 Forbidden",
+        "[models] source importai.substack.com: HTTP 403 Forbidden",
+        "[ai] source importai.substack.com: HTTP 403 Forbidden"
       ]
     },
     {
@@ -45,12 +54,12 @@
       "sample": [
         "[ai] degraded: 4 distinct domains < floor 20",
         "[models] degraded: 4 distinct domains < floor 20",
-        "[platform] degraded: 9 distinct domains < floor 20"
+        "[platform] degraded: 10 distinct domains < floor 20"
       ]
     },
     {
       "category": "ai-fallback",
-      "count": 1418,
+      "count": 1401,
       "sample": [
         "[ai/cluster-ai-0] Ollama unavailable — falling back to deterministic extraction",
         "[ai/cluster-ai-2] Ollama unavailable — falling back to deterministic extraction",
@@ -58,29 +67,29 @@
       ]
     },
     {
-      "category": "editorial-hold",
-      "count": 10,
+      "category": "copyright-gate",
+      "count": 30,
       "sample": [
-        "AI unavailable for entry 4 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 6 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 7 (ollama-cloud HTTP 402) and no facts — article held"
+        "Copyright gate failed for rank 2 (verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 3 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 5 (verbatim-overlap); article dropped — failing closed"
       ]
     },
     {
-      "category": "copyright-gate",
-      "count": 32,
+      "category": "editorial-hold",
+      "count": 9,
       "sample": [
-        "Copyright gate failed for rank 4 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 5 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 6 (verbatim-overlap, verbatim-overlap); article dropped — failing closed"
+        "AI unavailable for entry 5 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 7 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 6 (ollama-cloud HTTP 402) and no facts — article held"
       ]
     }
   ],
   "health": {
-    "failedSources": 68,
+    "failedSources": 72,
     "degradedTopics": 5,
     "articlesDropped": 0,
-    "heldArticles": 19,
+    "heldArticles": 21,
     "usedFallback": true
   },
   "summary": {
@@ -99,48 +108,48 @@
       },
       {
         "rank": 2,
-        "topic": "platform",
-        "headline": "Harness Builds in 2026: Faster CI, testing, and security"
+        "topic": "ai",
+        "headline": "SpaceX accused training AI model on Anthropic’s Claude"
       },
       {
         "rank": 3,
-        "topic": "kubernetes",
-        "headline": "v1.14.6 LTS"
+        "topic": "ai",
+        "headline": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters"
       },
       {
         "rank": 4,
-        "topic": "security",
-        "headline": "Google Working to Identify Hacker Who Stole Gemini AI Code"
+        "topic": "platform",
+        "headline": "Security updates for Wednesday"
       },
       {
         "rank": 5,
-        "topic": "kubernetes",
-        "headline": "ByteDance patched a critical AI agent flaw six months ago. The fix never reached npm."
+        "topic": "ai",
+        "headline": "SpaceX Reportedly Used Anthropic's AI Models To Train Grok"
       },
       {
         "rank": 6,
+        "topic": "kubernetes",
+        "headline": "244,000 stars, just 28 commits: GitHub&8217;s 10 hottest projects of 2026 are all about AI agents"
+      },
+      {
+        "rank": 7,
         "topic": "ai",
         "headline": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI"
       },
       {
-        "rank": 7,
-        "topic": "security",
-        "headline": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls"
-      },
-      {
         "rank": 8,
-        "topic": "ai",
-        "headline": "Musk reveals long-term Tesla deal with Anthropic after report SpaceX secretly used its AI to train Grok"
+        "topic": "kubernetes",
+        "headline": "v1.14.6 LTS"
       },
       {
         "rank": 9,
-        "topic": "security",
-        "headline": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach"
+        "topic": "kubernetes",
+        "headline": "ByteDance patched a critical AI agent flaw six months ago. The fix never reached npm."
       },
       {
         "rank": 10,
-        "topic": "security",
-        "headline": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds"
+        "topic": "platform",
+        "headline": "Code Quality Is the New Bottleneck: Panel Discussion"
       }
     ],
     "articleCount": 0
