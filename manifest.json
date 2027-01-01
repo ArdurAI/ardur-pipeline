@@ -1,23 +1,23 @@
 {
   "schemaVersion": "ardur-content-pipeline/v1",
   "cycle": {
-    "id": "2027-01-01T06:00:00.000Z",
-    "windowStart": "2027-01-01T06:00:00.000Z",
-    "windowEnd": "2027-01-01T12:00:00.000Z"
+    "id": "2027-01-01T18:00:00.000Z",
+    "windowStart": "2027-01-01T18:00:00.000Z",
+    "windowEnd": "2027-01-02T00:00:00.000Z"
   },
   "status": "degraded",
-  "publishedAt": "2027-01-01T06:27:18.777Z",
-  "nextRefreshAt": "2027-01-01T12:00:00.000Z",
+  "publishedAt": "2027-01-01T18:00:29.158Z",
+  "nextRefreshAt": "2027-01-02T00:00:00.000Z",
   "runIds": {
-    "aggregation": "6e90b2b1-da24-4410-b295-ad06695d485b",
-    "ranking": "rank-ce221ec0",
-    "top10": "top10:2027-01-01T06:00:00.000Z",
-    "articles": "synth-top10:2027-01-01T06:00:00.000Z-2027-01-01T06:27:32.778Z"
+    "aggregation": "0731452b-2aad-4c18-a617-a26098b1d697",
+    "ranking": "rank-bb018057",
+    "top10": "top10:2027-01-01T18:00:00.000Z",
+    "articles": "synth-top10:2027-01-01T18:00:00.000Z-2027-01-01T18:00:50.254Z"
   },
   "artifacts": {
-    "aggregation": "cycles/2027-01-01T06-00-00.000Z/aggregation.json",
-    "ranking": "cycles/2027-01-01T06-00-00.000Z/ranking.json",
-    "top10": "cycles/2027-01-01T06-00-00.000Z/top10.json",
+    "aggregation": "cycles/2027-01-01T18-00-00.000Z/aggregation.json",
+    "ranking": "cycles/2027-01-01T18-00-00.000Z/ranking.json",
+    "top10": "cycles/2027-01-01T18-00-00.000Z/top10.json",
     "articles": "latest/articles.json"
   },
   "warnings": [
@@ -32,11 +32,11 @@
     },
     {
       "category": "other",
-      "count": 1024,
+      "count": 1007,
       "sample": [
         "[ai] source venturebeat.com: HTTP 429 Too Many Requests",
         "[ai] source magazine.sebastianraschka.com: magazine.sebastianraschka.com feed exceeded 1500000 byte body limit",
-        "[ai/cluster-ai-0] no extractable bodies — 0 facts for this cluster"
+        "[ai/cluster-ai-8] no extractable bodies — 0 facts for this cluster"
       ]
     },
     {
@@ -54,34 +54,34 @@
       "sample": [
         "[ai] degraded: 4 distinct domains < floor 20",
         "[models] degraded: 4 distinct domains < floor 20",
-        "[platform] degraded: 8 distinct domains < floor 20"
+        "[platform] degraded: 4 distinct domains < floor 20"
       ]
     },
     {
       "category": "ai-fallback",
-      "count": 1227,
+      "count": 1190,
       "sample": [
+        "[ai/cluster-ai-0] Ollama unavailable — falling back to deterministic extraction",
         "[ai/cluster-ai-1] Ollama unavailable — falling back to deterministic extraction",
-        "[ai/cluster-ai-2] Ollama unavailable — falling back to deterministic extraction",
-        "[ai/cluster-ai-3] Ollama unavailable — falling back to deterministic extraction"
+        "[ai/cluster-ai-2] Ollama unavailable — falling back to deterministic extraction"
       ]
     },
     {
       "category": "copyright-gate",
-      "count": 33,
+      "count": 37,
       "sample": [
-        "Copyright gate failed for rank 2 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 4 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 6 (verbatim-overlap); article dropped — failing closed"
+        "Copyright gate failed for rank 1 (verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 2 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 3 (verbatim-overlap); article dropped — failing closed"
       ]
     },
     {
       "category": "editorial-hold",
-      "count": 13,
+      "count": 12,
       "sample": [
-        "AI unavailable for entry 7 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 10 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 4 (ollama-cloud HTTP 402) and no facts — article held"
+        "AI unavailable for entry 3 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 5 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 7 (ollama-cloud HTTP 402) and no facts — article held"
       ]
     }
   ],
@@ -89,7 +89,7 @@
     "failedSources": 72,
     "degradedTopics": 5,
     "articlesDropped": 0,
-    "heldArticles": 18,
+    "heldArticles": 14,
     "usedFallback": true
   },
   "summary": {
@@ -103,53 +103,53 @@
     "globalTop10": [
       {
         "rank": 1,
-        "topic": "ai",
-        "headline": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform"
+        "topic": "security",
+        "headline": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates"
       },
       {
         "rank": 2,
-        "topic": "security",
-        "headline": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation"
+        "topic": "ai",
+        "headline": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic"
       },
       {
         "rank": 3,
         "topic": "ai",
-        "headline": "unkernel"
+        "headline": "SpaceX Unveils Grok 5 AI Model for Coding and Engineering"
       },
       {
         "rank": 4,
-        "topic": "security",
-        "headline": "RHSA-2026:123229: Important: Red Hat Ansible Automation Platform 2.4 Setup Security Update"
+        "topic": "ai",
+        "headline": "Anthropic Fell 6% in 2026's Final Session, Closing Below Where Jim Cramer's Trust Bought In. Can ANT Stock Hit $175 in 2027?"
       },
       {
         "rank": 5,
-        "topic": "kubernetes",
-        "headline": "Kubernetes v1.38: Reporting Node Drain Progress"
+        "topic": "ai",
+        "headline": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1"
       },
       {
         "rank": 6,
-        "topic": "security",
-        "headline": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks"
+        "topic": "kubernetes",
+        "headline": "Experimental browser SDK d4d935b9580a869dfe2e928c8d8a682f6b499772"
       },
       {
         "rank": 7,
-        "topic": "kubernetes",
-        "headline": "Fluent Bit 5.2.3"
+        "topic": "security",
+        "headline": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation"
       },
       {
         "rank": 8,
-        "topic": "platform",
-        "headline": "Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses"
+        "topic": "models",
+        "headline": "unkernel"
       },
       {
         "rank": 9,
-        "topic": "ai",
-        "headline": "Anthropic says Claude ‘unintentionally’ sent user data to third party"
+        "topic": "platform",
+        "headline": "Security updates for Friday"
       },
       {
         "rank": 10,
         "topic": "security",
-        "headline": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut"
+        "headline": "VIRTUAL EVENT Know Your Attack Surface: Getting Ahead of Cyber Threats"
       }
     ],
     "articleCount": 0
