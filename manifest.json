@@ -1,29 +1,29 @@
 {
   "schemaVersion": "ardur-content-pipeline/v1",
   "cycle": {
-    "id": "2027-01-02T00:00:00.000Z",
-    "windowStart": "2027-01-02T00:00:00.000Z",
-    "windowEnd": "2027-01-02T06:00:00.000Z"
+    "id": "2027-01-02T12:00:00.000Z",
+    "windowStart": "2027-01-02T12:00:00.000Z",
+    "windowEnd": "2027-01-02T18:00:00.000Z"
   },
   "status": "degraded",
-  "publishedAt": "2027-01-02T05:31:24.319Z",
-  "nextRefreshAt": "2027-01-02T06:00:00.000Z",
+  "publishedAt": "2027-01-02T13:18:33.931Z",
+  "nextRefreshAt": "2027-01-02T18:00:00.000Z",
   "runIds": {
-    "aggregation": "5b53aeee-4a1d-4bcd-a910-76b270fad2b9",
-    "ranking": "rank-7e0e7c8a",
-    "top10": "top10:2027-01-02T00:00:00.000Z",
-    "articles": "synth-top10:2027-01-02T00:00:00.000Z-2027-01-02T05:31:36.708Z"
+    "aggregation": "898de301-192f-4df7-a6f8-7b456e417a77",
+    "ranking": "rank-0b157add",
+    "top10": "top10:2027-01-02T12:00:00.000Z",
+    "articles": "synth-top10:2027-01-02T12:00:00.000Z-2027-01-02T13:18:51.056Z"
   },
   "artifacts": {
-    "aggregation": "cycles/2027-01-02T00-00-00.000Z/aggregation.json",
-    "ranking": "cycles/2027-01-02T00-00-00.000Z/ranking.json",
-    "top10": "cycles/2027-01-02T00-00-00.000Z/top10.json",
+    "aggregation": "cycles/2027-01-02T12-00-00.000Z/aggregation.json",
+    "ranking": "cycles/2027-01-02T12-00-00.000Z/ranking.json",
+    "top10": "cycles/2027-01-02T12-00-00.000Z/top10.json",
     "articles": "latest/articles.json"
   },
   "warnings": [
     {
       "category": "http-error",
-      "count": 66,
+      "count": 63,
       "sample": [
         "[ai] source pytorch.org: fetch failed",
         "[ai] source arxiv.org: fetch failed",
@@ -32,11 +32,11 @@
     },
     {
       "category": "other",
-      "count": 1134,
+      "count": 1011,
       "sample": [
         "[ai] source venturebeat.com: HTTP 429 Too Many Requests",
         "[ai] source magazine.sebastianraschka.com: magazine.sebastianraschka.com feed exceeded 1500000 byte body limit",
-        "[ai/cluster-ai-0] no extractable bodies — 0 facts for this cluster"
+        "[ai/cluster-ai-2] no extractable bodies — 0 facts for this cluster"
       ]
     },
     {
@@ -52,44 +52,44 @@
       "category": "diversity-floor",
       "count": 15,
       "sample": [
-        "[ai] degraded: 4 distinct domains < floor 20",
-        "[models] degraded: 4 distinct domains < floor 20",
+        "[ai] degraded: 3 distinct domains < floor 20",
+        "[models] degraded: 3 distinct domains < floor 20",
         "[platform] degraded: 4 distinct domains < floor 20"
       ]
     },
     {
       "category": "ai-fallback",
-      "count": 972,
+      "count": 993,
       "sample": [
+        "[ai/cluster-ai-0] Ollama unavailable — falling back to deterministic extraction",
         "[ai/cluster-ai-1] Ollama unavailable — falling back to deterministic extraction",
-        "[ai/cluster-ai-2] Ollama unavailable — falling back to deterministic extraction",
         "[ai/cluster-ai-3] Ollama unavailable — falling back to deterministic extraction"
       ]
     },
     {
       "category": "copyright-gate",
-      "count": 34,
+      "count": 35,
       "sample": [
         "Copyright gate failed for rank 1 (verbatim-overlap, verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 2 (verbatim-overlap); article dropped — failing closed",
-        "Copyright gate failed for rank 3 (verbatim-overlap, verbatim-overlap); article dropped — failing closed"
+        "Copyright gate failed for rank 3 (verbatim-overlap); article dropped — failing closed",
+        "Copyright gate failed for rank 4 (verbatim-overlap); article dropped — failing closed"
       ]
     },
     {
       "category": "editorial-hold",
-      "count": 15,
+      "count": 9,
       "sample": [
-        "AI unavailable for entry 2 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 3 (ollama-cloud HTTP 402) and no facts — article held",
-        "AI unavailable for entry 4 (ollama-cloud HTTP 402) and no facts — article held"
+        "AI unavailable for entry 4 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 5 (ollama-cloud HTTP 402) and no facts — article held",
+        "AI unavailable for entry 8 (ollama-cloud HTTP 402) and no facts — article held"
       ]
     }
   ],
   "health": {
-    "failedSources": 76,
+    "failedSources": 72,
     "degradedTopics": 5,
     "articlesDropped": 0,
-    "heldArticles": 17,
+    "heldArticles": 16,
     "usedFallback": true
   },
   "summary": {
@@ -104,52 +104,52 @@
       {
         "rank": 1,
         "topic": "ai",
-        "headline": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years"
+        "headline": "Anthropic Says Some Claude User Data Was 'Unintentionally' Sent To A Fraud Detection Vendor"
       },
       {
         "rank": 2,
-        "topic": "ai",
-        "headline": "Anthropic to audit data practices, vendor ties after privacy incidents"
+        "topic": "security",
+        "headline": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software"
       },
       {
         "rank": 3,
         "topic": "ai",
-        "headline": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift"
+        "headline": "Anthropic Faces Spyware Allegations Over Claude Desktop"
       },
       {
         "rank": 4,
         "topic": "ai",
-        "headline": "Breaking: Anthropic Unveils New Regulation – Users Under 18 Prohibited From Using Claude Effective Today"
+        "headline": "Anthropic Apologizes for Sending Claude Chat Information to Sift"
       },
       {
         "rank": 5,
-        "topic": "security",
-        "headline": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates"
+        "topic": "ai",
+        "headline": "Open-Source AI Won't Win on Economics but Sets the 'Pace' for Anthropic and OpenAI, Says Daniel Newman, Calls Frontier Labs 'Arsonists' and 'Fire Department'"
       },
       {
         "rank": 6,
-        "topic": "platform",
-        "headline": "Rune, an OSS Go-Based Native GPU-Accelerated IDE, with a Contributor Revenue-Sharing Program"
+        "topic": "models",
+        "headline": "China&039;s proposed AI law would protect open-source developers from liability"
       },
       {
         "rank": 7,
-        "topic": "kubernetes",
-        "headline": "v1.58.1"
+        "topic": "models",
+        "headline": "No more trivial problems"
       },
       {
         "rank": 8,
-        "topic": "models",
-        "headline": "Mac External GPU Breakthrough: Windfall Open-Source Driver Runs RTX 6000 on M4, AI Inference Nearly 5x Faster"
-      },
-      {
-        "rank": 9,
         "topic": "security",
         "headline": "VIRTUAL EVENT Know Your Attack Surface: Getting Ahead of Cyber Threats"
       },
       {
-        "rank": 10,
+        "rank": 9,
         "topic": "models",
-        "headline": "2026 in LLMs: The year of tools in a loop"
+        "headline": "Developers keep rubber-stamping requests from AI agents, so Google is automating the checks"
+      },
+      {
+        "rank": 10,
+        "topic": "security",
+        "headline": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates"
       }
     ],
     "articleCount": 0
